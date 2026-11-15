@@ -25,6 +25,7 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 - Lead: a third-party 2023 list mentions a Tennessee church parish closet with hospital beds ("Church of Incarnation"); find the church's own page.
 - Lead (2026-11-14): Joni and Friends Knoxville (410 S Northshore Dr, per search summary) invites wheelchair donations; verify on joniandfriends.org before listing.
 - Check (2026-11-14): directory notes conflict on whether Spark (Knoxville) accepts donated equipment; our listing says "yes". Verify on sparktn.org.
+- Check (2026-11-15): a directory note says Goodwill Chattanooga requires a prescription for wheelchair or power-chair loans; confirm on Goodwill's own page and add to the listing's loan_terms if true.
 
 ## Site to-dos (need Micaiah)
 
