@@ -4,9 +4,11 @@ Check Gmail before contacting anyone: `label:Yeha/DNC` (never contact) and `to:<
 
 ## A. Listing checks (non-commercial; send once the site is live)
 
+Status 2026-11-26: first emails went out 2026-11-05 to all three below. TTAP and Mid-South ACT: no reply yet (one follow-up allowed). Christ Church: bounced. Note: the TTAP email went to tnttap@tn.gov, but TTAP's official page (www.tn.gov/humanservices/ds/ttap/, checked 2026-11-26) lists **TN.TTAP@tn.gov**, so send the follow-up as a fresh short note to TN.TTAP@tn.gov.
+
 | Org | Address | Why |
 |---|---|---|
-| Christ Church Nashville — Medical Equipment Ministry | medicalequipment@ccnash.org (from NewsChannel 5) | Confirm details, ask about donations, upgrade to official |
+| Christ Church Nashville — Medical Equipment Ministry | ~~medicalequipment@ccnash.org~~ **BOUNCED 2026-11-05** (and ccnash.org is down). Find a current published address before writing again. | Confirm details, ask about donations, upgrade to official |
 | Mid-South Access Center for Technology | act@memphis.edu (official site) | Confirm what DME they lend and accept |
 | Tennessee Technology Access Program | TN.TTAP@tn.gov (official site) | Ask which regional center serves which counties, and whether they'll share a list |
 
