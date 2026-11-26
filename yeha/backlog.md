@@ -4,7 +4,7 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 
 ## Next up
 
-1. **(Blocked 2026-11-09: ccnash.org and www.tn.gov must be added to the session's allowed network domains.) Upgrade Christ Church Nashville to `official`.** Find the church's own ministry page (ccnash.org) and confirm the phone, email and how donations work.
+1. **(ccnash.org itself still fails through WebFetch on 2026-11-26, a site-side error; skip to item 2 until it loads.) Upgrade Christ Church Nashville to `official`.** Find the church's own ministry page (ccnash.org) and confirm the phone, email and how donations work.
 2. **Middle TN leads to verify and add:** Empower Tennessee (center for independent living, Nashville); FiftyForward senior centers (ask about equipment); Williamson County senior services; Rutherford County / Murfreesboro church closets; Sumner County (Hendersonville, Gallatin); Wilson County (Lebanon); Montgomery County (Clarksville); Maury County (Columbia); Lions Clubs of Middle TN.
 3. **Guide: "Where to donate a hospital bed in Nashville."** Needs at least 3 verified Middle TN places that take beds. Cover pickup and what to ask.
 4. **East TN leads:** Hope Medical Equipment Ministry (Knoxville area, a third-party list gives 865-202-9022; verify); Disability Resource Center (Knoxville); Tri-Cities church closets (Johnson City, Kingsport, Bristol).
@@ -29,7 +29,7 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 
 ## Site to-dos (need Micaiah)
 
-- **Network access for nightly runs (blocking since 2026-11-09):** the scheduled task's environment can't reach source sites (ccnash.org, www.tn.gov, medicare.gov, newschannel5.com, ettac.org, states.aarp.org all fail). Allow these domains, or switch the environment's network policy to full access, so Yeha can verify sources.
+- ~~Network access for nightly runs~~ **Resolved 2026-11-26, nothing for Micaiah to do:** the blocked sources were the shell (curl) having no internet in scheduled runs, not the sites. WebFetch reaches tn.gov; YEHA.md now says to read sources with WebSearch/WebFetch only.
 
 - **Google AdSense (optional):** needs a custom domain first. The after-a-death guide never shows ads.
 - Amazon Associates tag → `config.json` `amazon_tag` (Micaiah signs up; it needs her tax info)
