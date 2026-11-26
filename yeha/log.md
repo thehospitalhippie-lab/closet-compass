@@ -10,3 +10,4 @@
 - 2026-11-14: Nothing shipped. www.memphis.edu and joniandfriends.org fail to resolve (session network policy), so no fact could be verified; no Tally corrections; no listing is past 90 days.
 - 2026-11-15: Nothing shipped. ccnash.org returns 503 and www.memphis.edu (and every other source host tried by curl) is blocked by the session's network policy, so no fact could be verified; no Tally corrections; no listing is past 90 days.
 - 2026-11-17: Nothing shipped. www.midsouthact.org fails to resolve and ccnash.org returns 503 (session network policy), so no fact could be verified; no Tally corrections; no listing is past 90 days.
+- 2026-11-26: Reset. Source reading fixed (search first, then fetch a result's own link; never curl). Stall rule counts only runs after this line.
