@@ -2,20 +2,28 @@
 
 Work top-down. One item per night. Move finished items to **Done** with the date.
 
+## Site structure (planned 2026-11-28)
+Build new pages to fit this map so related searches share one page and every page is within 3 clicks of home. Keep existing URLs. Each new page links up to its pillar; pillars link to each other and to /tennessee/.
+- Pillar `/tennessee/` (loan closets directory) → city pages `/tennessee/<city>/` (only at 4+ verified listings), veterans `/guides/medical-equipment-for-veterans/`
+- Pillar `/guides/borrow-medical-equipment-free/` → Medicare `/guides/medicare-hospital-bed/`. The "questions to ask a loan closet" checklist is a section of this page, not its own page.
+- Pillar `/guides/donate-medical-equipment/` → bed donation `/guides/donate-hospital-bed-nashville/`, after a death `/guides/medical-equipment-after-a-death/`, start a closet `/guides/start-a-loan-closet/`
+- Out of scope (no pages): buying or renting equipment from sellers, medical supply stores, hospice care.
+
 ## Next up
 
 1. **(ccnash.org itself still fails through WebFetch on 2026-11-26, a site-side error; skip to item 2 until it loads.) Upgrade Christ Church Nashville to `official`.** Find the church's own ministry page (ccnash.org) and confirm the phone, email and how donations work.
 2. **Middle TN leads to verify and add:** Empower Tennessee (center for independent living, Nashville); FiftyForward senior centers (ask about equipment); Williamson County senior services; Rutherford County / Murfreesboro church closets; Gallatin (see the Hartsville Pike lead below); Wilson County (Lebanon); Montgomery County (Clarksville); Maury County (Columbia); Lions Clubs of Middle TN. Tip (2026-11-28): county-name searches return mostly sellers; closets turn up on church websites and county special-needs resource pages, so search for those.
-3. **Guide: "Where to donate a hospital bed in Nashville."** Needs at least 3 verified Middle TN places that take beds. Cover pickup and what to ask.
-4. **East TN leads:** Hope Medical Equipment Ministry (Knoxville area, a third-party list gives 865-202-9022; verify); Disability Resource Center (Knoxville); Tri-Cities church closets (Johnson City, Kingsport, Bristol).
-5. **West TN leads:** Church Health (Memphis), whose donation program a third-party list mentions (verify); Memphis Center for Independent Living; Jackson Center for Independent Living.
-6. **Southeast TN leads:** Tri-State Resource & Advocacy (Chattanooga CIL); closets in Cleveland TN. Confirm that Goodwill HELPs is still running, and its current rules.
-7. **Statewide:** MDA equipment program; VA equipment for veterans (Tennessee Valley Healthcare System, Memphis VA, Mountain Home VA); the Area Agencies on Aging & Disability, as referral sources.
-8. **Guide: "Medicare and hospital beds: rent vs. own, in plain English."** Cite CMS only.
-9. **Guide: "Questions to ask a loan closet" (printable checklist).**
-10. **Guide: "How to start a medical equipment loan closet at your church."** Supply side; likely to earn links.
-11. **City pages**, each only once the area has 4+ verified listings: Nashville, Knoxville, Chattanooga, Memphis.
-12. **Guide: "Medical equipment for veterans in Tennessee."**
+3. **Pillar guide: "How to donate medical equipment in Tennessee"** (`/guides/donate-medical-equipment/`). Use listings that already say they accept donations (sourced), what to check before donating (clean, working, all parts), and links to the after-a-death guide and `/tennessee/`. Once built, link to it from the home page and the after-a-death guide.
+4. **Guide: "Where to donate a hospital bed in Nashville."** (`/guides/donate-hospital-bed-nashville/`, links up to the donation pillar) Needs at least 3 verified Middle TN places that take beds. Cover pickup and what to ask.
+5. **East TN leads:** Hope Medical Equipment Ministry (Knoxville area, a third-party list gives 865-202-9022; verify); Disability Resource Center (Knoxville); Tri-Cities church closets (Johnson City, Kingsport, Bristol).
+6. **West TN leads:** Church Health (Memphis), whose donation program a third-party list mentions (verify); Memphis Center for Independent Living; Jackson Center for Independent Living.
+7. **Southeast TN leads:** Tri-State Resource & Advocacy (Chattanooga CIL); closets in Cleveland TN. Confirm that Goodwill HELPs is still running, and its current rules.
+8. **Statewide:** MDA equipment program; VA equipment for veterans (Tennessee Valley Healthcare System, Memphis VA, Mountain Home VA); the Area Agencies on Aging & Disability, as referral sources.
+9. **Guide: "Medicare and hospital beds: rent vs. own, in plain English."** (`/guides/medicare-hospital-bed/`, links up to the borrowing guide) Cite CMS only.
+10. **Add a printable "Questions to ask a loan closet" section to `/guides/borrow-medical-equipment-free/`.** Not a separate page: it answers the same search as the borrowing guide.
+11. **Guide: "How to start a medical equipment loan closet at your church."** (`/guides/start-a-loan-closet/`, links up to the donation pillar) Supply side; likely to earn links.
+12. **City pages** (`/tennessee/<city>/`), each only once the area has 4+ verified listings: Nashville, Knoxville, Chattanooga, Memphis.
+13. **Guide: "Medical equipment for veterans in Tennessee."** (`/guides/medical-equipment-for-veterans/`, links up to `/tennessee/`)
 
 - Lead (2026-11-09): AARP article says five regional Tennessee technology access centers lend equipment incl. hospital beds (East TN Technology Access Center, Knoxville); find each center's own page.
 - Lead (2026-11-09): Empower Tennessee shows no equipment loan in searches; call/ask before listing. Hope Medical Equipment Ministry: a seniorsmobility.org list says free loans, location unknown; find its own page.
