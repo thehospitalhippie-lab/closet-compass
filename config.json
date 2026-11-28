@@ -12,5 +12,23 @@
   "starter_deck_name": "",
   "analytics_snippet": "",
   "search_console_verification": "",
-  "adsense_client": ""
+  "adsense_client": "",
+  "seo": {
+    "/": {
+      "title": "Free Medical Equipment in Tennessee | Closet Compass",
+      "description": "Borrow a wheelchair, walker, shower chair or hospital bed free from a Tennessee loan closet, or donate yours. Every listing sourced and dated."
+    },
+    "/tennessee/": {
+      "title": "Medical Equipment Loan Closets in Tennessee | Closet Compass",
+      "description": "Find a Tennessee loan closet near you for free or low-cost wheelchairs, walkers and hospital beds. Each listing is sourced and dated. Call today."
+    },
+    "/guides/borrow-medical-equipment-free/": {
+      "title": "Borrow Medical Equipment Free in TN: Step-by-Step Guide",
+      "description": "How to borrow a wheelchair, walker or hospital bed free in Tennessee: what to ask before you call, and how Medicare fits in. Get it this week."
+    },
+    "/guides/medical-equipment-after-a-death/": {
+      "title": "Medical Equipment After a Death: Return, Keep or Donate",
+      "description": "After a loss, learn what goes back to hospice or Medicare, what's yours to keep, and where to donate it in Tennessee. One less thing to worry about."
+    }
+  }
 }

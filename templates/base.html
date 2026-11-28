@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.path == '/' %}{{ site.site_name }} — {{ site.tagline }}{% else %}{{ page.title }} · {{ site.site_name }}{% endif %}</title>
-  <meta name="description" content="{{ page.description }}">
+  {%- set seo = (site.seo or {}).get(page.path, {}) %}
+  <title>{% if seo.title %}{{ seo.title }}{% elif page.path == '/' %}{{ site.site_name }} — {{ site.tagline }}{% else %}{{ page.title }} | {{ site.site_name }}{% endif %}</title>
+  <meta name="description" content="{{ seo.description or page.description }}">
   <link rel="canonical" href="{{ canonical(page.path) }}">
   <meta property="og:type" content="{{ 'website' if page.path == '/' else 'article' }}">
-  <meta property="og:title" content="{{ page.title }}">
-  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:title" content="{{ seo.title or page.title }}">
+  <meta property="og:description" content="{{ seo.description or page.description }}">
   <meta property="og:url" content="{{ canonical(page.path) }}">
   <meta property="og:site_name" content="{{ site.site_name }}">
   <meta name="theme-color" content="#0b5d59">
