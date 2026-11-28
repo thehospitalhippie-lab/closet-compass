@@ -5,7 +5,7 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 ## Next up
 
 1. **(ccnash.org itself still fails through WebFetch on 2026-11-26, a site-side error; skip to item 2 until it loads.) Upgrade Christ Church Nashville to `official`.** Find the church's own ministry page (ccnash.org) and confirm the phone, email and how donations work.
-2. **Middle TN leads to verify and add:** Empower Tennessee (center for independent living, Nashville); FiftyForward senior centers (ask about equipment); Williamson County senior services; Rutherford County / Murfreesboro church closets; Sumner County (Hendersonville, Gallatin); Wilson County (Lebanon); Montgomery County (Clarksville); Maury County (Columbia); Lions Clubs of Middle TN.
+2. **Middle TN leads to verify and add:** Empower Tennessee (center for independent living, Nashville); FiftyForward senior centers (ask about equipment); Williamson County senior services; Rutherford County / Murfreesboro church closets; Gallatin (see the Hartsville Pike lead below); Wilson County (Lebanon); Montgomery County (Clarksville); Maury County (Columbia); Lions Clubs of Middle TN. Tip (2026-11-28): county-name searches return mostly sellers; closets turn up on church websites and county special-needs resource pages, so search for those.
 3. **Guide: "Where to donate a hospital bed in Nashville."** Needs at least 3 verified Middle TN places that take beds. Cover pickup and what to ask.
 4. **East TN leads:** Hope Medical Equipment Ministry (Knoxville area, a third-party list gives 865-202-9022; verify); Disability Resource Center (Knoxville); Tri-Cities church closets (Johnson City, Kingsport, Bristol).
 5. **West TN leads:** Church Health (Memphis), whose donation program a third-party list mentions (verify); Memphis Center for Independent Living; Jackson Center for Independent Living.
@@ -26,6 +26,9 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 - Lead (2026-11-14): Joni and Friends Knoxville (410 S Northshore Dr, per search summary) invites wheelchair donations; verify on joniandfriends.org before listing.
 - Check (2026-11-14): directory notes conflict on whether Spark (Knoxville) accepts donated equipment; our listing says "yes". Verify on sparktn.org.
 - Check (2026-11-15): a directory note says Goodwill Chattanooga requires a prescription for wheelchair or power-chair loans; confirm on Goodwill's own page and add to the listing's loan_terms if true.
+- Lead (2026-11-28): Hartsville Pike Church of Christ medical equipment ministry (744 Hartsville Pike, Gallatin; Tuesdays 9–1 or by appointment, per the Sumner County Special Needs Collaborative's Accessibility & Mobility page). That page doesn't say what it lends or whether it takes donations; find the church's own page before listing.
+- Check (2026-11-28): upgrade the two new Sumner County listings. White House Church of Christ has two phone numbers in its sources (615-672-4610 on the county list, 615-398-0904 in a Feb 2024 story) and only 2024 hours; Hendersonville Church of Christ is directory-only. Find each church's own page (search for whcoc.com, or the church name plus "medical equipment") and set them to official.
+- Check (2026-11-28): St. George's Episcopal (Nashville) pastoral care page surfaced in a lending-closet search; see whether it runs an equipment closet.
 
 ## Site to-dos (need Micaiah)
 
@@ -40,4 +43,5 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 ## Done
 
 - 2026-11-05: Launched the site: home, Tennessee directory (10 listings), borrowing guide, after-a-death guide, About, Disclosures and Suggest pages.
+- 2026-11-28: From item 2 (Middle TN leads), added 3 church equipment closets: Hillwood Presbyterian (Nashville, official), White House Church of Christ (news) and Hendersonville Church of Christ (directory).
 - Lead (2026-11-09): TTAP's five regional technology access centers each lend devices (tn.gov TTAP page); fetch the tn.gov page for names/phones once www.tn.gov is allowed, then add the centers not yet listed.

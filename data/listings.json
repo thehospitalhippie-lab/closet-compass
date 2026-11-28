@@ -80,6 +80,118 @@
     "last_checked": "2026-11-05"
   },
   {
+    "id": "hillwood-presbyterian-nashville",
+    "name": "Hillwood Presbyterian Church — Home Medical Equipment Lending Closet",
+    "region": "middle",
+    "city": "Nashville",
+    "county": "Davidson",
+    "address": "6220 Hickory Valley Road, Nashville, TN 37205",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs (motorized chairs currently unavailable)",
+      "Walkers and rollators",
+      "Canes and crutches",
+      "Shower chairs and bath benches",
+      "Bedside commodes",
+      "Bed rails",
+      "Walking boots",
+      "A few new, unopened personal care items"
+    ],
+    "serves": "Anyone in need. The church runs it as a community outreach ministry.",
+    "cost": "Free",
+    "loan_terms": "You sign a release form and a hold-harmless form. When you're done, return items as clean as you can, and the closet repairs and sanitizes them for the next person.",
+    "accepts_donations": "ask",
+    "phone": "615-352-6310",
+    "email": "churchadmin@hillwoodpc.org",
+    "website": "https://hillwoodpc.org/serve/home-medical-lending-closet/",
+    "hours": "",
+    "notes": "Start with the request form on the church's lending closet page, or call or email the church administrator to set up a pickup.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Hillwood Presbyterian Church: Home Medical Lending Closet (checked Nov 28, 2026)",
+        "url": "https://hillwoodpc.org/serve/home-medical-lending-closet/"
+      }
+    ],
+    "last_checked": "2026-11-28"
+  },
+  {
+    "id": "white-house-church-of-christ",
+    "name": "White House Church of Christ — Medical Equipment Ministry",
+    "region": "middle",
+    "city": "White House",
+    "county": "",
+    "address": "205 Spring Street, White House, TN",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Medical-grade beds",
+      "Adult diapers"
+    ],
+    "serves": "Anyone who needs an item. No doctor's note or proof of income is needed, according to a 2024 news story.",
+    "cost": "Free",
+    "loan_terms": "Fill out a short form and sign a liability waiver. Ask whether the item needs to come back: a county resource list calls it a loan program.",
+    "accepts_donations": "yes",
+    "phone": "615-672-4610",
+    "email": "medicalministry@whcoc.com",
+    "website": "",
+    "hours": "Mondays, 10 a.m.–1 p.m., according to a February 2024 news story. Call or email to confirm.",
+    "notes": "Donations in good condition are welcome when there's room, so call ahead before bringing large items. Damaged items and prescription-fitted things like custom shoes or glasses aren't accepted. The 2024 news story gave a different phone number, 615-398-0904.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "StayPositive.News: White House Church Provides Free Medical Supplies and Equipment through New Ministry (Feb 20, 2024)",
+        "url": "https://www.staypositive.news/article/whmem"
+      },
+      {
+        "title": "Sumner County Special Needs Collaborative: Accessibility & Mobility resources (2026)",
+        "url": "https://www.sumnercountyspecialneeds.org/accessibility"
+      }
+    ],
+    "last_checked": "2026-11-28"
+  },
+  {
+    "id": "hendersonville-church-of-christ",
+    "name": "Hendersonville Church of Christ — Medical Equipment Ministry",
+    "region": "middle",
+    "city": "Hendersonville",
+    "county": "Sumner",
+    "address": "107 Rockland Road, Hendersonville, TN 37075",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Medical equipment and supplies (call to ask what's available)"
+    ],
+    "serves": "Not stated. Call to ask who can borrow.",
+    "cost": "Ask",
+    "loan_terms": "Ask",
+    "accepts_donations": "ask",
+    "phone": "615-824-6622 (option 2)",
+    "email": "",
+    "website": "",
+    "hours": "",
+    "notes": "A Sumner County special-needs resource list says this church ministry loans out equipment and supplies. We couldn't find the church's own page about it, so call to confirm before you go.",
+    "confidence": "directory",
+    "sources": [
+      {
+        "title": "Sumner County Special Needs Collaborative: Accessibility & Mobility resources (2026)",
+        "url": "https://www.sumnercountyspecialneeds.org/accessibility"
+      },
+      {
+        "title": "Tennessee Library for the Deaf and Hard of Hearing: Hendersonville Church of Christ (church address)",
+        "url": "https://tndeaflibrary.nashville.gov/resources/hendersonville-church-of-christ"
+      }
+    ],
+    "last_checked": "2026-11-28"
+  },
+  {
     "id": "als-association-tennessee",
     "name": "ALS Association Tennessee — Equipment Loan Closet",
     "region": "statewide",

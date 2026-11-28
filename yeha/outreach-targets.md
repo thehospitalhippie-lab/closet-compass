@@ -11,6 +11,7 @@ Status 2026-11-26: first emails went out 2026-11-05 to all three below. TTAP and
 | Christ Church Nashville — Medical Equipment Ministry | ~~medicalequipment@ccnash.org~~ **BOUNCED 2026-11-05** (and ccnash.org is down). Find a current published address before writing again. | Confirm details, ask about donations, upgrade to official |
 | Mid-South Access Center for Technology | act@memphis.edu (official site) | Confirm what DME they lend and accept |
 | Tennessee Technology Access Program | TN.TTAP@tn.gov (official site) | Ask which regional center serves which counties, and whether they'll share a list |
+| Hillwood Presbyterian Church — Home Medical Equipment Lending Closet (Nashville) | churchadmin@hillwoodpc.org (official page: https://hillwoodpc.org/serve/home-medical-lending-closet/, checked 2026-11-28) | Confirm the listing; ask whether they take donated equipment and if they have set pickup hours |
 
 Phone-only listings (UCP, Spark, STAR Center, Goodwill HELPs, Roan Creek, Signal) need a published organizational email first. Look on their official sites during the nightly runs.
 
