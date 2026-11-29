@@ -279,24 +279,28 @@
     "serves": "People with disabilities in Memphis and the Mid-South.",
     "cost": "Ask",
     "loan_terms": "Short-term device loans; the reuse program passes on donated equipment.",
-    "accepts_donations": "yes",
+    "accepts_donations": "ask",
     "phone": "901-678-1489",
     "email": "act@memphis.edu",
     "website": "https://www.memphis.edu/act/services/index.php",
     "hours": "",
-    "notes": "The reuse program promotes donation, repair and reuse of technology and durable medical equipment. A TTAP partner center.",
+    "notes": "A TTAP partner center. Its reuse program covers technology and durable medical equipment. Its donations page lists working computers, printers, software, communication devices and other assistive technology, but doesn't mention wheelchairs, walkers or beds, so call before you bring those. It says it gives written receipts for donated items.",
     "confidence": "official",
     "sources": [
       {
-        "title": "Mid-South ACT: Services",
+        "title": "Mid-South ACT: Services (checked Nov 29, 2026)",
         "url": "https://www.memphis.edu/act/services/index.php"
       },
       {
         "title": "Mid-South ACT: Contact",
         "url": "https://www.memphis.edu/act/about/contact-us.php"
+      },
+      {
+        "title": "Mid-South ACT: Donations (checked Nov 29, 2026)",
+        "url": "https://www.memphis.edu/act/donations.php"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-11-29"
   },
   {
     "id": "star-center-jackson",
@@ -486,7 +490,7 @@
     "confidence": "news",
     "sources": [
       {
-        "title": "Baptist & Reflector: Church's medical equipment ministry is 'God-sent' (Nov 11, 2024)",
+        "title": "Baptist & Reflector: Church's medical equipment ministry is 'God-sent' (Nov 11, 2024; re-read Nov 29, 2026)",
         "url": "https://baptistandreflector.org/churchs-medical-equipment-ministry-is-god-sent"
       },
       {
@@ -494,6 +498,6 @@
         "url": "https://churcheslist.com/roan-creek-baptist-church"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-11-29"
   }
 ]

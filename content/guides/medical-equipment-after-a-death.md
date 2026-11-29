@@ -33,7 +33,7 @@ These programs in the directory accept donated equipment. Call first to check wh
 
 {{ donate_list() }}
 
-Don't see one near you? The [full directory]({{ url('/tennessee/') }}) lists more places, and many church closets take donations too. Just ask.
+Don't see one near you? The [full directory]({{ url('/tennessee/') }}) lists more places, and many church closets take donations too. Just ask. For more on getting equipment ready and what closets can't take, see [how to donate medical equipment in Tennessee]({{ url('/guides/donate-medical-equipment/') }}).
 
 ## Before you drop it off
 
