@@ -57,6 +57,25 @@ REGION_BLURBS = {
     "statewide": "Programs that serve people anywhere in Tennessee, often for a specific diagnosis or disability.",
 }
 
+# Item views: a filtered directory page for one item, built only when at least
+# ITEM_VIEW_MIN listings that lend it are sourced beyond a third-party directory.
+ITEM_VIEW_MIN = 4
+ITEM_VIEWS = {
+    "wheelchairs": dict(
+        match="wheelchair",
+        noun="a wheelchair",
+        title="Free wheelchair loans in Tennessee",
+        eyebrow="Directory · Wheelchairs",
+        description="Tennessee loan closets and church ministries that lend wheelchairs, most of them free. Every listing is sourced and dated.",
+    ),
+}
+
+
+def item_view_listings(listings, match):
+    return [l for l in listings
+            if "borrow" in l["offers"] and l["confidence"] != "directory"
+            and any(match in e.lower() for e in l["equipment"])]
+
 
 def human_date(value):
     if not value:
@@ -176,7 +195,13 @@ def main():
     md_globals = dict(site=site, url=url, amazon=amazon, deck_box=deck_box, donate_list=donate_list,
                       listings=listings, region_names=REGION_NAMES)
 
-    common = dict(site=site, url=url, canonical=canonical, build_id=build_id, updated_human=human_date(updated),
+    item_views = {}
+    for slug, v in ITEM_VIEWS.items():
+        matched = item_view_listings(listings, v["match"])
+        if len(matched) >= ITEM_VIEW_MIN:
+            item_views[slug] = dict(v, slug=slug, path=f"/tennessee/{slug}/", listings=matched)
+
+    common = dict(site=site, item_views=item_views, url=url, canonical=canonical, build_id=build_id, updated_human=human_date(updated),
                   region_names=REGION_NAMES, region_short=REGION_SHORT, region_blurbs=REGION_BLURBS, region_counts=region_counts,
                   listings=listings)
 
@@ -217,6 +242,24 @@ def main():
     itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": page["title"], "itemListElement": items}
     write("/tennessee/", env.get_template("directory.html").render(page=page, itemlist_jsonld=json.dumps(itemlist), **common))
     pages_for_sitemap.append(("/tennessee/", updated))
+
+    # Item views (e.g. /tennessee/wheelchairs/)
+    for slug, v in item_views.items():
+        page = dict(path=v["path"], title=v["title"], description=v["description"])
+        current["page"] = v["path"]
+        items = []
+        for i, l in enumerate(v["listings"], 1):
+            org = {"@type": "NGO", "name": l["name"]}
+            if l.get("phone"):
+                org["telephone"] = l["phone"]
+            if l.get("website"):
+                org["url"] = l["website"]
+            items.append({"@type": "ListItem", "position": i, "item": org})
+        itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": v["title"], "itemListElement": items}
+        v_updated = max(l["last_checked"] for l in v["listings"])
+        write(v["path"], env.get_template("item.html").render(page=page, view=v, view_updated=human_date(v_updated),
+                                                             itemlist_jsonld=json.dumps(itemlist), **common))
+        pages_for_sitemap.append((v["path"], v_updated))
 
     # Markdown pages
     md = markdown.Markdown(extensions=["extra", "sane_lists", "smarty"])

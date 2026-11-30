@@ -17,7 +17,7 @@ Build new pages to fit this map so related searches share one page and every pag
 
 1. **(ccnash.org itself still fails through WebFetch on 2026-11-26, a site-side error; skip to item 2 until it loads.) Upgrade Christ Church Nashville to `official`.** Find the church's own ministry page (ccnash.org) and confirm the phone, email and how donations work.
 2. **Middle TN leads to verify and add:** Empower Tennessee (center for independent living, Nashville); FiftyForward senior centers (ask about equipment); Williamson County senior services; Rutherford County / Murfreesboro church closets; Gallatin (see the Hartsville Pike lead below); Wilson County (Lebanon); Montgomery County (Clarksville); Maury County (Columbia); Lions Clubs of Middle TN. Tip (2026-11-28): county-name searches return mostly sellers; closets turn up on church websites and county special-needs resource pages, so search for those.
-4. **Item views: `/tennessee/wheelchairs/` first, then `/tennessee/hospital-beds/`.** A one-time build.py change: a filtered directory page for one item, made only when 4+ verified listings lend it, with its own title and description in config.json `seo`. *(Competitor gap, 2026-11-28: SeniorsMobility has a dedicated free-wheelchairs-in-Tennessee page.)* Check the count first: if fewer than 4 verified listings lend wheelchairs, skip to the next item.
+4. **Item view `/tennessee/hospital-beds/`.** The build already supports item views (`ITEM_VIEWS` in build.py); add a "hospital-beds" entry (match "bed", but check it doesn't catch "bed rails") once 4+ non-directory listings lend beds. Today only White House, Spark and Roan Creek do, so verify one more bed lender first.
 5. **Guide: "Medical equipment you can't donate (and what to do instead)"** (`/guides/what-you-cant-donate/`, links up to the donation pillar). Which items Tennessee closets on our list say they refuse (hospital beds, CPAP/BiPAP, oxygen, used commodes and so on), from each closet's own page, plus where those items can go (supplier pickup for rentals, manufacturer programs). *(Competitor gap, 2026-11-28: MoneyCrashers and the ALS Association both cover this nationally; nobody does it for Tennessee.)*
 6. **Guide: "Where to donate a hospital bed in Nashville."** (`/guides/donate-hospital-bed-nashville/`, links up to the donation pillar) Needs at least 3 verified Middle TN places that take beds. Cover pickup and what to ask.
 7. **East TN leads:** Hope Medical Equipment Ministry (Knoxville area, a third-party list gives 865-202-9022; verify); Disability Resource Center (Knoxville); Tri-Cities church closets (Johnson City, Kingsport, Bristol). Knoxville is the first city page to aim for (`/tennessee/knoxville/` at 4+ verified listings), since SeniorsMobility and AARP already list Knoxville-area closets; check Knox County's senior services loan-closet page first.
@@ -46,6 +46,9 @@ Build new pages to fit this map so related searches share one page and every pag
 
 - Idea (2026-11-29): Middle TN county searches still return mostly sellers, and a "Franklin church lends equipment" story turned out to be Franklin, New Jersey. Always confirm the state before adding a church closet.
 - Idea (2026-11-29): Mid-South ACT's donations page takes computers and assistive technology, not clearly wheelchairs or beds. A short West TN note in the donation guide could name a Memphis place that does take mobility equipment, once one is verified (Church Health lead, item 8).
+- Idea (2026-11-30): Middle TN county and church searches (Hendersonville, Murfreesboro, Clarksville, Hartsville Pike) again returned only sellers, out-of-state closets (Ohio, North Carolina) and places already listed. Next try for item 2: county special-needs or senior-services resource pages (like Sumner's), not church-name searches.
+- Idea (2026-11-30): link `/tennessee/wheelchairs/` from the borrowing guide and the home page, so it sits within two clicks of home.
+- Idea (2026-11-30): the tn.gov Innovation Centers (seating and positioning) page now shows up in search results, so the Nov 13 online-application lead can be checked by fetching that result link.
 - Idea (2026-11-29): add a "what closets can't take" callout to each listing's notes when a closet's own page lists refused items, so the coming `/guides/what-you-cant-donate/` page can pull from sourced data.
 
 ## Site to-dos (need Micaiah)
@@ -59,6 +62,8 @@ Build new pages to fit this map so related searches share one page and every pag
 - Google Search Console verification code → `config.json` `search_console_verification`
 
 ## Done
+
+- 2026-11-30: Item view `/tennessee/wheelchairs/` (6 sourced listings that lend wheelchairs, with call-ahead questions), linked from the directory. Re-read the Baptist & Reflector story and added wheelchairs, lift chairs and the waiting list to Roan Creek Baptist.
 
 - 2026-11-29: Pillar guide "How to donate medical equipment in Tennessee" (/guides/donate-medical-equipment/), linked from the home page, the main nav and the after-a-death guide. Also corrected Mid-South ACT to accepts_donations "ask" from its own donations page (computers and assistive technology listed; wheelchairs and beds not mentioned).
 

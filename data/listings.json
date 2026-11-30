@@ -474,9 +474,11 @@
       "donate"
     ],
     "equipment": [
-      "Hospital beds",
+      "Wheelchairs",
       "Walkers",
-      "Other medical equipment and supplies"
+      "Lift chairs",
+      "Hospital beds (some of the time)",
+      "Braces, adult diapers and diabetic supplies"
     ],
     "serves": "People in the community — the church reported having 'basically any item a senior adult might need.'",
     "cost": "Free",
@@ -486,11 +488,11 @@
     "email": "",
     "website": "",
     "hours": "",
-    "notes": "Volunteers have picked up donated equipment and delivered to people who can't come get it, according to Baptist & Reflector. The phone number comes from church directories, so confirm it when you call.",
+    "notes": "If an item is out of stock, the ministry keeps a waiting list and lets you know when one comes in. Volunteers pick up donated equipment and deliver to people who can't come get it, according to Baptist & Reflector. The phone number comes from church directories, so confirm it when you call.",
     "confidence": "news",
     "sources": [
       {
-        "title": "Baptist & Reflector: Church's medical equipment ministry is 'God-sent' (Nov 11, 2024; re-read Nov 29, 2026)",
+        "title": "Baptist & Reflector: Church's medical equipment ministry is 'God-sent' (Nov 11, 2024; re-read Nov 30, 2026)",
         "url": "https://baptistandreflector.org/churchs-medical-equipment-ministry-is-god-sent"
       },
       {
@@ -498,6 +500,6 @@
         "url": "https://churcheslist.com/roan-creek-baptist-church"
       }
     ],
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-11-30"
   }
 ]
