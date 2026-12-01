@@ -4,7 +4,7 @@ Check Gmail before contacting anyone: `label:Yeha/DNC` (never contact) and `to:<
 
 ## A. Listing checks (non-commercial; send once the site is live)
 
-Status 2026-11-26: first emails went out 2026-11-05 to all three below. TTAP and Mid-South ACT: no reply yet (one follow-up allowed). Christ Church: bounced. Note: the TTAP email went to tnttap@tn.gov, but TTAP's official page (www.tn.gov/humanservices/ds/ttap/, checked 2026-11-26) lists **TN.TTAP@tn.gov**, so send the follow-up as a fresh short note to TN.TTAP@tn.gov.
+Status 2026-12-01: First emails 2026-11-05 to Christ Church, Mid-South ACT and TTAP. Follow-ups sent 2026-12-01 (in-thread) to Mid-South ACT and TTAP: their one follow-up is now used, so no more emails unless they reply. The original TTAP email did go to TN.TTAP@tn.gov (Gmail search previews drop the dots, which made it look like tnttap@tn.gov), so the follow-up went in the same thread. First contacts sent 2026-12-01 to Hillwood Presbyterian, White House Church of Christ and Joni and Friends Knoxville (follow-up allowed from 2026-12-08 if no reply). Christ Church: bounced 2026-11-05; no current published address found yet. No replies and no opt-outs so far.
 
 | Org | Address | Why |
 |---|---|---|
