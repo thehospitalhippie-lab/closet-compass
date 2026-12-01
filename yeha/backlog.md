@@ -37,8 +37,6 @@ Build new pages to fit this map so related searches share one page and every pag
 - Lead (2026-11-11): Knoxville Office on Aging reportedly runs loan closets (resource-guide mention); find the city/county page.
 - Lead (2026-11-13): DDA Innovation Centers (wheelchair seating; Arlington, Nashville, Greeneville) reportedly went to online-only applications Nov 1, 2026; verify on tn.gov and consider a short note in the borrowing guide's "No loan closet near you?" section.
 - Lead: a third-party 2023 list mentions a Tennessee church parish closet with hospital beds ("Church of Incarnation"); find the church's own page.
-- Lead (2026-11-14): Joni and Friends Knoxville (410 S Northshore Dr, per search summary) invites wheelchair donations; verify on joniandfriends.org before listing.
-- Check (2026-11-14): directory notes conflict on whether Spark (Knoxville) accepts donated equipment; our listing says "yes". Verify on sparktn.org.
 - Check (2026-11-15): a directory note says Goodwill Chattanooga requires a prescription for wheelchair or power-chair loans; confirm on Goodwill's own page and add to the listing's loan_terms if true.
 - Lead (2026-11-29, still open): Hartsville Pike Church of Christ medical equipment ministry (744 Hartsville Pike, Gallatin; Tuesdays 9–1 or by appointment, per the Sumner County Special Needs Collaborative's Accessibility & Mobility page). That page doesn't say what it lends or whether it takes donations; find the church's own page before listing.
 - Check (2026-11-28): upgrade the two new Sumner County listings. White House Church of Christ has two phone numbers in its sources (615-672-4610 on the county list, 615-398-0904 in a Feb 2024 story) and only 2024 hours; Hendersonville Church of Christ is directory-only. Find each church's own page (search for whcoc.com, or the church name plus "medical equipment") and set them to official.
@@ -49,6 +47,9 @@ Build new pages to fit this map so related searches share one page and every pag
 - Idea (2026-11-30): Middle TN county and church searches (Hendersonville, Murfreesboro, Clarksville, Hartsville Pike) again returned only sellers, out-of-state closets (Ohio, North Carolina) and places already listed. Next try for item 2: county special-needs or senior-services resource pages (like Sumner's), not church-name searches.
 - Idea (2026-11-30): link `/tennessee/wheelchairs/` from the borrowing guide and the home page, so it sits within two clicks of home.
 - Idea (2026-11-30): the tn.gov Innovation Centers (seating and positioning) page now shows up in search results, so the Nov 13 online-application lead can be checked by fetching that result link.
+- Lead (2026-12-01): Joni and Friends Knoxville's page lists two more Knoxville resources: "Variety" (mobility equipment for children with special needs) and "Friends of Tennessee's Babies with Special Needs" (adaptive equipment lending libraries). Find each one's own page; they could help reach 4 Knoxville listings for `/tennessee/knoxville/`.
+- Check (2026-12-01): STAR Center (Jackson) phone conflict. Our listing has 731-554-5105 (third-party list); the Nashville deaf library's resource page (updated 2019) gives 1119 Old Humboldt Road, Jackson, and 731-668-3888. Find STAR's own page before changing either.
+- Idea (2026-12-01): Middle TN church searches (Hartsville Pike, White House, ccnash.org) returned only places already listed again on Dec 1; East TN sources load well through search results, so lean on Knoxville until a new Middle TN source appears.
 - Idea (2026-11-29): add a "what closets can't take" callout to each listing's notes when a closet's own page lists refused items, so the coming `/guides/what-you-cant-donate/` page can pull from sourced data.
 
 ## Site to-dos (need Micaiah)
@@ -62,6 +63,8 @@ Build new pages to fit this map so related searches share one page and every pag
 - Google Search Console verification code → `config.json` `search_console_verification`
 
 ## Done
+
+- 2026-12-01: Added Joni and Friends Knoxville (manual wheelchair donations, official) and re-verified Spark Knoxville (donations accepted, hospital beds, address and phone) from WBIR and Covenant Health; closes the Nov 14 Joni lead and Spark donation check.
 
 - 2026-11-30: Item view `/tennessee/wheelchairs/` (6 sourced listings that lend wheelchairs, with call-ahead questions), linked from the directory. Re-read the Baptist & Reflector story and added wheelchairs, lift chairs and the waiting list to Roan Creek Baptist.
 

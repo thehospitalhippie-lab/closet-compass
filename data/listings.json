@@ -382,9 +382,48 @@
       {
         "title": "U.S. Department of Labor directory listing: Spark formerly ETTAC (address, phone, website)",
         "url": "https://ofccp-apps.dol.gov/node/326102"
+      },
+      {
+        "title": "Covenant Health: Disability Services community resources (Spark address, phone, DME incl. wheelchairs and hospital beds; checked Dec 2026)",
+        "url": "https://www.covenanthealth.com/patients-visitors/community-resources/disability-services/"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-12-01"
+  },
+  {
+    "id": "joni-and-friends-knoxville",
+    "name": "Joni and Friends Knoxville — Wheelchair donations",
+    "region": "east",
+    "city": "Knoxville",
+    "county": "Knox",
+    "address": "410 S Northshore Drive, Knoxville, TN 37919",
+    "offers": [
+      "donate"
+    ],
+    "equipment": [
+      "Manual wheelchairs (donations)"
+    ],
+    "serves": "Anyone in the Knoxville area with a manual wheelchair to give.",
+    "cost": "Free to donate",
+    "loan_terms": "",
+    "accepts_donations": "yes",
+    "phone": "865-540-3860",
+    "email": "",
+    "website": "https://joniandfriends.org/knoxville/",
+    "hours": "",
+    "notes": "The Knoxville office asks you to contact them before donating a manual wheelchair, and says the gift is tax-deductible. Its page doesn't say it lends equipment, so for a loan try Spark instead. Call first.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Joni and Friends: Knoxville (donate a manual wheelchair; address and phone)",
+        "url": "https://joniandfriends.org/knoxville/"
+      },
+      {
+        "title": "Covenant Health: Disability Services community resources (address and phone match)",
+        "url": "https://www.covenanthealth.com/patients-visitors/community-resources/disability-services/"
+      }
+    ],
+    "last_checked": "2026-12-01"
   },
   {
     "id": "goodwill-chattanooga-helps",
