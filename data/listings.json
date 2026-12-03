@@ -102,20 +102,24 @@
     "serves": "Anyone in need. The church runs it as a community outreach ministry.",
     "cost": "Free",
     "loan_terms": "You sign a release form and a hold-harmless form. When you're done, return items as clean as you can, and the closet repairs and sanitizes them for the next person.",
-    "accepts_donations": "ask",
+    "accepts_donations": "no",
     "phone": "615-352-6310",
     "email": "churchadmin@hillwoodpc.org",
     "website": "https://hillwoodpc.org/serve/home-medical-lending-closet/",
     "hours": "",
-    "notes": "Start with the request form on the church's lending closet page, or call or email the church administrator to set up a pickup.",
+    "notes": "Start with the request form on the church's lending closet page, or call or email the church administrator to set up a pickup. The church isn't taking donated equipment right now because it has no room to store more (Dec 2026).",
     "confidence": "official",
     "sources": [
       {
         "title": "Hillwood Presbyterian Church: Home Medical Lending Closet (checked Nov 28, 2026)",
         "url": "https://hillwoodpc.org/serve/home-medical-lending-closet/"
+      },
+      {
+        "title": "Confirmed by email with the organization (Dec 2026)",
+        "url": "https://hillwoodpc.org/serve/home-medical-lending-closet/"
       }
     ],
-    "last_checked": "2026-11-28"
+    "last_checked": "2026-12-03"
   },
   {
     "id": "white-house-church-of-christ",
@@ -412,10 +416,10 @@
     "loan_terms": "",
     "accepts_donations": "yes",
     "phone": "865-540-3860",
-    "email": "",
+    "email": "knoxville@joniandfriends.org",
     "website": "https://joniandfriends.org/knoxville/",
     "hours": "",
-    "notes": "The Knoxville office asks you to contact them before donating a manual wheelchair, and says the gift is tax-deductible. Its page doesn't say it lends equipment, so for a loan try Spark instead. Call first.",
+    "notes": "The Knoxville office asks you to contact them before donating a manual wheelchair, and says the gift is tax-deductible. Donated chairs go to Wheels for the World, Joni and Friends' wheelchair program; the office doesn't lend them locally, so for a loan try Spark instead. Call first.",
     "confidence": "official",
     "sources": [
       {
@@ -425,9 +429,13 @@
       {
         "title": "Covenant Health: Disability Services community resources (address and phone match)",
         "url": "https://www.covenanthealth.com/patients-visitors/community-resources/disability-services/"
+      },
+      {
+        "title": "Confirmed by email with the organization (Dec 2026)",
+        "url": "https://joniandfriends.org/knoxville/"
       }
     ],
-    "last_checked": "2026-12-01"
+    "last_checked": "2026-12-03"
   },
   {
     "id": "goodwill-chattanooga-helps",
