@@ -40,7 +40,7 @@ Build new pages to fit this map so related searches share one page and every pag
 - Check (2026-11-15): a directory note says Goodwill Chattanooga requires a prescription for wheelchair or power-chair loans; confirm on Goodwill's own page and add to the listing's loan_terms if true.
 - Lead (2026-11-29, still open): Hartsville Pike Church of Christ medical equipment ministry (744 Hartsville Pike, Gallatin; Tuesdays 9–1 or by appointment, per the Sumner County Special Needs Collaborative's Accessibility & Mobility page). That page doesn't say what it lends or whether it takes donations; find the church's own page before listing.
 - Check (2026-11-28): upgrade the two new Sumner County listings. White House Church of Christ has two phone numbers in its sources (615-672-4610 on the county list, 615-398-0904 in a Feb 2024 story) and only 2024 hours; Hendersonville Church of Christ is directory-only. Find each church's own page (search for whcoc.com, or the church name plus "medical equipment") and set them to official.
-- Check (2026-11-28): St. George's Episcopal (Nashville) pastoral care page surfaced in a lending-closet search; see whether it runs an equipment closet.
+- Closed (2026-12-03): St. George's Episcopal (Nashville) runs a medical lending closet, but only for its own parishioners, so it isn't listed.
 
 - Idea (2026-11-29): Middle TN county searches still return mostly sellers, and a "Franklin church lends equipment" story turned out to be Franklin, New Jersey. Always confirm the state before adding a church closet.
 - Idea (2026-11-29): Mid-South ACT's donations page takes computers and assistive technology, not clearly wheelchairs or beds. A short West TN note in the donation guide could name a Memphis place that does take mobility equipment, once one is verified (Church Health lead, item 8).
@@ -48,13 +48,15 @@ Build new pages to fit this map so related searches share one page and every pag
 - Idea (2026-11-30): link `/tennessee/wheelchairs/` from the borrowing guide and the home page, so it sits within two clicks of home.
 - Idea (2026-11-30): the tn.gov Innovation Centers (seating and positioning) page now shows up in search results, so the Nov 13 online-application lead can be checked by fetching that result link.
 - Lead (2026-12-01): Joni and Friends Knoxville's page lists two more Knoxville resources: "Variety" (mobility equipment for children with special needs) and "Friends of Tennessee's Babies with Special Needs" (adaptive equipment lending libraries). Find each one's own page; they could help reach 4 Knoxville listings for `/tennessee/knoxville/`.
-- Check (2026-12-01): STAR Center (Jackson) phone conflict. Our listing has 731-554-5105 (third-party list); the Nashville deaf library's resource page (updated 2019) gives 1119 Old Humboldt Road, Jackson, and 731-668-3888. Find STAR's own page before changing either.
 - Idea (2026-12-01): Middle TN church searches (Hartsville Pike, White House, ccnash.org) returned only places already listed again on Dec 1; East TN sources load well through search results, so lean on Knoxville until a new Middle TN source appears.
 - Idea (2026-11-29): add a "what closets can't take" callout to each listing's notes when a closet's own page lists refused items, so the coming `/guides/what-you-cant-donate/` page can pull from sourced data.
 - Lead (2026-12-02): NewsChannel 9 (Chattanooga) "Pay It Forward" story, "A Bradley County warehouse becomes a lifeline: Volunteer delivers hope to veterans." WebFetch refused the result link (URL too long). Search the title again for a shorter link (or the volunteer group's own page) before adding a Cleveland TN listing; it also feeds the veterans guide.
 - Lead (2026-12-02): a Christopher Reeve Foundation Tennessee resource sheet (Aug 2024) names a First Presbyterian Church of Nashville "Medical Lending Closet" that takes donated wheelchairs and walkers (fpcnashville.org, congregational care page) and a Knoxville Office on Aging "Loan Closets in Knoxville area" page (knoxseniors.org, ssd/loan-closets). Neither page came up as a search result on Dec 2 (site: searches returned other sites), so neither could be read. Try new search wording; FPC Nashville is a strong Middle TN lead.
 - Closed (2026-12-02): ETTAC is not a separate lead. Its old address and phone (116 Childress St, 865-219-0130) match our Spark listing, and Covenant Health lists Spark at that number.
 - Note (2026-12-02): dead ends, don't repeat: TN AT Project lending library (tnatproject.myturn.com) lends only to school districts; Vanderbilt's Special Needs Mobility program does assessments, not loans; Friends of Tennessee's Babies' site shows no lending library; tn.gov Seating & Positioning (Innovation Centers) is an insurance-billed custom seating clinic, not a loan closet; WBBJ "?p=" links (STAR Center Pass It On Day) open the homepage, not the story; "Blessings in Motion" DME ministry gives no city or state.
+- Idea (2026-12-03): the tn.gov TTAP office list shows STAR Center (Jackson) covers most of Middle TN too (Davidson, Rutherford, Williamson, Sumner and more). Mention it in the borrowing guide's "No loan closet near you?" section as the state's assistive technology center for Middle and West TN.
+- Idea (2026-12-03): church congregational-care pages ("congregational care" plus city) turned up Idlewild in Memphis on the first try; use that phrase for Memphis, Knoxville and Chattanooga church closets too. Memphis now has 2 listings (Mid-South ACT, Idlewild); 2 more verified Memphis closets would allow a `/tennessee/memphis/` page.
+- Idea (2026-12-03): no Medicare reuse program surfaced at Methodist Le Bonheur (Memphis); the "Methodist equipment reuse" results were Omaha, Nebraska. Don't repeat.
 
 ## Site to-dos (need Micaiah)
 
@@ -67,6 +69,8 @@ Build new pages to fit this map so related searches share one page and every pag
 - Google Search Console verification code → `config.json` `search_console_verification`
 
 ## Done
+
+- 2026-12-03: Added Idlewild Presbyterian (Memphis lending closet, takes donations, official) and re-verified STAR Center (Jackson) and Signal Centers (Chattanooga) contacts from the tn.gov TTAP office list; closes the Dec 1 STAR phone check (731-668-3888 is right).
 
 - 2026-12-01: Added Joni and Friends Knoxville (manual wheelchair donations, official) and re-verified Spark Knoxville (donations accepted, hospital beds, address and phone) from WBIR and Covenant Health; closes the Nov 14 Joni lead and Spark donation check.
 

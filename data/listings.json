@@ -308,7 +308,7 @@
     "region": "west",
     "city": "Jackson",
     "county": "Madison",
-    "address": "",
+    "address": "1119 Old Humboldt Road, Jackson, TN 38305",
     "offers": [
       "borrow",
       "donate"
@@ -316,17 +316,21 @@
     "equipment": [
       "Donated durable medical equipment"
     ],
-    "serves": "West Tennessee residents who need equipment.",
+    "serves": "People with disabilities in West Tennessee and much of Middle Tennessee. The state lists STAR as the technology access center for counties from Shelby and Madison east to Davidson, Rutherford and Williamson.",
     "cost": "Free (donated equipment given at no cost, per a third-party directory)",
     "loan_terms": "Ask",
     "accepts_donations": "yes",
-    "phone": "731-554-5105",
-    "email": "",
+    "phone": "731-668-3888",
+    "email": "info@star-center.org",
     "website": "",
     "hours": "",
-    "notes": "One of TTAP's regional assistive technology centers. The phone number comes from a third-party directory, so confirm it before you drive over.",
+    "notes": "One of TTAP's regional assistive technology centers. The address, phone (toll-free 800-464-5619) and email come from the state's TTAP office list. What equipment it gives away comes from a third-party directory, so call to ask what's on hand before you drive over.",
     "confidence": "directory",
     "sources": [
+      {
+        "title": "Tennessee Department of Human Services: Office Locator, TRC and TTAP centers (checked Dec 3, 2026)",
+        "url": "https://www.tn.gov/content/tn/humanservices/ds/office-locator-trc-ttap.html"
+      },
       {
         "title": "SeniorsMobility: Free Medical Equipment in Tennessee (third-party list)",
         "url": "https://seniorsmobility.org/?p=18165"
@@ -336,7 +340,7 @@
         "url": "https://www.slideshare.net/slideshow/assistive-technology-a-review-for-beginners/93733444"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-12-03"
   },
   {
     "id": "spark-knoxville",
@@ -479,17 +483,21 @@
     "equipment": [
       "Assistive technology devices"
     ],
-    "serves": "People with disabilities in Southeast Tennessee. One of TTAP's regional assistive technology centers.",
+    "serves": "People with disabilities in Southeast and East Tennessee. The state lists Signal Centers as the technology access center for counties from Hamilton and Bradley to Knox and the Tri-Cities.",
     "cost": "Ask",
     "loan_terms": "Ask about the TTAP device loan program.",
     "accepts_donations": "ask",
-    "phone": "423-698-8528",
+    "phone": "423-629-4174",
     "email": "",
     "website": "https://www.signalatcenter.org",
     "hours": "",
-    "notes": "Best for assistive technology (home and workplace devices) rather than beds or wheelchairs. Ask what's available to borrow.",
-    "confidence": "directory",
+    "notes": "Best for assistive technology (home and workplace devices) rather than beds or wheelchairs. Ask what's available to borrow. The address and phone come from the state's TTAP office list; an older directory gave 423-698-8528.",
+    "confidence": "official",
     "sources": [
+      {
+        "title": "Tennessee Department of Human Services: Office Locator, TRC and TTAP centers (checked Dec 3, 2026)",
+        "url": "https://www.tn.gov/content/tn/humanservices/ds/office-locator-trc-ttap.html"
+      },
       {
         "title": "Tennessee Library for the Deaf and Hard of Hearing: Signal Centers' Assistive Technology Services",
         "url": "https://tndeaflibrary.nashville.gov/resources/signal-centers-assistive-technology-services"
@@ -499,7 +507,7 @@
         "url": "https://www.slideshare.net/slideshow/assistive-technology-a-review-for-beginners/93733444"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-12-03"
   },
   {
     "id": "roan-creek-baptist-mountain-city",
@@ -540,5 +548,45 @@
       }
     ],
     "last_checked": "2026-11-30"
+  },
+  {
+    "id": "idlewild-presbyterian-memphis",
+    "name": "Idlewild Presbyterian Church — Home Healthcare Equipment Lending",
+    "region": "west",
+    "city": "Memphis",
+    "county": "Shelby",
+    "address": "1750 Union Avenue, Memphis, TN 38104",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Crutches",
+      "Shower chairs",
+      "Commode chairs"
+    ],
+    "serves": "People recovering from an injury or surgery, or living with a condition that calls for home health devices. The church says the program has helped members and friends for over 20 years; if you aren't a member, ask whether you can borrow.",
+    "cost": "Free",
+    "loan_terms": "Ask",
+    "accepts_donations": "yes",
+    "phone": "901-726-4681",
+    "email": "",
+    "website": "https://idlewildchurch.org/nurture/",
+    "hours": "",
+    "notes": "Call the church office, or stop by during the week, to see if they have what you need. Donations: the church asks for non-motorized wheelchairs in good shape, shower chairs, commode chairs, walkers and crutches, brought to the church office. Run by the church's Congregational Care ministry.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Idlewild Presbyterian Church: Congregational Care & Support (checked Dec 3, 2026)",
+        "url": "https://idlewildchurch.org/nurture/"
+      },
+      {
+        "title": "Idlewild Presbyterian Church: Home healthcare equipment lending (checked Dec 3, 2026)",
+        "url": "https://idlewildchurch.org/?p=476"
+      }
+    ],
+    "last_checked": "2026-12-03"
   }
 ]
