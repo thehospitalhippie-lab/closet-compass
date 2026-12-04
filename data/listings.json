@@ -5,7 +5,7 @@
     "region": "middle",
     "city": "Nashville",
     "county": "Davidson",
-    "address": "Christ Church Nashville, Old Hickory Blvd, Nashville, TN (call for the pickup spot)",
+    "address": "15354 Old Hickory Blvd, Nashville, TN 37211 (church address; call for the pickup spot)",
     "offers": [
       "borrow"
     ],
@@ -20,18 +20,22 @@
     "loan_terms": "Works like a library: keep items as long as you need them.",
     "accepts_donations": "ask",
     "phone": "615-834-6171 ext. 122",
-    "email": "medicalequipment@ccnash.org",
-    "website": "",
+    "email": "",
+    "website": "https://christchurchnashville.org/find-care/",
     "hours": "",
-    "notes": "Equipment is new or gently used and sanitized, according to the news report.",
+    "notes": "Equipment is new or gently used and sanitized, according to the news report. The church's own Find Care page still lists the Medical Equipment Ministry (Dec 2026) and gives 615-834-6171 as the church office number. The ministry email address from the 2025 news story bounced in Nov 2026, so call instead.",
     "confidence": "news",
     "sources": [
       {
         "title": "NewsChannel 5 (WTVF): Free medical equipment 'library' helps Nashville community in need (Aug 16, 2025)",
         "url": "https://www.newschannel5.com/news/free-medical-equipment-library-helps-nashville-community-in-need"
+      },
+      {
+        "title": "Christ Church Nashville: Find Care (lists the Medical Equipment Ministry; checked Dec 2026)",
+        "url": "https://christchurchnashville.org/find-care/"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-12-04"
   },
   {
     "id": "ucp-middle-tennessee",
@@ -222,7 +226,7 @@
     "confidence": "official",
     "sources": [
       {
-        "title": "ALS Association: Durable Medical Equipment Loan Closet Program (Tennessee)",
+        "title": "ALS Association: Durable Medical Equipment Loan Closet Program (Tennessee, checked Dec 2026)",
         "url": "https://www.als.org/support/programs/durable-medical-equipment-loan-closet-program"
       },
       {
@@ -230,7 +234,7 @@
         "url": "https://www.guidestar.org/profile/94-3124723"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-12-04"
   },
   {
     "id": "tennessee-technology-access-program",
@@ -238,7 +242,7 @@
     "region": "statewide",
     "city": "Statewide (Nashville office)",
     "county": "",
-    "address": "Andrew Johnson Tower, 11th Floor, 710 James Robertson Pkwy, Nashville, TN 37243",
+    "address": "James K. Polk State Office Building, 15th Floor, 505 Deaderick Street, Nashville, TN 37243",
     "offers": [
       "borrow",
       "donate"
@@ -248,22 +252,26 @@
       "Durable medical equipment (through reuse)"
     ],
     "serves": "People with disabilities and their families, through partner assistive technology centers in each region.",
-    "cost": "Ask — loan and reuse programs are designed to widen access.",
-    "loan_terms": "Device loans are short-term (try before you buy, or while you wait).",
-    "accepts_donations": "yes",
+    "cost": "Reused devices are free to the person or family. Ask about device loans.",
+    "loan_terms": "Each of the five regional centers lends devices, short-term or long-term, so you can try one before buying or use one while yours is ordered or repaired.",
+    "accepts_donations": "ask",
     "phone": "1-833-772-8347 (One DHS Contact Center)",
     "email": "TN.TTAP@tn.gov",
     "website": "https://www.tn.gov/humanservices/ds/ttap.html",
     "hours": "",
-    "notes": "TTAP's four core programs are Funding Assistance, Device Demonstration, Device Loan and Device Reutilization. Ask which regional center serves your county.",
+    "notes": "TTAP's four core programs are Funding Assistance, Device Demonstration, Device Loan and Device Reutilization. The reuse program matches older, working equipment with people who can't buy new. The state pages don't say how to donate, so call first. Ask which regional center serves your county.",
     "confidence": "official",
     "sources": [
       {
-        "title": "Tennessee Department of Human Services: Tennessee Technology Access Program",
+        "title": "Tennessee Department of Human Services: Tennessee Technology Access Program (checked Dec 2026)",
         "url": "https://www.tn.gov/humanservices/ds/ttap.html"
+      },
+      {
+        "title": "Tennessee Department of Human Services: TTAP Core Programs (checked Dec 2026)",
+        "url": "https://www.tn.gov/humanservices/ds/ttap/ttap-programs.html"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-12-04"
   },
   {
     "id": "mid-south-act-memphis",

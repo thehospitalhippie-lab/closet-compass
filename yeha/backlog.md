@@ -15,7 +15,7 @@ Build new pages to fit this map so related searches share one page and every pag
 
 ## Next up
 
-1. **(ccnash.org itself still fails through WebFetch on 2026-11-26, a site-side error; skip to item 2 until it loads.) Upgrade Christ Church Nashville to `official`.** Find the church's own ministry page (ccnash.org) and confirm the phone, email and how donations work.
+1. **Upgrade Christ Church Nashville to `official`.** (2026-12-04: the church now uses christchurchnashville.org; its Find Care page lists the Medical Equipment Ministry but only links to a Church Center registration page, which hasn't come up as a search result. Search for that page, or a ministry page with what it lends and how donations work.)
 2. **Middle TN leads to verify and add:** Empower Tennessee (center for independent living, Nashville); FiftyForward senior centers (ask about equipment); Williamson County senior services; Rutherford County / Murfreesboro church closets; Gallatin (see the Hartsville Pike lead below); Wilson County (Lebanon); Montgomery County (Clarksville); Maury County (Columbia); Lions Clubs of Middle TN. Tip (2026-11-28): county-name searches return mostly sellers; closets turn up on church websites and county special-needs resource pages, so search for those.
 4. **Item view `/tennessee/hospital-beds/`.** The build already supports item views (`ITEM_VIEWS` in build.py); add a "hospital-beds" entry (match "bed", but check it doesn't catch "bed rails") once 4+ non-directory listings lend beds. Today only White House, Spark and Roan Creek do, so verify one more bed lender first.
 5. **Guide: "Medical equipment you can't donate (and what to do instead)"** (`/guides/what-you-cant-donate/`, links up to the donation pillar). Which items Tennessee closets on our list say they refuse (hospital beds, CPAP/BiPAP, oxygen, used commodes and so on), from each closet's own page, plus where those items can go (supplier pickup for rentals, manufacturer programs). *(Competitor gap, 2026-11-28: MoneyCrashers and the ALS Association both cover this nationally; nobody does it for Tennessee.)*
@@ -58,6 +58,10 @@ Build new pages to fit this map so related searches share one page and every pag
 - Idea (2026-12-03): church congregational-care pages ("congregational care" plus city) turned up Idlewild in Memphis on the first try; use that phrase for Memphis, Knoxville and Chattanooga church closets too. Memphis now has 2 listings (Mid-South ACT, Idlewild); 2 more verified Memphis closets would allow a `/tennessee/memphis/` page.
 - Idea (2026-12-03): no Medicare reuse program surfaced at Methodist Le Bonheur (Memphis); the "Methodist equipment reuse" results were Omaha, Nebraska. Don't repeat.
 
+- Idea (2026-12-04): UCP Middle TN's own equipment-exchange page (ucpmidtn.org/equipment-exchange/, named on the Christopher Reeve TN sheet) never appears as a search result; try "UCP Middle Tennessee" plus "donate equipment" or the org's Facebook-free news pages, then upgrade the listing (last checked 2026-11-05).
+- Idea (2026-12-04): Goodwill Chattanooga's 100-year NewsChannel 9 story came up in results; read it for whether the HELPs equipment exchange still runs before re-verifying that listing.
+- Note (2026-12-04): matt-griepentrog.squarespace.com/medical is a Minnesota church's closet, not Christ Church Nashville; fpcclarksville.org lists no equipment closet. Don't repeat.
+
 ## Site to-dos (need Micaiah)
 
 - ~~Network access for nightly runs~~ **Resolved 2026-11-26, nothing for Micaiah to do:** the blocked sources were the shell (curl) having no internet in scheduled runs, not the sites. WebFetch reaches tn.gov; YEHA.md now says to read sources with WebSearch/WebFetch only.
@@ -69,6 +73,8 @@ Build new pages to fit this map so related searches share one page and every pag
 - Google Search Console verification code → `config.json` `search_console_verification`
 
 ## Done
+
+- 2026-12-04: Re-verified TTAP (address corrected, loan and reuse terms), ALS Association Tennessee loan closet, and Christ Church Nashville (church's own page, full address, bounced email removed).
 
 - 2026-12-03: Added Idlewild Presbyterian (Memphis lending closet, takes donations, official) and re-verified STAR Center (Jackson) and Signal Centers (Chattanooga) contacts from the tn.gov TTAP office list; closes the Dec 1 STAR phone check (731-668-3888 is right).
 
