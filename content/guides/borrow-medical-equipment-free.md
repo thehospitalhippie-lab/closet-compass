@@ -5,14 +5,14 @@ path: /guides/borrow-medical-equipment-free/
 kind: guide
 eyebrow: Guide · Borrowing
 lede: Loan closets lend wheelchairs, walkers, shower chairs and even hospital beds, usually for free. Here's how to find one and how to have a smooth first call.
-updated: 2026-11-05
+updated: 2026-12-05
 ---
 
 ## The short version
 
 1. **Get specific** about the item and size you need.
-2. **Call the closest closet** in the [Tennessee directory]({{ url('/tennessee/') }}) and ask if it's in stock.
-3. **Ask the five questions** below before you drive over.
+2. **Call the closest closet** in the [Tennessee directory]({{ url('/tennessee/') }}) and ask if it's in stock. Need a wheelchair? Start with the [closets that lend wheelchairs]({{ url('/tennessee/wheelchairs/') }}).
+3. **Ask the five questions** below before you drive over. There's a [printable checklist](#printable-checklist) at the end.
 4. **Inspect and photograph** the item at pickup.
 5. **Return it clean** when you're done, because someone else is waiting.
 
@@ -58,9 +58,56 @@ Return the item on time unless you've arranged otherwise, and clean it first. If
 ## No loan closet near you?
 
 - **Ask a social worker.** Hospital, hospice and home health social workers and discharge planners often know about small church closets that never make it online.
-- **Try the statewide programs.** The [Tennessee Technology Access Program]({{ url('/tennessee/') }}#tennessee-technology-access-program) runs device loans and equipment reuse through regional centers.
+- **Try the statewide programs.** The [Tennessee Technology Access Program]({{ url('/tennessee/') }}#tennessee-technology-access-program) (TTAP) has four core programs, including device loans and device reuse. Call 1-833-772-8347 or email TN.TTAP@tn.gov.
+- **Call your region's assistive technology center.** The state's office list splits Tennessee between two centers:
+    - **Middle and West Tennessee:** the [STAR Center in Jackson]({{ url('/tennessee/') }}#star-center-jackson), 731-668-3888 (toll-free 800-464-5619). It covers counties from Shelby and Madison east to Davidson, Rutherford, Williamson, Sumner, Wilson, Montgomery, Maury and Putnam, so it's the place to call from Nashville or Memphis too.
+    - **Southeast and East Tennessee:** [Signal Centers in Chattanooga]({{ url('/tennessee/') }}#signal-centers-at-chattanooga), 423-629-4174. It covers counties from Hamilton and Bradley to Knox, Blount, Sevier, Washington and Sullivan.
+    - These centers focus on assistive technology, so ask what they have to lend or give away before you drive over.
 - **Search nationally.** [GotDME](https://gotdme.org/) is a national directory of places to borrow or donate equipment.
 - **Tell us.** If you find a closet that isn't listed, [send it in]({{ url('/suggest/') }}) so the next family can find it.
+
+<span id="printable-checklist"></span>
+
+## Printable checklist
+
+Print this page or copy the list below before you call. Keep notes on each closet so you don't have to call twice.
+
+**Before you call**
+
+- ☐ The exact item, size and weight capacity, from your nurse or therapist
+- ☐ How long you'll need it (a few weeks, or longer)
+- ☐ Your town and county, since some closets serve only one area
+- ☐ A pen, and a way to take photos at pickup
+
+**On the call**
+
+- ☐ Do you have it right now? Is there a waiting list?
+- ☐ Who can borrow? (town, county, diagnosis, or members only)
+- ☐ Is it free, a suggested donation, or a refundable deposit?
+- ☐ Do I need a prescription, a photo ID or a form?
+- ☐ How long can I keep it? How do I return it?
+- ☐ Where and when do I pick it up? Do you deliver?
+- ☐ Does it need setup or training before use?
+- ☐ Who should I call if something breaks?
+
+**Write it down**
+
+- Closet name and phone: ______________________
+- Person I spoke with and date: ______________________
+- Pickup day and time: ______________________
+- Return date: ______________________
+
+**At pickup**
+
+- ☐ Photos taken of the item
+- ☐ Brakes, wheels, height settings and buttons tested
+- ☐ Any problems pointed out before leaving
+
+**At return**
+
+- ☐ Cleaned and wiped down
+- ☐ All parts back (footrests, arms, cushions, chargers)
+- ☐ Returned on time, or the closet told if plans changed
 
 ## If you end up buying
 
@@ -86,6 +133,7 @@ Some everyday items cost less new than the drive to pick them up. If no closet h
 - AARP Tennessee, *Recycle Your Old Medical Equipment* (prescription rules at Chattanooga Goodwill): <https://states.aarp.org/tn-crutches>
 - ALS Association, *Durable Medical Equipment Loan Closet Program* (Tennessee): <https://www.als.org/support/programs/durable-medical-equipment-loan-closet-program>
 - Tennessee Department of Human Services, *Tennessee Technology Access Program*: <https://www.tn.gov/humanservices/ds/ttap.html>
+- Tennessee Department of Human Services, *Office Locator: assistive technology centers* (STAR Center and Signal Centers, counties served; checked Dec 5, 2026): <https://www.tn.gov/content/tn/humanservices/ds/office-locator-trc-ttap.html>
 - HomeCare Magazine, *Wheel It Forward Launches GotDME National Directory*: <https://homecaremag.com/news/wheel-it-forward-launches-gotdme-national-directory>
 
 </div>
