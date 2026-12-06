@@ -37,6 +37,10 @@
     "/tennessee/wheelchairs/": {
       "title": "Free Wheelchair Loans in Tennessee | Closet Compass",
       "description": "Tennessee loan closets and church ministries that lend wheelchairs, most free. Each listing sourced and dated, plus questions to ask before you call."
+    },
+    "/guides/medicare-hospital-bed/": {
+      "title": "Medicare Hospital Bed Rules: Rent vs. Own | Closet Compass",
+      "description": "How Medicare pays for a hospital bed at home: the doctor's order, 13 months of rent, then it's yours. Who fixes it, hospice rules and questions to ask."
     }
   }
 }

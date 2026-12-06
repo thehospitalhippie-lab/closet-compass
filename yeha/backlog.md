@@ -24,7 +24,6 @@ Build new pages to fit this map so related searches share one page and every pag
 8. **West TN leads:** Church Health (Memphis), whose donation program a third-party list mentions (verify); Memphis Center for Independent Living; Jackson Center for Independent Living.
 9. **Southeast TN leads:** Tri-State Resource & Advocacy (Chattanooga CIL); closets in Cleveland TN. Confirm that Goodwill HELPs is still running, and its current rules. Goodwill Chattanooga's equipment exchange is the anchor for a later `/tennessee/chattanooga/` page (AARP covers it).
 10. **Statewide:** MDA equipment program; VA equipment for veterans (Tennessee Valley Healthcare System, Memphis VA, Mountain Home VA); the Area Agencies on Aging & Disability, as referral sources. Then write `/guides/tennessee-assistive-technology-program/` (what TTAP is, its regional technology access centers and who can borrow, from tn.gov and each center's own page) and `/guides/equipment-programs-als-mda/` (disease-specific loan programs, from each organization's own page). *(Competitor gap, 2026-11-28: SeniorsMobility and AARP both point people to these programs.)*
-11. **Guide: "Medicare and hospital beds: rent vs. own, in plain English."** (`/guides/medicare-hospital-bed/`, links up to the borrowing guide) Cite CMS only.
 12. **Guide: "Free hospital beds in Tennessee: borrow, Medicare, or donate"** (`/guides/free-hospital-bed-tennessee/`, 2000+ words, links to the Medicare guide and the donation pillar). Only closets on our list that state they lend beds, plus what Medicare covers (CMS only). Write it after the Medicare guide so the two split cleanly: this one is "where to get a bed," the Medicare one is "who pays." *(Competitor gap, 2026-11-28: SeniorsMobility and AARP both target free hospital beds.)*
 14. **Guide: "How to start a medical equipment loan closet at your church."** (`/guides/start-a-loan-closet/`, links up to the donation pillar) Supply side; likely to earn links.
 15. **City pages** (`/tennessee/<city>/`), each only once the area has 4+ verified listings: Nashville, Knoxville, Chattanooga, Memphis.
@@ -62,6 +61,9 @@ Build new pages to fit this map so related searches share one page and every pag
 
 - Idea (2026-12-05): the tn.gov office list names only two assistive technology centers (STAR and Signal), but the TTAP listing's loan_terms say "five regional centers". Re-read the TTAP programs page and fix whichever is out of date.
 - Idea (2026-12-05): Goodwill Industries of Arkansas runs a statewide free Health Equipment Loan Program (HELP) with no return deadline. Searches for Chattanooga Goodwill's own HELPs page surface only 2022–2026 stories that don't mention equipment; check Goodwill Chattanooga's own site next, and treat our listing as stale until then.
+- Note (2026-12-06): dead ends, don't repeat: West End UMC Nashville's health page lists clinic partners, no equipment closet; "First Presbyterian Church of Franklin" lending closet (Advertiser News South) is New Jersey; First Church Clinton loan program is Connecticut; Veterans Donor Connect is Minnesota, not the Bradley County group; UTC's Bradley County resource guide lists no equipment closets; wth.org's equipment page is a Medicare supplier, not a closet.
+- Idea (2026-12-06): the tn.gov TTAP programs page (read Dec 6) still says "five assistive technology centers" but names none, while the office list names two. Keep the listing wording as is until a page names all five; the TTAP brochure PDF failed to load.
+- Idea (2026-12-06): the Bradley County veterans warehouse story still only returns the over-long NewsChannel 9 link; search for the volunteer group's own name instead of the story title.
 - Idea (2026-12-05): the Knox County Senior Services page (knoxcounty.org/seniors) and a Carter Senior Center newsletter don't mention loan closets; next try its Links page (knoxcounty.org/seniors/links.php) once it appears as a search result.
 
 ## Site to-dos (need Micaiah)
@@ -75,6 +77,8 @@ Build new pages to fit this map so related searches share one page and every pag
 - Google Search Console verification code → `config.json` `search_console_verification`
 
 ## Done
+
+- 2026-12-06: Guide "Medicare and hospital beds: rent vs. own, in plain English" (/guides/medicare-hospital-bed/), from Medicare.gov and CMS only (backlog item 11), linked from the borrowing guide.
 
 - 2026-12-05: Borrowing guide update: printable call checklist (backlog item 13), the two regional assistive technology centers with the counties each covers (tn.gov office list), and a link to `/tennessee/wheelchairs/`.
 

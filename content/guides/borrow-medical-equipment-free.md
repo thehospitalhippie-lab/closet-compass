@@ -32,7 +32,7 @@ In Tennessee you'll find everything from a church "equipment library" in Nashvil
 
 ## Step 2: Check your coverage (if you have time)
 
-If a doctor prescribes it, **Medicare Part B covers some durable medical equipment for use at home**. For items like wheelchairs and hospital beds, Medicare usually *rents* the item from a Medicare-enrolled supplier for up to 13 months of continuous use, and then it becomes yours.
+If a doctor prescribes it, **Medicare Part B covers some durable medical equipment for use at home**. For items like wheelchairs and hospital beds, Medicare usually *rents* the item from a Medicare-enrolled supplier for up to 13 months of continuous use, and then it becomes yours. Our plain-English guide to [Medicare and hospital beds]({{ url('/guides/medicare-hospital-bed/') }}) explains renting, ownership and repairs.
 
 Borrowing still makes sense in plenty of situations: you need something today, the item isn't covered, the copay is out of reach, or you only need it for a short recovery. If you have a condition that will change over time, there's another reason to borrow early. Medicare generally pays for a new wheelchair only about once every five years, so some clinicians suggest borrowing a basic manual chair at first and saving that benefit for the more specialized chair you may need later.
 
