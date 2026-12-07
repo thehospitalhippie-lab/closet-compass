@@ -7,22 +7,23 @@
 <section class="page-head wrap">
   <p class="eyebrow">{{ view.eyebrow }}</p>
   <h1>{{ page.title }}</h1>
-  <p class="lede">These {{ view.listings | length }} Tennessee closets and ministries say they lend wheelchairs. Most are free. What's on the shelf changes week to week, so call before you go.</p>
+  <p class="lede">These {{ view.listings | length }} Tennessee closets and ministries say they lend {{ view.plural }}. {{ view.cost_line }} What's on the shelf changes week to week, so call before you go.</p>
   <p class="muted">Updated {{ view_updated }}. Each listing shows where its details came from and when we last checked.</p>
 </section>
 
 <section class="wrap">
   <div class="callout section">
     <h2>Before you call</h2>
-    <p>Ask your doctor, nurse or therapist what kind and size of wheelchair is right. Then have these questions ready:</p>
+    <p>{{ view.care_line | replace('{medicare}', url('/guides/medicare-hospital-bed/')) | safe }} Then have these questions ready:</p>
     <ul>
       <li>Do you have {{ view.noun }} available now? If not, can I join a waiting list?</li>
-      <li>What kinds do you have: standard, lightweight transport chair, or power chair?</li>
+      <li>{{ view.kinds_question }}</li>
       <li>How long can I keep it, and what do I do when I'm done?</li>
       <li>Do I need to fill out a form, sign a waiver, or bring a prescription?</li>
       <li>Is it free, or do you ask for a donation?</li>
       <li>Can you deliver, or do I need to pick it up? What are your hours?</li>
-    </ul>
+      {% for q in view.extra_questions %}<li>{{ q }}</li>
+      {% endfor %}    </ul>
   </div>
 
   {% for key, name in region_names.items() %}
@@ -39,8 +40,8 @@
 
   <section class="callout section">
     <h2>None near you?</h2>
-    <p>This page only shows places whose own website or a news story says they lend wheelchairs. Other closets lend general equipment and may have one, so check the <a href="{{ url('/tennessee/') }}">full Tennessee directory</a>, including the statewide programs. Our guide on <a href="{{ url('/guides/borrow-medical-equipment-free/') }}">how to borrow medical equipment free</a> covers other routes. Have a wheelchair to pass on? See <a href="{{ url('/guides/donate-medical-equipment/') }}">how to donate medical equipment in Tennessee</a>.</p>
-    <p>Know a place that lends wheelchairs and isn't here? <a href="{{ url('/suggest/') }}">Tell us about it</a>.</p>
+    <p>This page only shows places whose own website or a news story says they lend {{ view.plural }}. Other closets lend general equipment and may have one, so check the <a href="{{ url('/tennessee/') }}">full Tennessee directory</a>, including the statewide programs. Our guide on <a href="{{ url('/guides/borrow-medical-equipment-free/') }}">how to borrow medical equipment free</a> covers other routes. {{ view.pass_on }} See <a href="{{ url('/guides/donate-medical-equipment/') }}">how to donate medical equipment in Tennessee</a>.</p>
+    <p>Know a place that lends {{ view.plural }} and isn't here? <a href="{{ url('/suggest/') }}">Tell us about it</a>.</p>
   </section>
 </section>
 {% endblock %}

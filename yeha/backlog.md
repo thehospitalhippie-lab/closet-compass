@@ -17,7 +17,6 @@ Build new pages to fit this map so related searches share one page and every pag
 
 1. **Upgrade Christ Church Nashville to `official`.** (2026-12-04: the church now uses christchurchnashville.org; its Find Care page lists the Medical Equipment Ministry but only links to a Church Center registration page, which hasn't come up as a search result. Search for that page, or a ministry page with what it lends and how donations work.) 2026-12-05: site: and ministry-name searches return the church's Elder Care and Respite Care registration pages, but still not the Medical Equipment Ministry one (events/3173033); the Elder Care page doesn't mention equipment.
 2. **Middle TN leads to verify and add:** Empower Tennessee (center for independent living, Nashville); FiftyForward senior centers (ask about equipment); Williamson County senior services; Rutherford County / Murfreesboro church closets; Gallatin (see the Hartsville Pike lead below); Wilson County (Lebanon); Montgomery County (Clarksville); Maury County (Columbia); Lions Clubs of Middle TN. Tip (2026-11-28): county-name searches return mostly sellers; closets turn up on church websites and county special-needs resource pages, so search for those.
-4. **Item view `/tennessee/hospital-beds/`.** The build already supports item views (`ITEM_VIEWS` in build.py); add a "hospital-beds" entry (match "bed", but check it doesn't catch "bed rails") once 4+ non-directory listings lend beds. Today only White House, Spark and Roan Creek do, so verify one more bed lender first.
 5. **Guide: "Medical equipment you can't donate (and what to do instead)"** (`/guides/what-you-cant-donate/`, links up to the donation pillar). Which items Tennessee closets on our list say they refuse (hospital beds, CPAP/BiPAP, oxygen, used commodes and so on), from each closet's own page, plus where those items can go (supplier pickup for rentals, manufacturer programs). *(Competitor gap, 2026-11-28: MoneyCrashers and the ALS Association both cover this nationally; nobody does it for Tennessee.)*
 6. **Guide: "Where to donate a hospital bed in Nashville."** (`/guides/donate-hospital-bed-nashville/`, links up to the donation pillar) Needs at least 3 verified Middle TN places that take beds. Cover pickup and what to ask.
 7. **East TN leads:** Hope Medical Equipment Ministry (Knoxville area, a third-party list gives 865-202-9022; verify); Disability Resource Center (Knoxville); Tri-Cities church closets (Johnson City, Kingsport, Bristol). Knoxville is the first city page to aim for (`/tennessee/knoxville/` at 4+ verified listings), since SeniorsMobility and AARP already list Knoxville-area closets; check Knox County's senior services loan-closet page first.
@@ -34,7 +33,6 @@ Build new pages to fit this map so related searches share one page and every pag
 - Lead (2026-11-09): Empower Tennessee shows no equipment loan in searches; call/ask before listing. Hope Medical Equipment Ministry: a seniorsmobility.org list says free loans, location unknown; find its own page.
 - Lead (2026-11-11): Knoxville Office on Aging reportedly runs loan closets (resource-guide mention); find the city/county page.
 - Lead (2026-11-13): DDA Innovation Centers (wheelchair seating; Arlington, Nashville, Greeneville) reportedly went to online-only applications Nov 1, 2026; verify on tn.gov and consider a short note in the borrowing guide's "No loan closet near you?" section.
-- Lead: a third-party 2023 list mentions a Tennessee church parish closet with hospital beds ("Church of Incarnation"); find the church's own page.
 - Check (2026-11-15): a directory note says Goodwill Chattanooga requires a prescription for wheelchair or power-chair loans; confirm on Goodwill's own page and add to the listing's loan_terms if true.
 - Lead (2026-11-29, still open): Hartsville Pike Church of Christ medical equipment ministry (744 Hartsville Pike, Gallatin; Tuesdays 9–1 or by appointment, per the Sumner County Special Needs Collaborative's Accessibility & Mobility page). That page doesn't say what it lends or whether it takes donations; find the church's own page before listing.
 - Check (2026-11-28): upgrade the two new Sumner County listings. White House Church of Christ has two phone numbers in its sources (615-672-4610 on the county list, 615-398-0904 in a Feb 2024 story) and only 2024 hours; Hendersonville Church of Christ is directory-only. Find each church's own page (search for whcoc.com, or the church name plus "medical equipment") and set them to official.
@@ -66,6 +64,10 @@ Build new pages to fit this map so related searches share one page and every pag
 - Idea (2026-12-06): the Bradley County veterans warehouse story still only returns the over-long NewsChannel 9 link; search for the volunteer group's own name instead of the story title.
 - Idea (2026-12-05): the Knox County Senior Services page (knoxcounty.org/seniors) and a Carter Senior Center newsletter don't mention loan closets; next try its Links page (knoxcounty.org/seniors/links.php) once it appears as a search result.
 
+- Idea (2026-12-07): Catholic Diocese of Memphis's Community Health page (cdom.org/community-health/) is how the Collierville closet turned up. Search the Diocese of Nashville and Diocese of Knoxville for similar community-health or parish-ministry pages; they could add bed lenders and Knoxville listings.
+- Idea (2026-12-07): the Church of the Incarnation listing rests on the diocese page (last modified Feb 2023). Look for the parish's own ministry page (incarnationchurch.com) to confirm the closet is still running, its hours, and whether it takes donations.
+- Idea (2026-12-07): Shelby County now has 3 listings (Mid-South ACT, Idlewild, Incarnation in Collierville). One more verified Memphis-area closet would allow a `/tennessee/memphis/` page.
+
 ## Site to-dos (need Micaiah)
 
 - ~~Network access for nightly runs~~ **Resolved 2026-11-26, nothing for Micaiah to do:** the blocked sources were the shell (curl) having no internet in scheduled runs, not the sites. WebFetch reaches tn.gov; YEHA.md now says to read sources with WebSearch/WebFetch only.
@@ -77,6 +79,8 @@ Build new pages to fit this map so related searches share one page and every pag
 - Google Search Console verification code → `config.json` `search_console_verification`
 
 ## Done
+
+- 2026-12-07: Item view `/tennessee/hospital-beds/` (backlog item 4; 4 sourced bed lenders), made possible by adding Church of the Incarnation (Collierville) from the Catholic Diocese of Memphis page; closes the "Church of Incarnation" lead. Linked from the directory, the borrowing guide and the Medicare bed guide.
 
 - 2026-12-06: Guide "Medicare and hospital beds: rent vs. own, in plain English" (/guides/medicare-hospital-bed/), from Medicare.gov and CMS only (backlog item 11), linked from the borrowing guide.
 

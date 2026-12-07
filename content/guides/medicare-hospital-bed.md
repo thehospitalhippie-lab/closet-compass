@@ -86,6 +86,9 @@ Only a few Tennessee closets on our list say they lend hospital beds, and supply
 - [Spark (Knoxville)]({{ url('/tennessee/') }}#spark-knoxville) lists hospital beds among the equipment it passes on.
 - [White House Church of Christ (Sumner County)]({{ url('/tennessee/') }}#white-house-church-of-christ) has lent medical-grade beds.
 - [Roan Creek Baptist (Mountain City)]({{ url('/tennessee/') }}#roan-creek-baptist-mountain-city) has hospital beds some of the time and keeps a waiting list.
+- [Church of the Incarnation (Collierville)]({{ url('/tennessee/') }}#church-of-the-incarnation-collierville) runs a lending closet for the Catholic Diocese of Memphis that lists hospital beds.
+
+All of them are on one page: [free hospital bed loans in Tennessee]({{ url('/tennessee/hospital-beds/') }}).
 
 For more places and the questions to ask, see [how to borrow medical equipment for free]({{ url('/guides/borrow-medical-equipment-free/') }}) or browse the full [Tennessee directory]({{ url('/tennessee/') }}).
 

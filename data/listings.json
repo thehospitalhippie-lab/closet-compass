@@ -604,5 +604,42 @@
       }
     ],
     "last_checked": "2026-12-03"
+  },
+  {
+    "id": "church-of-the-incarnation-collierville",
+    "name": "Church of the Incarnation (Catholic Diocese of Memphis) — Medical Equipment Lending Closet",
+    "region": "west",
+    "city": "Collierville",
+    "county": "Shelby",
+    "address": "360 Bray Station Road, Collierville, TN 38017",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Hospital beds",
+      "Other durable medical equipment and supplies"
+    ],
+    "serves": "People in the wider community, not just parishioners. The diocese says items go out based on need and what's available.",
+    "cost": "Ask",
+    "loan_terms": "Ask",
+    "accepts_donations": "ask",
+    "phone": "901-853-7468",
+    "email": "",
+    "website": "https://cdom.org/community-health/",
+    "hours": "",
+    "notes": "The Catholic Diocese of Memphis lists this lending closet under its community health ministries and names Church of the Incarnation Parish as the contact. Call the parish to ask what's on hand, how long you can keep it, and whether they take donations. For general questions, the diocese's Department of Pastoral Care is at 901-373-1222. The diocese page doesn't give the closet's hours.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Catholic Diocese of Memphis: Community Health (Medical Equipment Lending Closet Ministry; checked Dec 7, 2026)",
+        "url": "https://cdom.org/community-health/"
+      },
+      {
+        "title": "Discover Mass: Church of the Incarnation, Collierville TN (address and phone; checked Dec 7, 2026)",
+        "url": "https://discovermass.com/church/church-of-the-incarnation-collierville-tn"
+      }
+    ],
+    "last_checked": "2026-12-07"
   }
 ]

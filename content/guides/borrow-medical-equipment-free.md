@@ -11,7 +11,7 @@ updated: 2026-12-05
 ## The short version
 
 1. **Get specific** about the item and size you need.
-2. **Call the closest closet** in the [Tennessee directory]({{ url('/tennessee/') }}) and ask if it's in stock. Need a wheelchair? Start with the [closets that lend wheelchairs]({{ url('/tennessee/wheelchairs/') }}).
+2. **Call the closest closet** in the [Tennessee directory]({{ url('/tennessee/') }}) and ask if it's in stock. Need a wheelchair? Start with the [closets that lend wheelchairs]({{ url('/tennessee/wheelchairs/') }}). Need a hospital bed? See the [closets that lend hospital beds]({{ url('/tennessee/hospital-beds/') }}).
 3. **Ask the five questions** below before you drive over. There's a [printable checklist](#printable-checklist) at the end.
 4. **Inspect and photograph** the item at pickup.
 5. **Return it clean** when you're done, because someone else is waiting.

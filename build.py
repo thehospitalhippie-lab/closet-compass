@@ -67,6 +67,26 @@ ITEM_VIEWS = {
         title="Free wheelchair loans in Tennessee",
         eyebrow="Directory · Wheelchairs",
         description="Tennessee loan closets and church ministries that lend wheelchairs, most of them free. Every listing is sourced and dated.",
+        plural="wheelchairs",
+        cost_line="Most are free.",
+        care_line="Ask your doctor, nurse or therapist what kind and size of wheelchair is right.",
+        kinds_question="What kinds do you have: standard, lightweight transport chair, or power chair?",
+        extra_questions=[],
+        pass_on="Have a wheelchair to pass on?",
+    ),
+    # match is a regex: "\\bbeds\\b" catches "Hospital beds" and "Medical-grade beds" but not "Bed rails" or "Bedside commodes".
+    "hospital-beds": dict(
+        match=r"\bbeds\b",
+        noun="a hospital bed",
+        title="Free hospital bed loans in Tennessee",
+        eyebrow="Directory · Hospital beds",
+        description="Tennessee loan closets and church ministries that lend hospital beds. Every listing is sourced and dated. Call first: beds go fast.",
+        plural="hospital beds",
+        cost_line="Some are free, and some ask for a donation, so ask about cost when you call.",
+        care_line="Ask your doctor, nurse or therapist whether a hospital bed is right, and whether you need rails or a special mattress. If Medicare may pay, read our <a href=\"{medicare}\">Medicare hospital bed guide</a> too.",
+        kinds_question="Is it manual, semi-electric or fully electric? Does it come with a mattress and rails?",
+        extra_questions=["Beds are big and heavy. Can you deliver and set it up, or do I need a truck and two helpers?"],
+        pass_on="Have a hospital bed to pass on?",
     ),
 }
 
@@ -74,7 +94,7 @@ ITEM_VIEWS = {
 def item_view_listings(listings, match):
     return [l for l in listings
             if "borrow" in l["offers"] and l["confidence"] != "directory"
-            and any(match in e.lower() for e in l["equipment"])]
+            and any(re.search(match, e.lower()) for e in l["equipment"])]
 
 
 def human_date(value):
