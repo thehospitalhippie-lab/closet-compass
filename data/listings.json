@@ -58,11 +58,11 @@
     "loan_terms": "Equipment is placed with people who need it; ask about returns.",
     "accepts_donations": "yes",
     "phone": "615-242-4091",
-    "email": "",
+    "email": "family_support@ucpnashville.org",
     "website": "",
     "hours": "Call to ask — a nonprofit listing says there are no set public hours.",
     "notes": "Collects, repairs and refurbishes used equipment. Volunteers sometimes deliver.",
-    "confidence": "news",
+    "confidence": "official",
     "sources": [
       {
         "title": "NewsChannel 5: UCP Equipment Exchange (Ms. Cheap segment)",
@@ -79,9 +79,13 @@
       {
         "title": "GivingConnection: United Cerebral Palsy of Middle TN (listing not yet verified by the nonprofit)",
         "url": "https://givingconnection-production.herokuapp.com/locations/570"
+      },
+      {
+        "title": "Confirmed by email with the organization (Dec 2026)",
+        "url": "https://newschannel5.com/talk-of-the-town/the-most-asked-about-ms-cheap-segment"
       }
     ],
-    "last_checked": "2026-11-05"
+    "last_checked": "2026-12-08"
   },
   {
     "id": "hillwood-presbyterian-nashville",
