@@ -1,5 +1,5 @@
 ---
-title: "Medicare and hospital beds: rent vs. own, in plain English"
+title: Medicare and hospital beds: rent vs. own, in plain English
 description: How Medicare pays for a hospital bed at home, why it rents first, when the bed becomes yours, who fixes it, and how hospice is different. Sourced from Medicare and CMS.
 path: /guides/medicare-hospital-bed/
 kind: guide

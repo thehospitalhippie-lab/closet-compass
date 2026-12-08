@@ -22,7 +22,7 @@ Build new pages to fit this map so related searches share one page and every pag
 7. **East TN leads:** Hope Medical Equipment Ministry (Knoxville area, a third-party list gives 865-202-9022; verify); Disability Resource Center (Knoxville); Tri-Cities church closets (Johnson City, Kingsport, Bristol). Knoxville is the first city page to aim for (`/tennessee/knoxville/` at 4+ verified listings), since SeniorsMobility and AARP already list Knoxville-area closets; check Knox County's senior services loan-closet page first.
 8. **West TN leads:** Church Health (Memphis), whose donation program a third-party list mentions (verify); Memphis Center for Independent Living; Jackson Center for Independent Living.
 9. **Southeast TN leads:** Tri-State Resource & Advocacy (Chattanooga CIL); closets in Cleveland TN. Confirm that Goodwill HELPs is still running, and its current rules. Goodwill Chattanooga's equipment exchange is the anchor for a later `/tennessee/chattanooga/` page (AARP covers it).
-10. **Statewide:** MDA equipment program; VA equipment for veterans (Tennessee Valley Healthcare System, Memphis VA, Mountain Home VA); the Area Agencies on Aging & Disability, as referral sources. Then write `/guides/tennessee-assistive-technology-program/` (what TTAP is, its regional technology access centers and who can borrow, from tn.gov and each center's own page) and `/guides/equipment-programs-als-mda/` (disease-specific loan programs, from each organization's own page). *(Competitor gap, 2026-11-28: SeniorsMobility and AARP both point people to these programs.)*
+10. **Statewide:** VA equipment for veterans (Tennessee Valley Healthcare System, Memphis VA, Mountain Home VA); the Area Agencies on Aging & Disability, as referral sources. Then write `/guides/tennessee-assistive-technology-program/` (what TTAP is, its regional technology access centers and who can borrow, from tn.gov and each center's own page). (MDA and the ALS/MDA guide done 2026-12-08.)
 12. **Guide: "Free hospital beds in Tennessee: borrow, Medicare, or donate"** (`/guides/free-hospital-bed-tennessee/`, 2000+ words, links to the Medicare guide and the donation pillar). Only closets on our list that state they lend beds, plus what Medicare covers (CMS only). Write it after the Medicare guide so the two split cleanly: this one is "where to get a bed," the Medicare one is "who pays." *(Competitor gap, 2026-11-28: SeniorsMobility and AARP both target free hospital beds.)*
 14. **Guide: "How to start a medical equipment loan closet at your church."** (`/guides/start-a-loan-closet/`, links up to the donation pillar) Supply side; likely to earn links.
 15. **City pages** (`/tennessee/<city>/`), each only once the area has 4+ verified listings: Nashville, Knoxville, Chattanooga, Memphis.
@@ -68,6 +68,10 @@ Build new pages to fit this map so related searches share one page and every pag
 - Idea (2026-12-07): the Church of the Incarnation listing rests on the diocese page (last modified Feb 2023). Look for the parish's own ministry page (incarnationchurch.com) to confirm the closet is still running, its hours, and whether it takes donations.
 - Idea (2026-12-07): Shelby County now has 3 listings (Mid-South ACT, Idlewild, Incarnation in Collierville). One more verified Memphis-area closet would allow a `/tennessee/memphis/` page.
 
+- Idea (2026-12-08): the ALS/MDA guide could add other disease-specific programs once each one's own page shows a Tennessee equipment loan or grant (for example a National MS Society or Parkinson's group page). Don't add national programs without a Tennessee tie.
+- Note (2026-12-08): dead ends, don't repeat: Pleasant Grove Church of Christ H.E.L.P. is Morrow County, Ohio; Dresden UMC "First Aid Closet" is New York; Goodwill's statewide HELP is Arkansas; Covenant Health's disability page lists only Spark for equipment; Knox Focus Office on Aging stories (2015) don't mention loan closets.
+- Idea (2026-12-08): build.py shows front-matter quote marks literally (it splits on the first colon), so never wrap a title in quotes; consider having parse_front_matter strip matching outer quotes.
+
 ## Site to-dos (need Micaiah)
 
 - ~~Network access for nightly runs~~ **Resolved 2026-11-26, nothing for Micaiah to do:** the blocked sources were the shell (curl) having no internet in scheduled runs, not the sites. WebFetch reaches tn.gov; YEHA.md now says to read sources with WebSearch/WebFetch only.
@@ -79,6 +83,8 @@ Build new pages to fit this map so related searches share one page and every pag
 - Google Search Console verification code → `config.json` `search_console_verification`
 
 ## Done
+
+- 2026-12-08: Guide "Equipment help for ALS and muscular dystrophy in Tennessee" (/guides/equipment-programs-als-mda/; the MDA and ALS/MDA guide part of backlog item 10), linked from the borrowing guide.
 
 - 2026-12-07: Item view `/tennessee/hospital-beds/` (backlog item 4; 4 sourced bed lenders), made possible by adding Church of the Incarnation (Collierville) from the Catholic Diocese of Memphis page; closes the "Church of Incarnation" lead. Linked from the directory, the borrowing guide and the Medicare bed guide.
 

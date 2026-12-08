@@ -39,7 +39,7 @@ Borrowing still makes sense in plenty of situations: you need something today, t
 ## Step 3: Call and ask these five questions
 
 1. **Do you have the item right now?** Inventory depends on donations and changes daily. Ask if there's a waiting list.
-2. **Who can borrow?** Some closets serve anyone. Others serve one town or county, one diagnosis, or members only. For example, the ALS Association's Tennessee loan closet serves people living with ALS.
+2. **Who can borrow?** Some closets serve anyone. Others serve one town or county, one diagnosis, or members only. For example, the ALS Association's Tennessee loan closet serves people living with ALS. Our guide to [equipment help for ALS and muscular dystrophy]({{ url('/guides/equipment-programs-als-mda/') }}) covers that closet and MDA's equipment grant.
 3. **What does it cost?** It may be free, a suggested donation, or a refundable deposit.
 4. **Do I need anything?** Some programs ask for a prescription for wheelchairs or power chairs. Others want a photo ID or a short form.
 5. **How long can I keep it, and how do I return it?** Ask about delivery and pickup, too. A few volunteer-run closets will deliver.
