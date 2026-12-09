@@ -22,11 +22,10 @@ Build new pages to fit this map so related searches share one page and every pag
 7. **East TN leads:** Hope Medical Equipment Ministry (Knoxville area, a third-party list gives 865-202-9022; verify); Disability Resource Center (Knoxville); Tri-Cities church closets (Johnson City, Kingsport, Bristol). Knoxville is the first city page to aim for (`/tennessee/knoxville/` at 4+ verified listings), since SeniorsMobility and AARP already list Knoxville-area closets; check Knox County's senior services loan-closet page first.
 8. **West TN leads:** Church Health (Memphis), whose donation program a third-party list mentions (verify); Memphis Center for Independent Living; Jackson Center for Independent Living.
 9. **Southeast TN leads:** Tri-State Resource & Advocacy (Chattanooga CIL); closets in Cleveland TN. Confirm that Goodwill HELPs is still running, and its current rules. Goodwill Chattanooga's equipment exchange is the anchor for a later `/tennessee/chattanooga/` page (AARP covers it).
-10. **Statewide:** VA equipment for veterans (Tennessee Valley Healthcare System, Memphis VA, Mountain Home VA); the Area Agencies on Aging & Disability, as referral sources. Then write `/guides/tennessee-assistive-technology-program/` (what TTAP is, its regional technology access centers and who can borrow, from tn.gov and each center's own page). (MDA and the ALS/MDA guide done 2026-12-08.)
+10. **Statewide:** the Area Agencies on Aging & Disability, as referral sources. Then write `/guides/tennessee-assistive-technology-program/` (what TTAP is, its regional technology access centers and who can borrow, from tn.gov and each center's own page). (MDA and the ALS/MDA guide done 2026-12-08.)
 12. **Guide: "Free hospital beds in Tennessee: borrow, Medicare, or donate"** (`/guides/free-hospital-bed-tennessee/`, 2000+ words, links to the Medicare guide and the donation pillar). Only closets on our list that state they lend beds, plus what Medicare covers (CMS only). Write it after the Medicare guide so the two split cleanly: this one is "where to get a bed," the Medicare one is "who pays." *(Competitor gap, 2026-11-28: SeniorsMobility and AARP both target free hospital beds.)*
 14. **Guide: "How to start a medical equipment loan closet at your church."** (`/guides/start-a-loan-closet/`, links up to the donation pillar) Supply side; likely to earn links.
 15. **City pages** (`/tennessee/<city>/`), each only once the area has 4+ verified listings: Nashville, Knoxville, Chattanooga, Memphis.
-16. **Guide: "Medical equipment for veterans in Tennessee."** (`/guides/medical-equipment-for-veterans/`, links up to `/tennessee/`)
 17. **Guide: "Borrowing equipment for recovery after hip or knee surgery in Tennessee"** (`/guides/borrow-equipment-after-surgery/`, blue ocean: no competitor covers it locally). Logistics only: the items people commonly borrow (walker, shower chair, raised toilet seat), which closets on our list lend them, what to ask, and "follow your surgeon's and therapist's list." No medical advice.
 
 - Lead (2026-11-09): AARP article says five regional Tennessee technology access centers lend equipment incl. hospital beds (East TN Technology Access Center, Knoxville); find each center's own page.
@@ -71,6 +70,9 @@ Build new pages to fit this map so related searches share one page and every pag
 - Idea (2026-12-08): the ALS/MDA guide could add other disease-specific programs once each one's own page shows a Tennessee equipment loan or grant (for example a National MS Society or Parkinson's group page). Don't add national programs without a Tennessee tie.
 - Note (2026-12-08): dead ends, don't repeat: Pleasant Grove Church of Christ H.E.L.P. is Morrow County, Ohio; Dresden UMC "First Aid Closet" is New York; Goodwill's statewide HELP is Arkansas; Covenant Health's disability page lists only Spark for equipment; Knox Focus Office on Aging stories (2015) don't mention loan closets.
 - Idea (2026-12-08): build.py shows front-matter quote marks literally (it splits on the first colon), so never wrap a title in quotes; consider having parse_front_matter strip matching outer quotes.
+- Idea (2026-12-09): the veterans guide gives no phone for VA PSAS offices or the VA health benefits hotline, because the VA pages read tonight left them blank. Find each Tennessee PSAS page's phone (Tennessee Valley has its own PSAS page; search for it) and the hotline number on a VA result page, then add them.
+- Idea (2026-12-09): HISA amounts come from a non-Tennessee VA page (Apr 2026) and a 2019 fact sheet. Re-check on a newer prosthetics.va.gov page that shows up in results, and update the veterans guide if the limits have changed.
+- Note (2026-12-09): dead ends, don't repeat: knoxtntoday "?p=182499" is Mobility Plus (a paid rental business); knoxvillechamber "?p=23267" is the CAC Office on Aging member page with no loan closet; St. Paul's Episcopal Murfreesboro "Need Assistance" page and MTSU's Murfreesboro community resources list name no equipment closet.
 
 ## Site to-dos (need Micaiah)
 
@@ -83,6 +85,8 @@ Build new pages to fit this map so related searches share one page and every pag
 - Google Search Console verification code → `config.json` `search_console_verification`
 
 ## Done
+
+- 2026-12-09: Guide "Medical equipment for veterans in Tennessee" (/guides/medical-equipment-for-veterans/; backlog item 16 and the VA part of item 10): VA health care enrollment, PSAS equipment and referral, Tennessee VA systems, the HISA home-change grant, and loan closets while you wait. Linked from the directory and the borrowing guide.
 
 - 2026-12-08: Guide "Equipment help for ALS and muscular dystrophy in Tennessee" (/guides/equipment-programs-als-mda/; the MDA and ALS/MDA guide part of backlog item 10), linked from the borrowing guide.
 

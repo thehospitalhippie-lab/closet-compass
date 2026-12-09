@@ -63,6 +63,7 @@ Return the item on time unless you've arranged otherwise, and clean it first. If
     - **Middle and West Tennessee:** the [STAR Center in Jackson]({{ url('/tennessee/') }}#star-center-jackson), 731-668-3888 (toll-free 800-464-5619). It covers counties from Shelby and Madison east to Davidson, Rutherford, Williamson, Sumner, Wilson, Montgomery, Maury and Putnam, so it's the place to call from Nashville or Memphis too.
     - **Southeast and East Tennessee:** [Signal Centers in Chattanooga]({{ url('/tennessee/') }}#signal-centers-at-chattanooga), 423-629-4174. It covers counties from Hamilton and Bradley to Knox, Blount, Sevier, Washington and Sullivan.
     - These centers focus on assistive technology, so ask what they have to lend or give away before you drive over.
+- **Are you a veteran?** VA health care can provide wheelchairs, walkers and other equipment with a referral. See [medical equipment for veterans in Tennessee]({{ url('/guides/medical-equipment-for-veterans/') }}).
 - **Search nationally.** [GotDME](https://gotdme.org/) is a national directory of places to borrow or donate equipment.
 - **Tell us.** If you find a closet that isn't listed, [send it in]({{ url('/suggest/') }}) so the next family can find it.
 
