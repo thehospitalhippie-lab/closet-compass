@@ -2,11 +2,14 @@
 """Quality gate for Closet Compass. Run after build.py; exits non-zero on problems.
 
 Checks:
-- every listing has the required fields, a valid region, at least one http(s) source,
-  a valid ISO last_checked date that isn't in the future, and a unique id
+- data/states.json: 2-letter codes, unique lowercase slugs that don't clash with site paths
+- every listing has the required fields, a known state, a region that state allows,
+  at least one http(s) source, a valid ISO last_checked date that isn't in the future, and a unique id
 - no listing invents contact info without a source (phone/email/website need >= 1 source)
+- every state with enough verified listings has its page built
 - every built HTML page has a <title>, a meta description and an <h1>
 - every internal link (href starting with base path or "/") resolves to a built file
+It also prints a note for each state that is still short of the listings it needs to go live.
 """
 import datetime as dt
 import json
@@ -17,14 +20,43 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs"
-REGIONS = {"middle", "east", "southeast", "west", "statewide"}
-REQUIRED = ["id", "name", "region", "city", "offers", "equipment", "serves", "cost",
+sys.path.insert(0, str(ROOT))
+from build import HOME_STATE, RESERVED_SLUGS, STATE_PAGE_MIN, load_states, state_is_published, verified_count  # noqa: E402
+
+REQUIRED = ["id", "name", "state", "region", "city", "offers", "equipment", "serves", "cost",
             "accepts_donations", "confidence", "sources", "last_checked"]
 
 problems = []
+notes = []
 
 
-def check_listings():
+def check_states():
+    try:
+        states = load_states()
+    except Exception as e:  # bad JSON or a state without name/slug
+        problems.append(f"data/states.json: {e!r}")
+        return {}
+    slugs = set()
+    for code, s in states.items():
+        if not re.fullmatch(r"[A-Z]{2}", code):
+            problems.append(f"states.json: {code} should be a 2-letter postal code like KY")
+        if not s.get("name"):
+            problems.append(f"states.json: {code} needs a name")
+        slug = s.get("slug", "")
+        if not re.fullmatch(r"[a-z]+(-[a-z]+)*", slug):
+            problems.append(f"states.json: {code} slug {slug!r} should be lowercase words joined by hyphens")
+        if slug in RESERVED_SLUGS or slug in slugs:
+            problems.append(f"states.json: {code} slug {slug!r} is reserved or already used")
+        slugs.add(slug)
+        for k, r in s["regions"].items():
+            if not (isinstance(r, dict) and r.get("name") and r.get("short")):
+                problems.append(f"states.json: {code} region {k} needs a name and a short label")
+    if HOME_STATE not in states:
+        problems.append(f"states.json: the home state {HOME_STATE} is missing")
+    return states
+
+
+def check_listings(states):
     listings = json.loads((ROOT / "data" / "listings.json").read_text())
     seen = set()
     today = dt.date.today()
@@ -36,8 +68,11 @@ def check_listings():
         if lid in seen:
             problems.append(f"listing {lid}: duplicate id")
         seen.add(lid)
-        if l.get("region") not in REGIONS:
-            problems.append(f"listing {lid}: bad region {l.get('region')}")
+        state = states.get(l.get("state"))
+        if not state:
+            problems.append(f"listing {lid}: state {l.get('state')!r} isn't in data/states.json")
+        elif l.get("region") not in state["regions"]:
+            problems.append(f"listing {lid}: region {l.get('region')!r} isn't one of {', '.join(state['regions'])} for {state['name']}")
         if l.get("confidence") not in {"official", "news", "directory"}:
             problems.append(f"listing {lid}: bad confidence {l.get('confidence')}")
         if l.get("accepts_donations") not in {"yes", "no", "ask"}:
@@ -51,6 +86,14 @@ def check_listings():
                 problems.append(f"listing {lid}: last_checked is in the future")
         except ValueError:
             problems.append(f"listing {lid}: last_checked must be YYYY-MM-DD")
+    for code, s in states.items():
+        ls = [l for l in listings if l.get("state") == code]
+        if state_is_published(code, ls):
+            if not (OUT / s["slug"] / "index.html").exists():
+                problems.append(f"{s['name']} has enough verified listings but /{s['slug']}/ isn't built; run python3 build.py")
+        elif ls:
+            notes.append(f"{s['name']}: {verified_count(ls)} of the {STATE_PAGE_MIN} verified listings it needs, "
+                         f"so /{s['slug']}/ isn't live yet (its listings are saved, not published).")
     return listings
 
 
@@ -112,8 +155,10 @@ def check_site():
 
 
 if __name__ == "__main__":
-    listings = check_listings()
+    listings = check_listings(check_states())
     check_site()
+    for n in notes:
+        print("NOTE:", n)
     if problems:
         print("CHECK FAILED:")
         for x in problems:

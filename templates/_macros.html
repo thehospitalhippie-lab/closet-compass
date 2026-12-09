@@ -8,11 +8,11 @@
 {% else %}<span class="conf conf-directory" title="Details come from a third-party directory; call to confirm">○ From a directory — call to confirm</span>{% endif %}
 {%- endmacro %}
 
-{% macro listing_card(l, region_names) -%}
+{% macro listing_card(l) -%}
 <article class="card listing" id="{{ l.id }}" data-region="{{ l.region }}" data-offers="{{ l.offers | join(' ') }}" data-text="{{ (l.name ~ ' ' ~ l.city ~ ' ' ~ l.county ~ ' ' ~ (l.equipment | join(' '))) | lower }}">
   <header>
     <h3>{{ l.name }}</h3>
-    <p class="where">{{ l.city }}{% if l.county %} · {{ l.county }} County{% endif %} · {{ region_names[l.region] }}</p>
+    <p class="where">{{ l.city }}{% if l.county %} · {{ l.county }}{% if not (l.county.endswith(' County') or l.county.endswith(' Parish') or l.county.endswith(' Borough')) %} County{% endif %}{% endif %} · {{ l.where_label }}</p>
     <p class="badges">
       {% if 'borrow' in l.offers %}{{ badge('Borrow', 'borrow') }}{% endif %}
       {% if 'donate' in l.offers or l.accepts_donations == 'yes' %}{{ badge('Takes donations', 'donate') }}{% elif l.accepts_donations == 'ask' %}{{ badge('Donations: ask', 'ask') }}{% endif %}

@@ -2,6 +2,32 @@
 
 Work top-down. One item per night. Move finished items to **Done** with the date.
 
+## State queue (added 2026-12-09)
+Micaiah chose to grow beyond Tennessee, one state at a time. Most nights, work the top state until its page is live (4+ verified listings), then move it to Done and start the next. Follow "Adding a state" in YEHA.md. Micaiah can reorder this list anytime. Default order: Tennessee's neighbors, biggest first; then Colorado, where a closet asked to be listed; then the largest states.
+
+1. Georgia
+2. North Carolina
+3. Virginia
+4. Missouri
+5. Alabama
+6. Kentucky
+7. Arkansas
+8. Mississippi
+9. Colorado (leads below)
+10. Florida
+11. Texas
+12. California
+13. New York
+14. Pennsylvania
+15. Ohio
+16. Illinois
+17. Michigan
+18. Then the remaining states, largest first.
+
+Leads for queued states:
+- Colorado (2026-12-09, from a comment on a social post; no usernames): First United Methodist Church of Fort Collins reportedly runs a "Care Closet" that lends walkers, canes, wheelchairs and shower chairs free to anyone in the community. The church is at 1005 Stover St (Neighbor to Neighbor's 2026 Larimer County resource packet lists the church's Kid's Closet there; church email domain fcfumc.net), but the Care Closet wasn't on the church's site or in local resource lists on Dec 9. Confirm it on the church's own page, or by email with the church, before listing. Searches for "Care Closet" also return a different Care Closet on Vashon Island, Washington; don't mix them up.
+- Colorado (2026-12-09): the same Neighbor to Neighbor packet lists Disabled Resource Services in Loveland (drsnoco.org) as offering loan-out medical equipment; find DRS's own page. The City of Fort Collins recycling page lists an American Legion post in Fort Collins that takes donated wheelchairs.
+
 ## Site structure (planned 2026-11-28)
 Build new pages to fit this map so related searches share one page and every page is within 3 clicks of home. Keep existing URLs. Each new page links up to its pillar; pillars link to each other and to /tennessee/.
 - Pillar `/tennessee/` (loan closets directory) → city pages `/tennessee/<city>/` (only at 4+ verified listings), veterans `/guides/medical-equipment-for-veterans/`
@@ -73,6 +99,7 @@ Build new pages to fit this map so related searches share one page and every pag
 - Idea (2026-12-09): the veterans guide gives no phone for VA PSAS offices or the VA health benefits hotline, because the VA pages read tonight left them blank. Find each Tennessee PSAS page's phone (Tennessee Valley has its own PSAS page; search for it) and the hotline number on a VA result page, then add them.
 - Idea (2026-12-09): HISA amounts come from a non-Tennessee VA page (Apr 2026) and a 2019 fact sheet. Re-check on a newer prosthetics.va.gov page that shows up in results, and update the veterans guide if the limits have changed.
 - Note (2026-12-09): dead ends, don't repeat: knoxtntoday "?p=182499" is Mobility Plus (a paid rental business); knoxvillechamber "?p=23267" is the CAC Office on Aging member page with no loan closet; St. Paul's Episcopal Murfreesboro "Need Assistance" page and MTSU's Murfreesboro community resources list name no equipment closet.
+- Idea (2026-12-09): the first Tennessee listings pass 90 days in early Feb 2027, while most nights now go to new states. Re-verify Tennessee listings on nights when the state work is blocked, so the oldest don't go stale.
 
 ## Site to-dos (need Micaiah)
 
@@ -85,6 +112,8 @@ Build new pages to fit this map so related searches share one page and every pag
 - Google Search Console verification code → `config.json` `search_console_verification`
 
 ## Done
+
+- 2026-12-09: Multi-state support (at Micaiah's request): `data/states.json`, a `state` on every listing, state pages at `/<slug>/` that go live at 4+ verified listings, and a `/states/` hub once a second state is live. Tennessee pages unchanged. YEHA.md "Adding a state" and the State queue above.
 
 - 2026-12-09: Guide "Medical equipment for veterans in Tennessee" (/guides/medical-equipment-for-veterans/; backlog item 16 and the VA part of item 10): VA health care enrollment, PSAS equipment and referral, Tennessee VA systems, the HISA home-change grant, and loan closets while you wait. Linked from the directory and the borrowing guide.
 

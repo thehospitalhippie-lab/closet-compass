@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head wrap">
+  <p class="eyebrow">Directory</p>
+  <h1>{{ page.title }}</h1>
+  <p class="lede">{{ page.description }}</p>
+</section>
+
+<section class="wrap section">
+  <ul class="region-grid">
+    {% for s in states %}
+    <li><a class="region-link" href="{{ url(s.path) }}"><strong>{{ s.name }}</strong><span>{{ s.count }} {{ 'place' if s.count == 1 else 'places' }} · checked {{ s.updated | human_date }}</span></a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="wrap">
+  <div class="callout section">
+    <h2>Don't see your state?</h2>
+    <p>Closet Compass started in {{ home_state.name }} and adds a state once we've checked at least four places there against their own websites or news coverage. Until yours is here, ask the social worker or discharge planner at your hospital, hospice or home health agency, or search the national <a href="https://gotdme.org/" rel="noopener">GotDME</a> directory. Know a closet we should add? <a href="{{ url('/suggest/') }}">Tell us about it</a>.</p>
+  </div>
+</section>
+{% endblock %}

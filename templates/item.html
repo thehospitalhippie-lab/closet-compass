@@ -7,7 +7,7 @@
 <section class="page-head wrap">
   <p class="eyebrow">{{ view.eyebrow }}</p>
   <h1>{{ page.title }}</h1>
-  <p class="lede">These {{ view.listings | length }} Tennessee closets and ministries say they lend {{ view.plural }}. {{ view.cost_line }} What's on the shelf changes week to week, so call before you go.</p>
+  <p class="lede">These {{ view.listings | length }} {{ state.name }} closets and ministries say they lend {{ view.plural }}. {{ view.cost_line }} What's on the shelf changes week to week, so call before you go.</p>
   <p class="muted">Updated {{ view_updated }}. Each listing shows where its details came from and when we last checked.</p>
 </section>
 
@@ -26,13 +26,13 @@
       {% endfor %}    </ul>
   </div>
 
-  {% for key, name in region_names.items() %}
+  {% for key, r in state.regions.items() %}
   {% set group = view.listings | selectattr('region', 'equalto', key) | list %}
   {% if group %}
   <section class="region-section" id="region-{{ key }}">
-    <h2>{{ name }} <span class="muted">({{ group | length }})</span></h2>
+    <h2>{{ r.name }} <span class="muted">({{ group | length }})</span></h2>
     <div class="card-grid">
-      {% for l in group %}{{ listing_card(l, region_short) }}{% endfor %}
+      {% for l in group %}{{ listing_card(l) }}{% endfor %}
     </div>
   </section>
   {% endif %}
@@ -40,7 +40,7 @@
 
   <section class="callout section">
     <h2>None near you?</h2>
-    <p>This page only shows places whose own website or a news story says they lend {{ view.plural }}. Other closets lend general equipment and may have one, so check the <a href="{{ url('/tennessee/') }}">full Tennessee directory</a>, including the statewide programs. Our guide on <a href="{{ url('/guides/borrow-medical-equipment-free/') }}">how to borrow medical equipment free</a> covers other routes. {{ view.pass_on }} See <a href="{{ url('/guides/donate-medical-equipment/') }}">how to donate medical equipment in Tennessee</a>.</p>
+    <p>This page only shows places whose own website or a news story says they lend {{ view.plural }}. Other closets lend general equipment and may have one, so check the <a href="{{ url(state.path) }}">full {{ state.name }} directory</a>, including the statewide programs. Our guide on <a href="{{ url('/guides/borrow-medical-equipment-free/') }}">how to borrow medical equipment free</a> covers other routes. {{ view.pass_on }} See <a href="{{ url('/guides/donate-medical-equipment/') }}">how to donate medical equipment in Tennessee</a>.</p>
     <p>Know a place that lends {{ view.plural }} and isn't here? <a href="{{ url('/suggest/') }}">Tell us about it</a>.</p>
   </section>
 </section>

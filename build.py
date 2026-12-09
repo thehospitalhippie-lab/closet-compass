@@ -35,29 +35,49 @@ from markupsafe import Markup
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs"
 
-REGION_NAMES = {
-    "middle": "Middle Tennessee (Nashville area)",
-    "east": "East Tennessee (Knoxville & Tri-Cities)",
-    "southeast": "Southeast Tennessee (Chattanooga)",
-    "west": "West Tennessee (Memphis & Jackson)",
-    "statewide": "Statewide programs",
-}
-REGION_SHORT = {
-    "middle": "Middle TN",
-    "east": "East TN",
-    "southeast": "Southeast TN",
-    "west": "West TN",
-    "statewide": "Statewide",
-}
-REGION_BLURBS = {
-    "middle": "Davidson, Williamson, Rutherford, Sumner, Wilson, Montgomery, Maury and surrounding counties.",
-    "east": "Knoxville, the Tri-Cities and the mountain counties.",
-    "southeast": "Chattanooga and the counties around it, some reaching into North Georgia.",
-    "west": "Memphis, Jackson and the rest of West Tennessee.",
-    "statewide": "Programs that serve people anywhere in Tennessee, often for a specific diagnosis or disability.",
-}
+# States live in data/states.json, keyed by 2-letter postal code:
+#   {"TN": {"name": "Tennessee", "slug": "tennessee", "regions": {...}}, "KY": {"name": "Kentucky", "slug": "kentucky"}}
+# Each listing has "state" (a key of that file) and "region" (a key of that state's regions).
+# A state with no "regions" gets default_regions(): "local" and "statewide".
+HOME_STATE = "TN"
+# A state's directory page (/<slug>/) goes live once it has this many listings
+# checked beyond a third-party directory (confidence "official" or "news").
+# Until then its listings stay in data/listings.json but aren't published anywhere.
+# The home state is always published.
+STATE_PAGE_MIN = 4
+# Top-level paths a state slug must never take.
+RESERVED_SLUGS = {"guides", "about", "suggest", "disclosures", "static", "states"}
 
-# Item views: a filtered directory page for one item, built only when at least
+
+def default_regions(state_name):
+    return {
+        "local": dict(name="Local closets and programs", short="Local",
+                      blurb=f"Church closets, nonprofits and local programs in {state_name}, listed by city."),
+        "statewide": dict(name="Statewide programs", short="Statewide",
+                          blurb=f"Programs that serve people anywhere in {state_name}, often for a specific diagnosis or disability."),
+    }
+
+
+def load_states():
+    states = json.loads((ROOT / "data" / "states.json").read_text())
+    for code, s in states.items():
+        s["code"] = code
+        s["custom_regions"] = bool(s.get("regions"))
+        if not s["custom_regions"]:
+            s["regions"] = default_regions(s["name"])
+        s["path"] = f"/{s['slug']}/"
+    return states
+
+
+def verified_count(listings):
+    return sum(1 for l in listings if l.get("confidence") != "directory")
+
+
+def state_is_published(code, listings):
+    return bool(listings) and (code == HOME_STATE or verified_count(listings) >= STATE_PAGE_MIN)
+
+
+# Item views (Tennessee only for now): a filtered directory page for one item, built only when at least
 # ITEM_VIEW_MIN listings that lend it are sourced beyond a third-party directory.
 ITEM_VIEW_MIN = 4
 ITEM_VIEWS = {
@@ -146,13 +166,47 @@ def main():
         site["site_url"] = args.site_url
     base = site.get("base_path", "").rstrip("/")
 
-    listings = json.loads((ROOT / "data" / "listings.json").read_text())
-    order = list(REGION_NAMES)
-    listings.sort(key=lambda l: (order.index(l["region"]), l["name"].lower()))
+    states = load_states()
+    by_state = {code: [] for code in states}
+    for l in json.loads((ROOT / "data" / "listings.json").read_text()):
+        code = l.get("state", HOME_STATE)
+        if code not in states:
+            print(f"WARNING: listing {l.get('id')} has state {code!r}, which isn't in data/states.json. Skipped.")
+            continue
+        by_state[code].append(l)
+
+    published = []  # states with a live page, alphabetical
+    for code, s in states.items():
+        ls = by_state[code]
+        order = list(s["regions"])
+        ls.sort(key=lambda l: (order.index(l["region"]) if l["region"] in order else len(order),
+                               l["city"].lower() if l["region"] == "local" else "", l["name"].lower()))
+        for l in ls:
+            if s["custom_regions"]:
+                l["where_label"] = s["regions"].get(l["region"], {}).get("short", s["name"])
+            elif l["region"] == "statewide":
+                l["where_label"] = f"Statewide · {s['name']}"
+            else:
+                l["where_label"] = s["name"]
+        s["listings"] = ls
+        s["count"] = len(ls)
+        s["verified"] = verified_count(ls)
+        s["active_regions"] = [k for k in order if any(l["region"] == k for l in ls)]
+        if state_is_published(code, ls):
+            s["updated"] = max(l["last_checked"] for l in ls)
+            published.append(s)
+        elif ls:
+            print(f"Not published yet: {s['name']} has {s['verified']} of the {STATE_PAGE_MIN} verified listings it needs.")
+    published.sort(key=lambda s: s["name"])
+    multi_state = len(published) > 1
+    home_state = states[HOME_STATE]
+    tn_listings = home_state["listings"]
+    listings = [l for s in published for l in s["listings"]]
     updated = max(l["last_checked"] for l in listings)
     region_counts = {}
-    for l in listings:
+    for l in tn_listings:
         region_counts[l["region"]] = region_counts.get(l["region"], 0) + 1
+    nav_directory = "/states/" if multi_state else home_state["path"]
 
     current = {"page": "/"}
 
@@ -202,7 +256,8 @@ def main():
         )
 
     def donate_list():
-        items = [l for l in listings if l.get("accepts_donations") == "yes"]
+        # Used by the Tennessee donation guides, so Tennessee listings only.
+        items = [l for l in tn_listings if l.get("accepts_donations") == "yes"]
         lis = []
         for l in items:
             contact = l.get("phone") or l.get("email") or ""
@@ -213,17 +268,17 @@ def main():
         return Markup('<ul class="mini-list">' + "".join(lis) + "</ul>")
 
     md_globals = dict(site=site, url=url, amazon=amazon, deck_box=deck_box, donate_list=donate_list,
-                      listings=listings, region_names=REGION_NAMES)
+                      listings=tn_listings, region_names={k: r["name"] for k, r in home_state["regions"].items()})
 
     item_views = {}
     for slug, v in ITEM_VIEWS.items():
-        matched = item_view_listings(listings, v["match"])
+        matched = item_view_listings(tn_listings, v["match"])
         if len(matched) >= ITEM_VIEW_MIN:
-            item_views[slug] = dict(v, slug=slug, path=f"/tennessee/{slug}/", listings=matched)
+            item_views[slug] = dict(v, slug=slug, path=f"{home_state['path']}{slug}/", listings=matched)
 
     common = dict(site=site, item_views=item_views, url=url, canonical=canonical, build_id=build_id, updated_human=human_date(updated),
-                  region_names=REGION_NAMES, region_short=REGION_SHORT, region_blurbs=REGION_BLURBS, region_counts=region_counts,
-                  listings=listings)
+                  home_state=home_state, states=published, multi_state=multi_state, nav_directory=nav_directory,
+                  region_counts=region_counts, listings=listings)
 
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -245,27 +300,38 @@ def main():
     write("/", env.get_template("home.html").render(page=page, recent_listings=recent, **common))
     pages_for_sitemap.append(("/", updated))
 
-    # Directory
-    page = dict(path="/tennessee/", title="Medical equipment loan closets in Tennessee",
-                description="Where to borrow wheelchairs, walkers, shower chairs, hospital beds and other medical equipment in Tennessee, free or low cost, and where to donate equipment. Every listing is sourced and dated.")
-    items = []
-    for i, l in enumerate(listings, 1):
-        org = {"@type": "NGO", "name": l["name"]}
-        if l.get("phone"):
-            org["telephone"] = l["phone"]
-        if l.get("website"):
-            org["url"] = l["website"]
-        if l.get("address"):
-            org["address"] = l["address"]
-        items.append({"@type": "ListItem", "position": i, "item": org})
-    current["page"] = "/tennessee/"
-    itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": page["title"], "itemListElement": items}
-    write("/tennessee/", env.get_template("directory.html").render(page=page, itemlist_jsonld=json.dumps(itemlist), **common))
-    pages_for_sitemap.append(("/tennessee/", updated))
+    # One directory page per published state (/tennessee/, /kentucky/, ...)
+    for s in published:
+        name = s["name"]
+        page = dict(path=s["path"], title=f"Medical equipment loan closets in {name}", section="directory",
+                    description=f"Where to borrow wheelchairs, walkers, shower chairs, hospital beds and other medical equipment in {name}, free or low cost, and where to donate equipment. Every listing is sourced and dated.")
+        items = []
+        for i, l in enumerate(s["listings"], 1):
+            org = {"@type": "NGO", "name": l["name"]}
+            if l.get("phone"):
+                org["telephone"] = l["phone"]
+            if l.get("website"):
+                org["url"] = l["website"]
+            if l.get("address"):
+                org["address"] = l["address"]
+            items.append({"@type": "ListItem", "position": i, "item": org})
+        current["page"] = s["path"]
+        itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": page["title"], "itemListElement": items}
+        write(s["path"], env.get_template("directory.html").render(page=page, state=s, state_listings=s["listings"],
+                                                                 itemlist_jsonld=json.dumps(itemlist), **common))
+        pages_for_sitemap.append((s["path"], s["updated"]))
+
+    # States hub, once more than one state is live
+    if multi_state:
+        page = dict(path="/states/", title="Medical equipment loan closets by state", section="directory",
+                    description="Find a free medical equipment loan closet in your state. Closet Compass adds states one at a time, and every listing is sourced and dated.")
+        current["page"] = "/states/"
+        write("/states/", env.get_template("states.html").render(page=page, **common))
+        pages_for_sitemap.append(("/states/", updated))
 
     # Item views (e.g. /tennessee/wheelchairs/)
     for slug, v in item_views.items():
-        page = dict(path=v["path"], title=v["title"], description=v["description"])
+        page = dict(path=v["path"], title=v["title"], description=v["description"], section="directory")
         current["page"] = v["path"]
         items = []
         for i, l in enumerate(v["listings"], 1):
@@ -277,7 +343,7 @@ def main():
             items.append({"@type": "ListItem", "position": i, "item": org})
         itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": v["title"], "itemListElement": items}
         v_updated = max(l["last_checked"] for l in v["listings"])
-        write(v["path"], env.get_template("item.html").render(page=page, view=v, view_updated=human_date(v_updated),
+        write(v["path"], env.get_template("item.html").render(page=page, view=v, view_updated=human_date(v_updated), state=home_state,
                                                              itemlist_jsonld=json.dumps(itemlist), **common))
         pages_for_sitemap.append((v["path"], v_updated))
 
@@ -317,7 +383,8 @@ def main():
     if site.get("custom_domain"):
         (OUT / "CNAME").write_text(site["custom_domain"].strip() + "\n")
 
-    print(f"Built {len(pages_for_sitemap)} pages, {len(listings)} listings -> {OUT}")
+    print(f"Built {len(pages_for_sitemap)} pages, {len(listings)} listings in {len(published)} "
+          f"{'state' if len(published) == 1 else 'states'} -> {OUT}")
 
 
 if __name__ == "__main__":

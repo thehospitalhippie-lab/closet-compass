@@ -5,10 +5,10 @@
 {% endblock %}
 {% block content %}
 <section class="page-head wrap">
-  <p class="eyebrow">Directory · Tennessee</p>
+  <p class="eyebrow">Directory · {{ state.name }}</p>
   <h1>{{ page.title }}</h1>
   <p class="lede">{{ page.description }}</p>
-  {% if item_views %}<p class="item-views">Looking for one item? {% for slug, v in item_views.items() %}<a href="{{ url(v.path) }}">{{ v.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+  {% if item_views and state.code == home_state.code %}<p class="item-views">Looking for one item? {% for slug, v in item_views.items() %}<a href="{{ url(v.path) }}">{{ v.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
 </section>
 
 <section class="wrap">
@@ -17,10 +17,12 @@
       <span class="sr-only">Search by city, county or item</span>
       <input type="search" id="q" placeholder="Search a city, county or item (e.g. hospital bed)" autocomplete="off">
     </label>
+    {% if state.active_regions | length > 1 %}
     <div class="chips" role="group" aria-label="Region">
       <button type="button" class="chip" data-region="all" aria-pressed="true">All</button>
-      {% for key, name in region_short.items() %}<button type="button" class="chip" data-region="{{ key }}" aria-pressed="false">{{ name }}</button>{% endfor %}
+      {% for key in state.active_regions %}<button type="button" class="chip" data-region="{{ key }}" aria-pressed="false">{{ state.regions[key].short }}</button>{% endfor %}
     </div>
+    {% endif %}
     <div class="chips" role="group" aria-label="What you need">
       <button type="button" class="chip" data-offer="all" aria-pressed="true">Borrow or donate</button>
       <button type="button" class="chip" data-offer="borrow" aria-pressed="false">I need to borrow</button>
@@ -29,14 +31,14 @@
     <p class="result-count" id="count" aria-live="polite"></p>
   </form>
 
-  {% for key, name in region_names.items() %}
-  {% set group = listings | selectattr('region', 'equalto', key) | list %}
+  {% for key, r in state.regions.items() %}
+  {% set group = state_listings | selectattr('region', 'equalto', key) | list %}
   {% if group %}
   <section class="region-section" id="region-{{ key }}" data-region-section="{{ key }}">
-    <h2>{{ name }} <span class="muted">({{ group | length }})</span></h2>
-    {% if region_blurbs.get(key) %}<p class="region-blurb">{{ region_blurbs[key] }}</p>{% endif %}
+    <h2>{{ r.name }} <span class="muted">({{ group | length }})</span></h2>
+    {% if r.blurb %}<p class="region-blurb">{{ r.blurb }}</p>{% endif %}
     <div class="card-grid">
-      {% for l in group %}{{ listing_card(l, region_short) }}{% endfor %}
+      {% for l in group %}{{ listing_card(l) }}{% endfor %}
     </div>
   </section>
   {% endif %}
@@ -44,7 +46,7 @@
 
   <section class="callout section">
     <h2>Don't see one near you?</h2>
-    <p>Ask the social worker or discharge planner at your hospital, hospice or home health agency. They often know church closets that never make it online. You can also search the national <a href="https://gotdme.org/" rel="noopener">GotDME</a> directory, or <a href="{{ url('/suggest/') }}">tell us about a closet</a> so the next family can find it. Veterans can also get equipment through VA health care: see <a href="{{ url('/guides/medical-equipment-for-veterans/') }}">medical equipment for veterans in Tennessee</a>.</p>
+    <p>Ask the social worker or discharge planner at your hospital, hospice or home health agency. They often know church closets that never make it online. You can also search the national <a href="https://gotdme.org/" rel="noopener">GotDME</a> directory, or <a href="{{ url('/suggest/') }}">tell us about a closet</a> so the next family can find it. {% if state.code == home_state.code %}Veterans can also get equipment through VA health care: see <a href="{{ url('/guides/medical-equipment-for-veterans/') }}">medical equipment for veterans in Tennessee</a>.{% else %}Veterans can also get equipment through VA health care. Our <a href="{{ url('/guides/medical-equipment-for-veterans/') }}">veterans guide</a> is written for Tennessee, but the VA steps are much the same in every state.{% endif %}{% if multi_state %} Looking in another state? <a href="{{ url('/states/') }}">See all states</a>.{% endif %}</p>
   </section>
 </section>
 {% endblock %}

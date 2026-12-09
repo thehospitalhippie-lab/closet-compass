@@ -1,7 +1,7 @@
 {
   "site_name": "Closet Compass",
-  "tagline": "Borrow or donate medical equipment in Tennessee — free.",
-  "description": "A free, source-checked directory of Tennessee loan closets where you can borrow wheelchairs, walkers, shower chairs and hospital beds, plus where to donate equipment you no longer need.",
+  "tagline": "Borrow or donate medical equipment, free. State by state, starting in Tennessee.",
+  "description": "A free, source-checked directory of loan closets where you can borrow wheelchairs, walkers, shower chairs and hospital beds, plus where to donate equipment you no longer need. It started in Tennessee and is adding states one at a time.",
   "site_url": "https://thehospitalhippie-lab.github.io",
   "base_path": "/closet-compass",
   "language": "en-US",
@@ -53,6 +53,10 @@
     "/guides/medical-equipment-for-veterans/": {
       "title": "Medical Equipment for Veterans in TN | Closet Compass",
       "description": "How Tennessee veterans get wheelchairs and walkers through VA health care, the HISA grant for ramps and showers, and where to borrow while you wait."
+    },
+    "/states/": {
+      "title": "Medical Equipment Loan Closets by State | Closet Compass",
+      "description": "Find a free medical equipment loan closet in your state: wheelchairs, walkers, shower chairs and hospital beds. Every listing sourced and dated."
     }
   }
 }

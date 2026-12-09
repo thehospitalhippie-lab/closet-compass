@@ -1,0 +1,33 @@
+{
+  "TN": {
+    "name": "Tennessee",
+    "slug": "tennessee",
+    "regions": {
+      "middle": {
+        "name": "Middle Tennessee (Nashville area)",
+        "short": "Middle TN",
+        "blurb": "Davidson, Williamson, Rutherford, Sumner, Wilson, Montgomery, Maury and surrounding counties."
+      },
+      "east": {
+        "name": "East Tennessee (Knoxville & Tri-Cities)",
+        "short": "East TN",
+        "blurb": "Knoxville, the Tri-Cities and the mountain counties."
+      },
+      "southeast": {
+        "name": "Southeast Tennessee (Chattanooga)",
+        "short": "Southeast TN",
+        "blurb": "Chattanooga and the counties around it, some reaching into North Georgia."
+      },
+      "west": {
+        "name": "West Tennessee (Memphis & Jackson)",
+        "short": "West TN",
+        "blurb": "Memphis, Jackson and the rest of West Tennessee."
+      },
+      "statewide": {
+        "name": "Statewide programs",
+        "short": "Statewide",
+        "blurb": "Programs that serve people anywhere in Tennessee, often for a specific diagnosis or disability."
+      }
+    }
+  }
+}

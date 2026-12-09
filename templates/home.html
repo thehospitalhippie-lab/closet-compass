@@ -3,11 +3,11 @@
 {% block content %}
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow">Tennessee · {{ listings | length }} places · every listing sourced</p>
+    <p class="eyebrow">{% if multi_state %}{{ states | length }} states{% else %}{{ home_state.name }}{% endif %} · {{ listings | length }} places · every listing sourced</p>
     <h1>Borrow a wheelchair, walker, shower chair or hospital bed for free.</h1>
-    <p class="lede">Loan closets work like libraries for medical equipment. Churches, nonprofits and disability centers across Tennessee lend it out, often at no cost. Closet Compass helps you find one fast, and helps you pass equipment on when you're done.</p>
+    <p class="lede">Loan closets work like libraries for medical equipment. Churches, nonprofits and disability centers {% if not multi_state %}across {{ home_state.name }} {% endif %}lend it out, often at no cost. Closet Compass helps you find one fast, and helps you pass equipment on when you're done.</p>
     <div class="hero-paths">
-      <a class="path-card" href="{{ url('/tennessee/') }}">
+      <a class="path-card" href="{{ url(nav_directory) }}">
         <span class="path-kicker">I need equipment</span>
         <span class="path-title">Find a loan closet →</span>
       </a>
@@ -20,12 +20,21 @@
 </section>
 
 <section class="wrap section">
-  <h2>Browse by part of the state</h2>
+  {% if multi_state %}
+  <h2>Browse by state</h2>
   <ul class="region-grid">
-    {% for key, name in region_names.items() %}
-    <li><a class="region-link" href="{{ url('/tennessee/') }}#region-{{ key }}"><strong>{{ name }}</strong><span>{{ region_counts.get(key, 0) }} {{ 'place' if region_counts.get(key, 0) == 1 else 'places' }}</span></a></li>
+    {% for s in states %}
+    <li><a class="region-link" href="{{ url(s.path) }}"><strong>{{ s.name }}</strong><span>{{ s.count }} {{ 'place' if s.count == 1 else 'places' }}</span></a></li>
     {% endfor %}
   </ul>
+  {% else %}
+  <h2>Browse by part of the state</h2>
+  <ul class="region-grid">
+    {% for key, r in home_state.regions.items() %}
+    <li><a class="region-link" href="{{ url(home_state.path) }}#region-{{ key }}"><strong>{{ r.name }}</strong><span>{{ region_counts.get(key, 0) }} {{ 'place' if region_counts.get(key, 0) == 1 else 'places' }}</span></a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
 </section>
 
 <section class="wrap section two-col">
@@ -49,9 +58,9 @@
 <section class="wrap section">
   <h2>Recently checked</h2>
   <div class="card-grid">
-    {% for l in recent_listings %}{{ listing_card(l, region_short) }}{% endfor %}
+    {% for l in recent_listings %}{{ listing_card(l) }}{% endfor %}
   </div>
-  <p><a class="btn btn-primary" href="{{ url('/tennessee/') }}">See all {{ listings | length }} Tennessee listings</a></p>
+  <p><a class="btn btn-primary" href="{{ url(nav_directory) }}">{% if multi_state %}Browse all {{ listings | length }} places by state{% else %}See all {{ listings | length }} {{ home_state.name }} listings{% endif %}</a></p>
 </section>
 
 <section class="wrap section trust">

@@ -1,6 +1,6 @@
 ---
 title: Suggest a place or fix a listing
-description: Tell Closet Compass about a Tennessee loan closet we missed, or a listing that has changed.
+description: Tell Closet Compass about a loan closet we missed, in Tennessee or any other state, or a listing that has changed.
 path: /suggest/
 kind: page
 eyebrow: Help the next family
@@ -15,7 +15,7 @@ lede: Know a church closet, senior center or nonprofit that lends medical equipm
 
 ## What helps most
 
-- The **name** of the place and the **town or county** it's in
+- The **name** of the place and the **town or county** and **state** it's in
 - **What it lends** (beds, wheelchairs, walkers, shower chairs…) and whether it takes donations
 - **Who can borrow**, and any cost, deposit or paperwork
 - **A link or phone number** we can use to confirm the details

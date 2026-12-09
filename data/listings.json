@@ -2,6 +2,7 @@
   {
     "id": "christ-church-nashville",
     "name": "Christ Church Nashville — Medical Equipment Ministry",
+    "state": "TN",
     "region": "middle",
     "city": "Nashville",
     "county": "Davidson",
@@ -40,6 +41,7 @@
   {
     "id": "ucp-middle-tennessee",
     "name": "UCP of Middle Tennessee — Equipment Exchange",
+    "state": "TN",
     "region": "middle",
     "city": "Nashville",
     "county": "Davidson",
@@ -90,6 +92,7 @@
   {
     "id": "hillwood-presbyterian-nashville",
     "name": "Hillwood Presbyterian Church — Home Medical Equipment Lending Closet",
+    "state": "TN",
     "region": "middle",
     "city": "Nashville",
     "county": "Davidson",
@@ -132,6 +135,7 @@
   {
     "id": "white-house-church-of-christ",
     "name": "White House Church of Christ — Medical Equipment Ministry",
+    "state": "TN",
     "region": "middle",
     "city": "White House",
     "county": "",
@@ -171,6 +175,7 @@
   {
     "id": "hendersonville-church-of-christ",
     "name": "Hendersonville Church of Christ — Medical Equipment Ministry",
+    "state": "TN",
     "region": "middle",
     "city": "Hendersonville",
     "county": "Sumner",
@@ -206,6 +211,7 @@
   {
     "id": "als-association-tennessee",
     "name": "ALS Association Tennessee — Equipment Loan Closet",
+    "state": "TN",
     "region": "statewide",
     "city": "Statewide (Nashville-based chapter)",
     "county": "",
@@ -243,6 +249,7 @@
   {
     "id": "tennessee-technology-access-program",
     "name": "Tennessee Technology Access Program (TTAP) — Device Loan & Reuse",
+    "state": "TN",
     "region": "statewide",
     "city": "Statewide (Nashville office)",
     "county": "",
@@ -280,6 +287,7 @@
   {
     "id": "mid-south-act-memphis",
     "name": "Mid-South Access Center for Technology (University of Memphis)",
+    "state": "TN",
     "region": "west",
     "city": "Memphis",
     "county": "Shelby",
@@ -321,6 +329,7 @@
   {
     "id": "star-center-jackson",
     "name": "STAR Center — Durable Medical Equipment",
+    "state": "TN",
     "region": "west",
     "city": "Jackson",
     "county": "Madison",
@@ -361,6 +370,7 @@
   {
     "id": "spark-knoxville",
     "name": "Spark (formerly ETTAC) — Mobility & Medical Equipment",
+    "state": "TN",
     "region": "east",
     "city": "Knoxville",
     "county": "Knox",
@@ -413,6 +423,7 @@
   {
     "id": "joni-and-friends-knoxville",
     "name": "Joni and Friends Knoxville — Wheelchair donations",
+    "state": "TN",
     "region": "east",
     "city": "Knoxville",
     "county": "Knox",
@@ -452,6 +463,7 @@
   {
     "id": "goodwill-chattanooga-helps",
     "name": "Goodwill of the Greater Chattanooga Area — HELPs Equipment Program",
+    "state": "TN",
     "region": "southeast",
     "city": "Chattanooga",
     "county": "Hamilton",
@@ -493,6 +505,7 @@
   {
     "id": "signal-centers-at-chattanooga",
     "name": "Signal Centers Assistive Technology Center",
+    "state": "TN",
     "region": "southeast",
     "city": "Chattanooga",
     "county": "Hamilton",
@@ -532,6 +545,7 @@
   {
     "id": "roan-creek-baptist-mountain-city",
     "name": "Roan Creek Baptist Church — Medical Equipment Ministry",
+    "state": "TN",
     "region": "east",
     "city": "Mountain City",
     "county": "Johnson",
@@ -572,6 +586,7 @@
   {
     "id": "idlewild-presbyterian-memphis",
     "name": "Idlewild Presbyterian Church — Home Healthcare Equipment Lending",
+    "state": "TN",
     "region": "west",
     "city": "Memphis",
     "county": "Shelby",
@@ -612,6 +627,7 @@
   {
     "id": "church-of-the-incarnation-collierville",
     "name": "Church of the Incarnation (Catholic Diocese of Memphis) — Medical Equipment Lending Closet",
+    "state": "TN",
     "region": "west",
     "city": "Collierville",
     "county": "Shelby",

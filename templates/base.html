@@ -29,7 +29,7 @@
         <span>{{ site.site_name }}</span>
       </a>
       <nav class="site-nav" aria-label="Main">
-        <a href="{{ url('/tennessee/') }}"{% if page.path.startswith('/tennessee/') %} aria-current="page"{% endif %}>Directory</a>
+        <a href="{{ url(nav_directory) }}"{% if page.section == 'directory' %} aria-current="page"{% endif %}>Directory</a>
         <a href="{{ url('/guides/borrow-medical-equipment-free/') }}"{% if 'borrow-medical' in page.path %} aria-current="page"{% endif %}>Borrow</a>
         <a href="{{ url('/guides/donate-medical-equipment/') }}"{% if 'donate-medical' in page.path %} aria-current="page"{% endif %}>Donate</a>
         <a href="{{ url('/about/') }}"{% if page.path == '/about/' %} aria-current="page"{% endif %}>About</a>

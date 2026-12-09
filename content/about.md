@@ -4,12 +4,14 @@ description: Who runs Closet Compass, how listings are researched and checked, a
 path: /about/
 kind: page
 eyebrow: About
-lede: A free, independent directory of places in Tennessee to borrow or donate medical equipment.
+lede: A free, independent directory of places to borrow or donate medical equipment, starting in Tennessee and adding states one at a time.
 ---
 
 ## Why this exists
 
-Every day, someone in Tennessee comes home from the hospital needing a walker, a shower chair or a hospital bed, and insurance doesn't cover it or can't deliver it fast enough. Meanwhile, another family has the same equipment sitting in a garage after a recovery or a death. Loan closets connect the two, but most are small, volunteer-run and hard to find online. Closet Compass puts them in one place.
+Every day, someone comes home from the hospital needing a walker, a shower chair or a hospital bed, and insurance doesn't cover it or can't deliver it fast enough. Meanwhile, another family has the same equipment sitting in a garage after a recovery or a death. Loan closets connect the two, but most are small, volunteer-run and hard to find online. Closet Compass puts them in one place.
+
+It started in Tennessee and is adding states one at a time. A state gets its own page once at least four places there have been checked against their own websites or news coverage.
 
 {{ site.owner_line }}
 
