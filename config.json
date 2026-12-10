@@ -58,5 +58,30 @@
       "title": "Medical Equipment Loan Closets by State | Closet Compass",
       "description": "Find a free medical equipment loan closet in your state: wheelchairs, walkers, shower chairs and hospital beds. Every listing sourced and dated."
     }
+  },
+  "more_help": {
+    "note": "From the same Nashville hospice nurse.",
+    "links": [
+      {
+        "label": "Find trusted care at home in Nashville",
+        "url": "https://goldensoulcircus.org/care/"
+      },
+      {
+        "label": "Make your Tennessee advance directive, free",
+        "url": "https://goldensoulcircus.org/say-it-once/advance-directive/tennessee/"
+      },
+      {
+        "label": "Doctor not taking you seriously? Free kit",
+        "url": "https://goldensoulcircus.org/kit-n-kaboodle/"
+      },
+      {
+        "label": "Grief groups and memorials in Nashville",
+        "url": "https://goldensoulcircus.org/events/"
+      },
+      {
+        "label": "Getting rid of furniture or appliances? Curbwise",
+        "url": "https://thehospitalhippie-lab.github.io/curbwise/"
+      }
+    ]
   }
 }

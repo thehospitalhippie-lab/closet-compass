@@ -12,6 +12,12 @@
   <meta property="og:description" content="{{ seo.description or page.description }}">
   <meta property="og:url" content="{{ canonical(page.path) }}">
   <meta property="og:site_name" content="{{ site.site_name }}">
+  <meta property="og:image" content="{{ canonical('/static/og.png') }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.site_name }}: {{ site.tagline }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{ canonical('/static/og.png') }}">
   <meta name="theme-color" content="#0b5d59">
   {% if site.search_console_verification %}<meta name="google-site-verification" content="{{ site.search_console_verification }}">{% endif %}
   <link rel="icon" href="{{ url('/static/favicon.svg') }}" type="image/svg+xml">
@@ -52,6 +58,17 @@
         <p><a href="{{ url('/disclosures/') }}">Disclosures &amp; privacy</a></p>
         <p class="muted">Updated {{ updated_human }}</p>
       </div>
+      {% if site.more_help %}
+      <div class="more-help">
+        <p class="footer-brand">More free help</p>
+        <ul>
+        {%- for h in site.more_help.links %}
+          <li><a href="{{ h.url }}">{{ h.label }}</a></li>
+        {%- endfor %}
+        </ul>
+        <p class="muted">{{ site.more_help.note }}</p>
+      </div>
+      {% endif %}
     </div>
   </footer>
   {% block scripts %}{% endblock %}
