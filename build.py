@@ -380,6 +380,8 @@ def main():
         pub = site["adsense_client"].replace("ca-", "")
         (OUT / "ads.txt").write_text(f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {canonical('/sitemap.xml')}\n")
+    if site.get("indexnow_key"):  # IndexNow ownership file; tools/indexnow.py pings Bing after each deploy
+        (OUT / f"{site['indexnow_key']}.txt").write_text(site["indexnow_key"])
     if site.get("custom_domain"):
         (OUT / "CNAME").write_text(site["custom_domain"].strip() + "\n")
 
