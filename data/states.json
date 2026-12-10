@@ -29,5 +29,9 @@
         "blurb": "Programs that serve people anywhere in Tennessee, often for a specific diagnosis or disability."
       }
     }
+  },
+  "GA": {
+    "name": "Georgia",
+    "slug": "georgia"
   }
 }

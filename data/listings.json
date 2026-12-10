@@ -661,5 +661,167 @@
       }
     ],
     "last_checked": "2026-12-07"
+  },
+  {
+    "id": "georgia-tools-for-life",
+    "name": "Georgia Tools for Life (Georgia Tech) — Assistive Technology Lending Library",
+    "state": "GA",
+    "region": "statewide",
+    "city": "Atlanta (statewide program)",
+    "county": "Fulton",
+    "address": "Georgia Institute of Technology, North Avenue, Atlanta, GA 30332",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Assistive technology devices to try before you buy"
+    ],
+    "serves": "Georgians with disabilities and their families, plus the teachers, health workers and job coaches who support them.",
+    "cost": "Free demonstrations. Loans let you try a device at no cost for a limited time.",
+    "loan_terms": "Short-term loans so you can try a device before deciding to buy it. Ask how long you can keep it.",
+    "accepts_donations": "ask",
+    "phone": "1-800-497-8665",
+    "email": "cidi-support@design.gatech.edu",
+    "website": "https://gatfl.gatech.edu/services",
+    "hours": "Demonstrations by appointment.",
+    "notes": "Georgia's state assistive technology program, run by Georgia Tech. Besides the lending library, it offers free device demonstrations by appointment at its Atlanta location and help finding ways to pay for equipment. You request a loan or demo through an online form on its Services page. TTY: 1-866-373-7778.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Georgia Tools for Life: Services (checked Dec 10, 2026)",
+        "url": "https://gatfl.gatech.edu/services"
+      },
+      {
+        "title": "Georgia ADA Coordinator's Office: Assistive Equipment & Technology (phone numbers; checked Dec 10, 2026)",
+        "url": "https://ada.georgia.gov/node/19"
+      }
+    ],
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "fodac-georgia",
+    "name": "Friends of Disabled Adults and Children (FODAC) — Home Medical Equipment",
+    "state": "GA",
+    "region": "statewide",
+    "city": "Tucker (Atlanta area) and Savannah",
+    "county": "DeKalb",
+    "address": "",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Crutches",
+      "Bedside commodes",
+      "Hospital beds",
+      "Hoyer lifts",
+      "Pediatric equipment",
+      "Power chair parts and repair"
+    ],
+    "serves": "Georgians with disabilities and families in need, including people without insurance or with too little coverage. Requests are handled first come, first served.",
+    "cost": "Equipment is free. A $25 registration fee helps cover costs. New batteries for scooters or power chairs, and a new (not gently used) hospital bed mattress, cost extra.",
+    "loan_terms": "FODAC gives refurbished equipment rather than lending it. Pickups run Monday through Thursday, and it runs delivery routes around the state.",
+    "accepts_donations": "yes",
+    "phone": "912-667-1552 (Savannah branch)",
+    "email": "",
+    "website": "https://fodac.org/",
+    "hours": "Equipment pickups Monday–Thursday.",
+    "notes": "A Georgia nonprofit for about 40 years, with a large warehouse in Tucker and a newer Savannah branch for coastal Georgia. In coastal Georgia, you can drop off donated equipment at any Goodwill from St. Marys to Statesboro and Pooler, and Goodwill takes it to FODAC. Centers for Independent Living around the state can also send requests to FODAC for you. The number above is the Savannah branch's line for equipment requests; for the Atlanta area, use the contact details on fodac.org.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "WTOC: FODAC provides free home medical equipment through Savannah branch (Nov 4, 2026)",
+        "url": "https://www.wtoc.com/2026/11/04/fodac-provides-free-home-medical-equipment-through-savannah-branch/"
+      },
+      {
+        "title": "GPB: Caregiving spotlight, Friends of Disabled Adults and Children (Jun 5, 2025)",
+        "url": "https://www.gpb.org/blogs/community/2025/06/05/caregiving-spotlight-friends-of-disabled-adults-and-children"
+      },
+      {
+        "title": "Georgia Vocational Rehabilitation Agency: FODAC partnership with Centers for Independent Living (Mar 6, 2024)",
+        "url": "https://gvs.georgia.gov/node/18721"
+      },
+      {
+        "title": "WRDW: Donated mobility equipment gives Georgians their independence back (Sep 30, 2025)",
+        "url": "https://www.wrdw.com/2025/09/30/donated-mobility-equipment-gives-georgians-their-independence-back/?outputType=amp"
+      }
+    ],
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "forsyth-county-senior-services-equipment-loan",
+    "name": "Forsyth County Senior Services — Medical Equipment Loan",
+    "state": "GA",
+    "region": "local",
+    "city": "Cumming",
+    "county": "Forsyth",
+    "address": "Central Park, 2300 Keith Bridge Road, Cumming, GA 30040",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Walkers",
+      "Rollators",
+      "Canes",
+      "Wheelchairs",
+      "Shower chairs",
+      "Toilet chairs"
+    ],
+    "serves": "Run by Forsyth County Senior Support Services. The county's flyer doesn't say who qualifies, so ask when you call.",
+    "cost": "Ask",
+    "loan_terms": "Ask",
+    "accepts_donations": "ask",
+    "phone": "770-781-2178 (option 1)",
+    "email": "SeniorSupport@forsythco.com",
+    "website": "https://www.forsythco.com/Portals/0/Documents/SeniorServices/Flyers/CP_SupportServices_0525.pdf",
+    "hours": "Information line Monday–Friday, 8 a.m.–4:30 p.m. Services by appointment.",
+    "notes": "The county lists medical equipment loans among its senior support services at Central Park in Cumming, available by appointment. Call the information line to ask what's on hand, who can borrow, and how long you can keep it.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Forsyth County Senior Services: Senior Support Services flyer (undated; checked Dec 10, 2026)",
+        "url": "https://www.forsythco.com/Portals/0/Documents/SeniorServices/Flyers/CP_SupportServices_0525.pdf"
+      }
+    ],
+    "last_checked": "2026-12-10"
+  },
+  {
+    "id": "friendship-house-hart-county",
+    "name": "Friendship House — Medical Equipment Loans (Hart County)",
+    "state": "GA",
+    "region": "local",
+    "city": "Hart County",
+    "county": "Hart",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Walkers",
+      "Shower and tub seats",
+      "Crutches",
+      "Potty chairs",
+      "Wheelchairs"
+    ],
+    "serves": "Hart County residents.",
+    "cost": "Free",
+    "loan_terms": "Ask",
+    "accepts_donations": "ask",
+    "phone": "706-376-4286",
+    "email": "",
+    "website": "",
+    "hours": "",
+    "notes": "Listed on a hospital's resource page, not the group's own site. Call to confirm it still lends equipment, what's on hand and how long you can keep it.",
+    "confidence": "directory",
+    "sources": [
+      {
+        "title": "St. Mary's Health Care System (Athens): Durable Medical Equipment Resources (checked Dec 10, 2026)",
+        "url": "https://stmaryshealthcaresystem.org/for-patients/durable-medical-equipment-resources"
+      }
+    ],
+    "last_checked": "2026-12-10"
   }
 ]
