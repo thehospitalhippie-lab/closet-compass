@@ -5,7 +5,7 @@ path: /guides/equipment-programs-als-mda/
 kind: guide
 eyebrow: Guide · Borrowing
 lede: With ALS or a muscular dystrophy, equipment needs can change faster than insurance paperwork moves. Two national groups run programs that help Tennesseans get equipment. Here's what each one offers, who can use it, and how to start.
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 This page explains how these programs work. It isn't medical advice. Which chair, lift or bed is right for you is a question for your clinic team, doctor or therapist.
@@ -45,7 +45,7 @@ MDA doesn't lend equipment. It runs a **Durable Medical Equipment Grant Program*
 - Grants are **up to $1,000**, depending on review and available funds.
 - **One approved grant per person per calendar year**, and one application per year.
 - If an item costs more than $1,000, you can still apply. But the rest of the money has to be lined up before MDA awards the grant. An MDA specialist can help look for other sources.
-- If you've been turned down before, you can apply again. People who have never had a grant may get priority.
+- If you've been turned down before, you can apply again. Depending on funding, people who have never had a grant may get priority.
 
 **What it can help pay for**
 
@@ -58,7 +58,7 @@ MDA's list includes manual and power wheelchairs, scooters, lift chairs, batteri
 1. **Get a quote first.** You need an unpaid invoice or quote from the seller. That's the only document required to submit.
 2. **Gather the rest if you can.** The seller's W-9 form and a letter of medical necessity from your health care provider. Sending everything up front may speed things up.
 3. **Apply online.** MDA says the form takes about ten minutes, and you can save it and come back.
-4. **Wait for the decision.** Applications are reviewed in the order they arrive. An MDA specialist tells you the result.
+4. **Wait for the decision.** Applications are reviewed in the order they arrive, first come, first served. An MDA specialist tells you the result.
 5. **If you're approved,** sign and return the award agreement. MDA pays the seller directly, and payment can take up to 45 days to arrive. There's a short survey afterward.
 
 **Plan around the timing.** MDA's page says it isn't taking urgent requests right now. If you need something this week, borrow first (see below) and apply for the grant for the longer-term item.
@@ -103,7 +103,8 @@ These help no matter the diagnosis:
 
 - ALS Association, *Durable Medical Equipment Loan Closet Program* (Tennessee; read Dec 8, 2026): <https://www.als.org/support/programs/durable-medical-equipment-loan-closet-program>
 - Muscular Dystrophy Association, *Equipment Assistance* (last modified Jul 3, 2025; read Dec 8, 2026): <https://www.mda.org/services/equipment-assistance/>
-- Muscular Dystrophy Association, *Apply for MDA's Durable Medical Equipment Grant Program* (FAQ, last modified Jul 8, 2025; read Dec 8, 2026): <https://www.mda.org/care/resource-list/equipment-assistance/faq>
+- Muscular Dystrophy Association, *Apply for MDA's Durable Medical Equipment Grant Program* (FAQ, last modified Jul 8, 2025; read Dec 11, 2026): <https://www.mda.org/care/resource-list/equipment-assistance/faq>
+- Muscular Dystrophy Association Resource Center, email reply to Closet Compass (Dec 11, 2026), confirming the $1,000 yearly limit, no reimbursement, the diagnosis and free membership rule, first come, first served review, and the contact details above
 - Tennessee Department of Disability and Aging, *Tennessee State Health Insurance Assistance Program (TN SHIP)* (read Dec 8, 2026): <https://www.tn.gov/disability-and-aging/disability-aging-programs/tn-ship.html>
 - Tennessee Department of Human Services, *Tennessee Technology Access Program*: <https://www.tn.gov/humanservices/ds/ttap.html>
 - Tennessee Department of Human Services, *TTAP Core Programs*: <https://www.tn.gov/humanservices/ds/ttap/ttap-programs.html>

@@ -4,6 +4,8 @@ Check Gmail before contacting anyone: `label:Yeha/DNC` (never contact) and `to:<
 
 ## A. Listing checks (non-commercial; send once the site is live)
 
+Status 2026-12-11: MDA replied (Resource Center, Dec 11): confirmed the grant limit, no reimbursement, eligibility, first come, first served review and contact details; guide updated the same day at Micaiah's yes. MDA is done: no follow-up.
+
 Status 2026-12-10: No new replies, bounces or opt-outs since Dec 8 (no Yeha/DNC label exists yet). Sent today: STAR Center follow-up in-thread (its one follow-up is now used; no more emails unless they reply); MDA first contact to ResourceCenter@mdausa.org about the ALS/MDA guide (follow-up allowed from 2026-12-17); Church of the Incarnation Collierville first contact to Social.ministry@incarnationcollierville.org (follow-up allowed from 2026-12-17). First contacts in the rolling 7 days: 4 (STAR, UCP on Dec 3; MDA, Incarnation on Dec 10), so 1 slot until Dec 10 19:40 UTC drops the Dec 3 pair. Georgia's page isn't live yet (no docs/georgia/index.html), so Georgia Tools for Life and Forsyth County wait. Earlier: UCP of Middle Tennessee confirmed ("Correct", 2026-12-04), thanked 2026-12-08, done. Hillwood Presbyterian (correction) and Joni and Friends Knoxville (confirmed), both done. White House Church of Christ: first email 2026-12-01, follow-up 2026-12-08; follow-up used. Mid-South ACT and TTAP: first emails 2026-11-05, follow-ups 2026-12-01; follow-up used, no more emails unless they reply. The TTAP email went to TN.TTAP@tn.gov (Gmail search previews drop the dots). Christ Church: bounced 2026-11-05; no current published address found yet.
 
 | Org | Address | Why |
