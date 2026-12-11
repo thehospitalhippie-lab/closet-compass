@@ -33,5 +33,9 @@
   "GA": {
     "name": "Georgia",
     "slug": "georgia"
+  },
+  "CO": {
+    "name": "Colorado",
+    "slug": "colorado"
   }
 }

@@ -868,5 +868,43 @@
       }
     ],
     "last_checked": "2026-12-11"
+  },
+  {
+    "id": "first-umc-fort-collins-care-closet",
+    "name": "First United Methodist Church of Fort Collins — Care Closet",
+    "state": "CO",
+    "region": "local",
+    "city": "Fort Collins",
+    "county": "Larimer",
+    "address": "1005 Stover St, Fort Collins, CO 80524",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Walkers",
+      "Bedside commodes",
+      "Shower chairs"
+    ],
+    "serves": "Anyone who needs medical equipment. The church lends from its closet; you don't have to be a member.",
+    "cost": "Free",
+    "loan_terms": "Ask",
+    "accepts_donations": "ask",
+    "phone": "(970) 482-2436",
+    "email": "",
+    "website": "https://www.firstchurchfc.org/care",
+    "hours": "Check out and return items Monday–Friday, 9 am–4 pm. Stop by the main office or ask a staff person to take you to the closet.",
+    "notes": "Equipment above is what the church's page pictures; ask what's on hand. The page lists a Care Closet email, but its domain differs from the church's other emails, so calling the main office is the surest way to reach them.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Fort Collins United Methodist Church: Care (Care Closet; checked Dec 11, 2026)",
+        "url": "https://www.firstchurchfc.org/care"
+      },
+      {
+        "title": "Fort Collins United Methodist Church: Contact Us (address and phone; checked Dec 11, 2026)",
+        "url": "https://www.firstchurchfc.org/contact-us"
+      }
+    ],
+    "last_checked": "2026-12-11"
   }
 ]
