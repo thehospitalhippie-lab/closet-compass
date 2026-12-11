@@ -725,11 +725,11 @@
     "cost": "Equipment is free. A $25 registration fee helps cover costs. New batteries for scooters or power chairs, and a new (not gently used) hospital bed mattress, cost extra.",
     "loan_terms": "FODAC gives refurbished equipment rather than lending it. Pickups run Monday through Thursday, and it runs delivery routes around the state.",
     "accepts_donations": "yes",
-    "phone": "912-667-1552 (Savannah branch)",
+    "phone": "770-491-9014 or 866-977-1204 (listed by Gwinnett County); 912-667-1552 (Savannah branch)",
     "email": "",
     "website": "https://fodac.org/",
     "hours": "Equipment pickups Monday–Thursday.",
-    "notes": "A Georgia nonprofit for about 40 years, with a large warehouse in Tucker and a newer Savannah branch for coastal Georgia. In coastal Georgia, you can drop off donated equipment at any Goodwill from St. Marys to Statesboro and Pooler, and Goodwill takes it to FODAC. Centers for Independent Living around the state can also send requests to FODAC for you. The number above is the Savannah branch's line for equipment requests; for the Atlanta area, use the contact details on fodac.org.",
+    "notes": "A Georgia nonprofit for about 40 years, with a large warehouse in Tucker and a newer Savannah branch for coastal Georgia. In coastal Georgia, you can drop off donated equipment at any Goodwill from St. Marys to Statesboro and Pooler, and Goodwill takes it to FODAC. Centers for Independent Living around the state can also send requests to FODAC for you. Gwinnett County lists the first two numbers for FODAC; the Savannah branch line handles equipment requests in coastal Georgia. The Coastal Area Agency on Aging in Darien is also a FODAC delivery site.",
     "confidence": "news",
     "sources": [
       {
@@ -747,9 +747,13 @@
       {
         "title": "WRDW: Donated mobility equipment gives Georgians their independence back (Sep 30, 2025)",
         "url": "https://www.wrdw.com/2025/09/30/donated-mobility-equipment-gives-georgians-their-independence-back/?outputType=amp"
+      },
+      {
+        "title": "Gwinnett County: Disability Care resources (FODAC phone numbers; checked Dec 11, 2026)",
+        "url": "https://www.gwinnettcounty.com/government/departments/community-services/health-human-services/disability-care"
       }
     ],
-    "last_checked": "2026-12-10"
+    "last_checked": "2026-12-11"
   },
   {
     "id": "forsyth-county-senior-services-equipment-loan",
@@ -823,5 +827,46 @@
       }
     ],
     "last_checked": "2026-12-10"
+  },
+  {
+    "id": "coastal-aaa-fodac-darien",
+    "name": "Coastal Area Agency on Aging — FODAC Medical Equipment Site (Darien)",
+    "state": "GA",
+    "region": "local",
+    "city": "Darien",
+    "county": "McIntosh",
+    "address": "1181 Coastal Drive SW, Darien, GA 31305",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Used home medical equipment, cleaned and repaired by FODAC (ask what's available)"
+    ],
+    "serves": "People in need in coastal Georgia. The agency serves Bryan, Bulloch, Camden, Chatham, Effingham, Glynn, Liberty, Long and McIntosh counties.",
+    "cost": "Free",
+    "loan_terms": "You ask the agency's office for equipment, and the agency requests it from FODAC. Items are given, not lent. You pick them up at the Darien office.",
+    "accepts_donations": "yes",
+    "phone": "1-800-580-6860",
+    "email": "",
+    "website": "https://coastalrc.ga.gov/assistive-tech",
+    "hours": "Main office Monday–Thursday, 7 a.m.–5:30 p.m. Call first.",
+    "notes": "The Coastal Regional Commission's Area Agency on Aging is a delivery site for FODAC (Friends of Disabled Adults and Children), which cleans and repairs used medical equipment and gives it away. You can also drop off used equipment at the Darien office for FODAC to pick up; call first. The agency also has an assistive technology lab, set up like a small apartment, where you can try devices for mobility, memory, vision and hearing. The agency warns that calls may be slow when volume is high. Main office line: 912-514-1593.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Coastal Regional Commission: Area Agency on Aging, Assistive Technology and FODAC Medical Equipment Program (checked Dec 11, 2026)",
+        "url": "https://coastalrc.ga.gov/assistive-tech"
+      },
+      {
+        "title": "Coastal Regional Commission: Area Agency on Aging, counties served (checked Dec 11, 2026)",
+        "url": "https://www.coastalrc.ga.gov/aging"
+      },
+      {
+        "title": "McIntosh County, GA: Senior Services (checked Dec 11, 2026)",
+        "url": "https://mcintoshcountyga.com/254/Senior-Services"
+      }
+    ],
+    "last_checked": "2026-12-11"
   }
 ]

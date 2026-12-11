@@ -15,8 +15,8 @@
   "adsense_client": "",
   "seo": {
     "/": {
-      "title": "Free Medical Equipment in Tennessee | Closet Compass",
-      "description": "Borrow a wheelchair, walker, shower chair or hospital bed free from a Tennessee loan closet, or donate yours. Every listing sourced and dated."
+      "title": "Free Medical Equipment Loan Closets | Closet Compass",
+      "description": "Borrow a wheelchair, walker, shower chair or hospital bed free from a loan closet in Tennessee or Georgia, or donate yours. Every listing is sourced."
     },
     "/tennessee/": {
       "title": "Medical Equipment Loan Closets in Tennessee | Closet Compass",
@@ -57,6 +57,10 @@
     "/states/": {
       "title": "Medical Equipment Loan Closets by State | Closet Compass",
       "description": "Find a free medical equipment loan closet in your state: wheelchairs, walkers, shower chairs and hospital beds. Every listing sourced and dated."
+    },
+    "/georgia/": {
+      "title": "Medical Equipment Loan Closets in Georgia | Closet Compass",
+      "description": "Free wheelchairs, walkers, shower chairs and hospital beds in Georgia: FODAC, the state lending library and local programs. Each one sourced. Call first."
     }
   },
   "more_help": {

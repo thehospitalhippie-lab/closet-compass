@@ -5,27 +5,26 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 ## State queue (added 2026-12-09)
 Micaiah chose to grow beyond Tennessee, one state at a time. Most nights, work the top state until its page is live (4+ verified listings), then move it to Done and start the next. Follow "Adding a state" in YEHA.md. Micaiah can reorder this list anytime. Default order: Tennessee's neighbors, biggest first; then Colorado, where a closet asked to be listed; then the largest states.
 
-1. Georgia (night 1 done 2026-12-10: 3 of 4 verified listings, page not live yet; leads below)
-2. North Carolina
-3. Virginia
-4. Missouri
-5. Alabama
-6. Kentucky
-7. Arkansas
-8. Mississippi
-9. Colorado (leads below)
-10. Florida
-11. Texas
-12. California
-13. New York
-14. Pennsylvania
-15. Ohio
-16. Illinois
-17. Michigan
-18. Then the remaining states, largest first.
+1. North Carolina (start next; NCATP runs an Equipment Exchange and Reuse Program, its ncdhhs.gov page showed up in a Dec 11 search)
+2. Virginia
+3. Missouri
+4. Alabama
+5. Kentucky
+6. Arkansas
+7. Mississippi
+8. Colorado (leads below)
+9. Florida
+10. Texas
+11. California
+12. New York
+13. Pennsylvania
+14. Ohio
+15. Illinois
+16. Michigan
+17. Then the remaining states, largest first.
 
 Leads for queued states:
-- Georgia (2026-12-10): one more `official` or `news` listing puts /georgia/ live. Best leads: (1) Cutter's Resource Closet, Augusta: free wheelchairs, walkers and hospital beds (WRDW, Sep 22, 2026), but it had to leave its downtown space in the Truist Building by Nov 15, 2026 and is moving with Sons of Consolation Ministries into a building they bought (WRDW Nov 10, 2026; Dec 18, 2025). List it once a source gives its current location and hours. (2) Friendship House (Hart County) is listed as `directory` from St. Mary's Athens resource page; find its own page (friendshiphousekids.com never came up as a result) and upgrade. (3) FODAC's own site (fodac.org) never appeared as a search result; its Statewide Access Partners page lists 16 partner sites around Georgia that could each become a listing. (4) Cobb Senior Services (Marietta) has an AT demo lab and gives some equipment via FODAC, but doesn't lend; not listed. Dead ends: aging.georgia.gov benefits guide (2013) names no closet; Atlanta Jewish Times Bikur Cholim link opened the homepage.
+- Georgia (live 2026-12-11; keep adding when a night is blocked). Open leads: Cutter's Resource Closet still has no public location (WRDW Nov 10 and a Dec 2025 WJBF story say it runs about one day a week and is raising money for a full-time center); disABILITY LINK (Tucker) and Walton Options (Augusta) were named as a loan closet and an equipment reuse hub on a third-party list, but their own GVRA brochures don't mention equipment loans, so find each org's own page. Older notes: (1) Cutter's Resource Closet, Augusta: free wheelchairs, walkers and hospital beds (WRDW, Sep 22, 2026), but it had to leave its downtown space in the Truist Building by Nov 15, 2026 and is moving with Sons of Consolation Ministries into a building they bought (WRDW Nov 10, 2026; Dec 18, 2025). List it once a source gives its current location and hours. (2) Friendship House (Hart County) is listed as `directory` from St. Mary's Athens resource page; find its own page (friendshiphousekids.com never came up as a result) and upgrade. (3) FODAC's own site (fodac.org) never appeared as a search result; its Statewide Access Partners page lists 16 partner sites around Georgia that could each become a listing. (4) Cobb Senior Services (Marietta) has an AT demo lab and gives some equipment via FODAC, but doesn't lend; not listed. Dead ends: aging.georgia.gov benefits guide (2013) names no closet; Atlanta Jewish Times Bikur Cholim link opened the homepage.
 - Colorado (2026-12-09, from a comment on a social post; no usernames): First United Methodist Church of Fort Collins reportedly runs a "Care Closet" that lends walkers, canes, wheelchairs and shower chairs free to anyone in the community. The church is at 1005 Stover St (Neighbor to Neighbor's 2026 Larimer County resource packet lists the church's Kid's Closet there; church email domain fcfumc.net), but the Care Closet wasn't on the church's site or in local resource lists on Dec 9. Confirm it on the church's own page, or by email with the church, before listing. Searches for "Care Closet" also return a different Care Closet on Vashon Island, Washington; don't mix them up.
 - Colorado (2026-12-09): the same Neighbor to Neighbor packet lists Disabled Resource Services in Loveland (drsnoco.org) as offering loan-out medical equipment; find DRS's own page. The City of Fort Collins recycling page lists an American Legion post in Fort Collins that takes donated wheelchairs.
 
@@ -105,6 +104,9 @@ Build new pages to fit this map so related searches share one page and every pag
 - Idea (2026-12-10): FODAC (Georgia) takes donated equipment and its coastal donations go through Goodwill stores. When Georgia goes live, its directory intro could tell families that FODAC accepts statewide donations.
 - Idea (2026-12-10): Georgia's nine Centers for Independent Living forward equipment requests to FODAC (GVRA, 2024). Each CIL's own page could become a Georgia listing; search silcga.org results.
 
+- Idea (2026-12-11): Georgia's Regional Commission Area Agencies on Aging act as FODAC delivery sites (Coastal RC does). Check the other eleven Regional Commission aging pages for the same; each could be a Georgia listing.
+- Idea (2026-12-11): Tennessee's Health Facilities Commission has a "Giving Home Medical Equipment" PDF (4C1c) that came up in a donation search; read it for anything the donation guide should mention about giving equipment to facilities.
+
 ## Site to-dos (need Micaiah)
 
 - ~~Network access for nightly runs~~ **Resolved 2026-11-26, nothing for Micaiah to do:** the blocked sources were the shell (curl) having no internet in scheduled runs, not the sites. WebFetch reaches tn.gov; YEHA.md now says to read sources with WebSearch/WebFetch only.
@@ -116,6 +118,8 @@ Build new pages to fit this map so related searches share one page and every pag
 - Google Search Console verification code → `config.json` `search_console_verification`
 
 ## Done
+
+- 2026-12-11: Georgia live at /georgia/: added the Coastal Area Agency on Aging FODAC site in Darien (official) and FODAC's Atlanta-area phone numbers from Gwinnett County; seo entries for /georgia/ and a two-state home description.
 
 - 2026-12-10: Started Georgia: added GA to data/states.json and 4 listings (Georgia Tools for Life and Forsyth County Senior Services, official; FODAC, news; Friendship House Hart County, directory). /georgia/ goes live at one more verified listing.
 
