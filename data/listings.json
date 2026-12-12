@@ -906,5 +906,158 @@
       }
     ],
     "last_checked": "2026-12-11"
+  },
+  {
+    "id": "ncatp-equipment-exchange-reuse",
+    "name": "North Carolina Assistive Technology Program (NCATP) — Equipment Exchange and Reuse Program",
+    "state": "NC",
+    "region": "statewide",
+    "city": "Raleigh (statewide program)",
+    "county": "Wake",
+    "address": "1915 Health Services Way, Raleigh, NC 27607 (this address doesn't take mail)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Gently used durable medical equipment",
+      "Assistive technology devices"
+    ],
+    "serves": "North Carolina residents who can use the equipment.",
+    "cost": "Ask. Equipment bought with public funds goes out as long-term loans. The Exchange also lists items that people sell; NCATP takes no money from those sales.",
+    "loan_terms": "Publicly funded equipment is loaned long-term, for as long as you need it. Donated equipment may be given to a new owner for good.",
+    "accepts_donations": "yes",
+    "phone": "919-664-1254",
+    "email": "ja.medlicott@dhhs.nc.gov",
+    "website": "https://www.ncdhhs.gov/divisions/employment-and-independence-people-disabilities/north-carolina-assistive-technology-program/ncatp-equipment-exchange-and-reuse-program",
+    "hours": "",
+    "notes": "North Carolina's state assistive technology program, part of NC DHHS. Its Exchange is a monthly list that connects people who have equipment to give, lend or sell with people who need it; you can list an item through a form on the page. The phone and email above are for the reuse program's contact. NC DHHS Customer Service Center: 1-800-662-7030.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "NC DHHS: NCATP Equipment Exchange and Reuse Program (checked Dec 12, 2026)",
+        "url": "https://www.ncdhhs.gov/divisions/employment-and-independence-people-disabilities/north-carolina-assistive-technology-program/ncatp-equipment-exchange-and-reuse-program"
+      }
+    ],
+    "last_checked": "2026-12-12"
+  },
+  {
+    "id": "orange-county-nc-aging-dme-loans",
+    "name": "Orange County Department on Aging — Durable Medical Equipment Loans",
+    "state": "NC",
+    "region": "local",
+    "city": "Hillsborough",
+    "county": "Orange",
+    "address": "300 West Tryon Street, Hillsborough, NC 27278 (county office; donations go to the Seymour or Passmore senior center)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Walkers",
+      "Rollators",
+      "Canes",
+      "Wheelchairs",
+      "Shower chairs",
+      "Tub benches",
+      "Toilet risers",
+      "Bedside commodes",
+      "Bed rails",
+      "Reachers and dressing aids"
+    ],
+    "serves": "Orange County residents 55 and older, and people caring for them.",
+    "cost": "Ask",
+    "loan_terms": "Ask how long you can keep an item. Larger items such as hospital beds, lifts, scooters and lift chairs aren't loaned; the county's Connections program links people who have them with people who need them.",
+    "accepts_donations": "yes",
+    "phone": "(919) 968-2087",
+    "email": "agingtransitions@orangecountync.gov",
+    "website": "https://orangecountync.gov/226/Durable-Medical-Equipment",
+    "hours": "",
+    "notes": "Run by the county's Aging Transitions team. The phone number is the county's Aging Helpline. Anyone may donate at either senior center (Seymour or Passmore); the county page asks especially for shower chairs, tub benches, rollators, wheelchairs and transport chairs.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Orange County, NC: Durable Medical Equipment (checked Dec 12, 2026)",
+        "url": "https://orangecountync.gov/226/Durable-Medical-Equipment"
+      }
+    ],
+    "last_checked": "2026-12-12"
+  },
+  {
+    "id": "chatham-county-nc-assistive-equipment-loans",
+    "name": "Chatham County Aging Services — Assistive Equipment Loan Program",
+    "state": "NC",
+    "region": "local",
+    "city": "Pittsboro",
+    "county": "Chatham",
+    "address": "Pittsboro Center for Active Living, 365 Hwy 87 N, Pittsboro, NC 27312",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Canes",
+      "Walkers",
+      "Wheelchairs",
+      "Shower transfer benches",
+      "Bedside commodes",
+      "Bed rails",
+      "Hospital beds"
+    ],
+    "serves": "Ask. Run by the county's aging services department.",
+    "cost": "Ask",
+    "loan_terms": "No set time limit. Sign items out and bring them back when you no longer need them.",
+    "accepts_donations": "yes",
+    "phone": "(919) 542-4512",
+    "email": "wynne.fields@chathamcountync.gov",
+    "website": "https://chathamcountync.gov/government/departments-programs-a-h/aging-services/services",
+    "hours": "Call ahead before picking up or dropping off.",
+    "notes": "Donations must be clean and in working order. Pickups and donations are at the Pittsboro Center for Active Living. The email is for the department's Aging in Place Specialist.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Chatham County, NC: Aging Services, Services (checked Dec 12, 2026)",
+        "url": "https://chathamcountync.gov/government/departments-programs-a-h/aging-services/services"
+      },
+      {
+        "title": "Chatham County, NC: Aging Services aging-in-place page (pickup address; checked Dec 12, 2026)",
+        "url": "https://chathamcountync.gov/home/showpublisheddocument/67008/638443006806570000"
+      }
+    ],
+    "last_checked": "2026-12-12"
+  },
+  {
+    "id": "edgecombe-county-used-wheelchairs-canes",
+    "name": "Edgecombe County Office on Aging — Used Wheelchairs & Canes",
+    "state": "NC",
+    "region": "local",
+    "city": "Tarboro",
+    "county": "Edgecombe",
+    "address": "201 St. Andrew St., 2nd floor, Tarboro, NC 27886",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Canes"
+    ],
+    "serves": "Older adults who have a hard time getting a wheelchair or cane.",
+    "cost": "Ask",
+    "loan_terms": "Ask whether the item is a loan to return or yours to keep. The county page says it passes donated chairs and canes on to seniors.",
+    "accepts_donations": "yes",
+    "phone": "(252) 641-7835",
+    "email": "",
+    "website": "https://www.edgecombecountync.gov/departments/office_on_aging/departments/used_wheelchairs_and_canes.php",
+    "hours": "Monday–Friday, 8 am–5 pm",
+    "notes": "To donate a wheelchair or cane in good condition, call the Office on Aging first. The county page also lists 641-5831 in its text; the number above is the office's main line from the same page.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Edgecombe County, NC: Office on Aging, Used Wheelchairs & Canes (checked Dec 12, 2026)",
+        "url": "https://www.edgecombecountync.gov/departments/office_on_aging/departments/used_wheelchairs_and_canes.php"
+      }
+    ],
+    "last_checked": "2026-12-12"
   }
 ]

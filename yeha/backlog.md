@@ -5,25 +5,25 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 ## State queue (added 2026-12-09)
 Micaiah chose to grow beyond Tennessee, one state at a time. Most nights, work the top state until its page is live (4+ verified listings), then move it to Done and start the next. Follow "Adding a state" in YEHA.md. Micaiah can reorder this list anytime. Default order: Tennessee's neighbors, biggest first; then Colorado, where a closet asked to be listed; then the largest states.
 
-1. North Carolina (start next; NCATP runs an Equipment Exchange and Reuse Program, its ncdhhs.gov page showed up in a Dec 11 search)
-2. Virginia
-3. Missouri
-4. Alabama
-5. Kentucky
-6. Arkansas
-7. Mississippi
-8. Colorado (leads below)
-9. Florida
-10. Texas
-11. California
-12. New York
-13. Pennsylvania
-14. Ohio
-15. Illinois
-16. Michigan
-17. Then the remaining states, largest first.
+1. Virginia (start next)
+2. Missouri
+3. Alabama
+4. Kentucky
+5. Arkansas
+6. Mississippi
+7. Colorado (leads below)
+8. Florida
+9. Texas
+10. California
+11. New York
+12. Pennsylvania
+13. Ohio
+14. Illinois
+15. Michigan
+16. Then the remaining states, largest first.
 
 Leads for queued states:
+- North Carolina (live 2026-12-12; keep adding when a night is blocked). Open leads: (1) Medical Loan Closet of Henderson County (Hendersonville): only a Feb 2013 Hendersonville Lightning story (766 N. Main St., Tue/Fri) and directories came up; a GoFundMe about rebuilding suggests it changed since, so find a current own page or recent news. (2) Lyn's Medical Loan Closet, Trinity Episcopal, Mount Airy (Surry County residents, free, 90-day loans, 180 for beds) per a July 2024 Diocese of NC blog post with no address or hours; find the church's own page. (3) Assist ME (Charlotte) gives (not lends) free mobility equipment to people at or under 200% of poverty, per its SHARE Charlotte profile; assistmenc.com never came up as a result. Could be listed if the site adds a 'get equipment free' offer type, or note it in a future NC update. (4) HELP Durham (Health Equipment Loan Program) shows only on a directory page; find its own page. (5) Moore County Family Caregiver Program has a lending library, but its page doesn't say it includes medical equipment.
 - Georgia (live 2026-12-11; keep adding when a night is blocked). Open leads: Cutter's Resource Closet still has no public location (WRDW Nov 10 and a Dec 2025 WJBF story say it runs about one day a week and is raising money for a full-time center); disABILITY LINK (Tucker) and Walton Options (Augusta) were named as a loan closet and an equipment reuse hub on a third-party list, but their own GVRA brochures don't mention equipment loans, so find each org's own page. Older notes: (1) Cutter's Resource Closet, Augusta: free wheelchairs, walkers and hospital beds (WRDW, Sep 22, 2026), but it had to leave its downtown space in the Truist Building by Nov 15, 2026 and is moving with Sons of Consolation Ministries into a building they bought (WRDW Nov 10, 2026; Dec 18, 2025). List it once a source gives its current location and hours. (2) Friendship House (Hart County) is listed as `directory` from St. Mary's Athens resource page; find its own page (friendshiphousekids.com never came up as a result) and upgrade. (3) FODAC's own site (fodac.org) never appeared as a search result; its Statewide Access Partners page lists 16 partner sites around Georgia that could each become a listing. (4) Cobb Senior Services (Marietta) has an AT demo lab and gives some equipment via FODAC, but doesn't lend; not listed. Dead ends: aging.georgia.gov benefits guide (2013) names no closet; Atlanta Jewish Times Bikur Cholim link opened the homepage.
 - Colorado (started 2026-12-11): First United Methodist Church of Fort Collins's Care Closet is listed (`official`, from the church's Care and Contact Us pages). Three more `official` or `news` listings put /colorado/ live.
 - Colorado (2026-12-09): the same Neighbor to Neighbor packet lists Disabled Resource Services in Loveland (drsnoco.org) as offering loan-out medical equipment; find DRS's own page. The City of Fort Collins recycling page lists an American Legion post in Fort Collins that takes donated wheelchairs.
@@ -41,6 +41,8 @@ Build new pages to fit this map so related searches share one page and every pag
 
 ## Next up
 
+- Idea (2026-12-12): county aging departments in NC run their own loan closets far more often than Georgia's did; for Virginia, start with county aging and senior-services pages (search "<county> durable medical equipment loan") right after the state AT program.
+- Idea (2026-12-12): some programs give equipment away rather than lend it (Assist ME in Charlotte, Edgecombe's used chairs). Consider a "get to keep" offer label so those can be listed honestly.
 1. **Upgrade Christ Church Nashville to `official`.** (2026-12-04: the church now uses christchurchnashville.org; its Find Care page lists the Medical Equipment Ministry but only links to a Church Center registration page, which hasn't come up as a search result. Search for that page, or a ministry page with what it lends and how donations work.) 2026-12-05: site: and ministry-name searches return the church's Elder Care and Respite Care registration pages, but still not the Medical Equipment Ministry one (events/3173033); the Elder Care page doesn't mention equipment.
 2. **Middle TN leads to verify and add:** Empower Tennessee (center for independent living, Nashville); FiftyForward senior centers (ask about equipment); Williamson County senior services; Rutherford County / Murfreesboro church closets; Gallatin (see the Hartsville Pike lead below); Wilson County (Lebanon); Montgomery County (Clarksville); Maury County (Columbia); Lions Clubs of Middle TN. Tip (2026-11-28): county-name searches return mostly sellers; closets turn up on church websites and county special-needs resource pages, so search for those.
 5. **Guide: "Medical equipment you can't donate (and what to do instead)"** (`/guides/what-you-cant-donate/`, links up to the donation pillar). Which items Tennessee closets on our list say they refuse (hospital beds, CPAP/BiPAP, oxygen, used commodes and so on), from each closet's own page, plus where those items can go (supplier pickup for rentals, manufacturer programs). *(Competitor gap, 2026-11-28: MoneyCrashers and the ALS Association both cover this nationally; nobody does it for Tennessee.)*
@@ -119,6 +121,7 @@ Build new pages to fit this map so related searches share one page and every pag
 
 ## Done
 
+- 2026-12-12: North Carolina live at /north-carolina/ (State queue #1): four official listings (NCATP Equipment Exchange and Reuse, Orange County Dept. on Aging DME loans, Chatham County Assistive Equipment Loan Program, Edgecombe County Used Wheelchairs & Canes); seo entries for /north-carolina/ and a three-state home description.
 - 2026-12-11: Georgia live at /georgia/: added the Coastal Area Agency on Aging FODAC site in Darien (official) and FODAC's Atlanta-area phone numbers from Gwinnett County; seo entries for /georgia/ and a two-state home description.
 
 - 2026-12-10: Started Georgia: added GA to data/states.json and 4 listings (Georgia Tools for Life and Forsyth County Senior Services, official; FODAC, news; Friendship House Hart County, directory). /georgia/ goes live at one more verified listing.

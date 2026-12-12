@@ -37,5 +37,9 @@
   "CO": {
     "name": "Colorado",
     "slug": "colorado"
+  },
+  "NC": {
+    "name": "North Carolina",
+    "slug": "north-carolina"
   }
 }
