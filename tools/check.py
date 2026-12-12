@@ -9,6 +9,7 @@ Checks:
 - every state with enough verified listings has its page built
 - every built HTML page has a <title>, a meta description and an <h1>
 - every internal link (href starting with base path or "/") resolves to a built file
+- the home page keeps Tennessee (HOME_STATE) on top: first in Browse by state and first in Recently checked
 It also prints a note for each state that is still short of the listings it needs to go live.
 """
 import datetime as dt
@@ -118,6 +119,23 @@ class PageParser(HTMLParser):
             self.h1 += 1
 
 
+def check_home_state_first(home, base):
+    """Tennessee started the site and stays on top of the home page, even after other states are added."""
+    states = load_states()
+    hs = states[HOME_STATE]
+    first_state = re.search(r'class="region-link" href="([^"]*)"', home)
+    if first_state and 'Browse by state' in home and first_state.group(1) != f"{base}{hs['path']}":
+        problems.append(f"index.html: Browse by state must list {hs['name']} first, found {first_state.group(1)}")
+    sec = home.split("<h2>Recently checked</h2>", 1)
+    if len(sec) == 2:
+        first_card = re.search(r'<article class="card listing" id="([^"]+)"', sec[1])
+        if first_card:
+            ids = {l["id"]: l.get("state", HOME_STATE) for l in json.loads((ROOT / "data" / "listings.json").read_text())}
+            has_home = any(st == HOME_STATE for st in ids.values())
+            if has_home and ids.get(first_card.group(1)) != HOME_STATE:
+                problems.append(f"index.html: Recently checked must start with a {hs['name']} listing, found {first_card.group(1)}")
+
+
 def check_site():
     if not OUT.exists():
         problems.append("docs/ not built — run python3 build.py first")
@@ -128,6 +146,7 @@ def check_site():
     m = re.search(r'href="([^"]*)/static/style\.css', home)
     if m:
         base = m.group(1)
+    check_home_state_first(home, base)
     for page in OUT.rglob("*.html"):
         p = PageParser()
         p.feed(page.read_text())

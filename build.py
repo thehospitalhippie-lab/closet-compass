@@ -175,7 +175,7 @@ def main():
             continue
         by_state[code].append(l)
 
-    published = []  # states with a live page, alphabetical
+    published = []  # states with a live page: home state (Tennessee) first, then the rest alphabetical
     for code, s in states.items():
         ls = by_state[code]
         order = list(s["regions"])
@@ -197,7 +197,8 @@ def main():
             published.append(s)
         elif ls:
             print(f"Not published yet: {s['name']} has {s['verified']} of the {STATE_PAGE_MIN} verified listings it needs.")
-    published.sort(key=lambda s: s["name"])
+    # Tennessee stays on top everywhere states are listed (home page, /states/), however many states join.
+    published.sort(key=lambda s: (s["code"] != HOME_STATE, s["name"]))
     multi_state = len(published) > 1
     home_state = states[HOME_STATE]
     tn_listings = home_state["listings"]
@@ -294,7 +295,11 @@ def main():
         target.write_text(html)
 
     # Home
-    recent = sorted(listings, key=lambda l: l["last_checked"], reverse=True)[:4]
+    # "Recently checked" leads with Tennessee: home-state listings first (newest check first), and other
+    # states only fill in if Tennessee has fewer than 4. A big new-state night must not push Tennessee off the top.
+    by_date = sorted(listings, key=lambda l: l["last_checked"], reverse=True)
+    recent = ([l for l in by_date if l.get("state", HOME_STATE) == HOME_STATE]
+              + [l for l in by_date if l.get("state", HOME_STATE) != HOME_STATE])[:4]
     page = dict(path="/", title=site["site_name"], description=site["description"])
     current["page"] = "/"
     write("/", env.get_template("home.html").render(page=page, recent_listings=recent, **common))

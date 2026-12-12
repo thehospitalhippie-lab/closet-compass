@@ -137,7 +137,8 @@ On Dec 9, 2026, Micaiah decided to grow Closet Compass beyond Tennessee, one sta
 5. **Finish and move on.** Once a state is live, move it to Done in the backlog and start the next one. If a state still isn't live after 3 nights of work, log what's missing, move it to the bottom of the queue and start the next.
 6. **Tennessee upkeep doesn't stop.** Corrections still come first. If tonight's state work can't produce a verified listing, spend the night on the top Tennessee item or the oldest listing past 90 days instead, so nothing is wasted.
 7. **Guides and item pages stay Tennessee-only for now.** Don't write guides for other states or build item pages like `/tennessee/wheelchairs/` for them. A state's directory page is its page.
-8. **Suggestions from anywhere.** A closet suggested for any state (form, comment, email) goes into the backlog under that state's leads, with no usernames. Verify it like any other lead.
+8. **Tennessee stays on top of the home page (Micaiah's rule, 2026-12-12).** The build lists Tennessee first under Browse by state and on /states/, and fills Recently checked with Tennessee listings first, however many new-state listings were checked that night. `tools/check.py` fails if either slips. Don't change that ordering in `build.py` or the templates.
+9. **Suggestions from anywhere.** A closet suggested for any state (form, comment, email) goes into the backlog under that state's leads, with no usernames. Verify it like any other lead.
 
 ## Ideas worth remembering
 
