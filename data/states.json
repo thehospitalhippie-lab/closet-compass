@@ -41,5 +41,9 @@
   "NC": {
     "name": "North Carolina",
     "slug": "north-carolina"
+  },
+  "VA": {
+    "name": "Virginia",
+    "slug": "virginia"
   }
 }

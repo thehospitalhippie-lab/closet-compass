@@ -1059,5 +1059,275 @@
       }
     ],
     "last_checked": "2026-12-12"
+  },
+  {
+    "id": "va-assistive-technology-system-reuse",
+    "name": "Virginia Assistive Technology System (VATS) — Equipment Reuse and Device Loans",
+    "state": "VA",
+    "region": "statewide",
+    "city": "Richmond (statewide program)",
+    "county": "",
+    "address": "",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Gently used durable medical equipment (through partner sites)",
+      "Assistive technology devices for short-term loan"
+    ],
+    "serves": "Virginians with a disability who have limited resources or gaps in insurance. Each partner organization sets its own financial and medical rules.",
+    "cost": "Free through local partner sites (ask each partner about its rules).",
+    "loan_terms": "Demo & Loan Library items are lent for 1 to 4 weeks, for short-term needs or to try a device before buying. Durable medical equipment comes through partner sites that clean, repair and match donated equipment to people who qualify.",
+    "accepts_donations": "yes",
+    "phone": "804-662-9990",
+    "email": "",
+    "website": "https://dars.virginia.gov/?p=285",
+    "hours": "",
+    "notes": "Virginia's state assistive technology program, run by the Department for Aging and Rehabilitative Services (DARS). It can point you to a reuse partner near you, such as F.R.E.E. To donate, the state asks you to contact a local partner, which can tell you what it takes and where to drop off. The loan library is mostly daily-living, computer and sensory aids, not wheelchairs or beds.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Virginia DARS: Virginia Assistive Technology System (checked Dec 13, 2026)",
+        "url": "https://dars.virginia.gov/?p=285"
+      },
+      {
+        "title": "Virginia DARS: Request Durable Medical Equipment (checked Dec 13, 2026)",
+        "url": "https://dars.virginia.gov/?p=298"
+      },
+      {
+        "title": "Virginia DARS: Donate Durable Medical Equipment (checked Dec 13, 2026)",
+        "url": "https://dars.virginia.gov/?p=620"
+      },
+      {
+        "title": "Virginia DARS: Demo & Loan Library (checked Dec 13, 2026)",
+        "url": "https://dars.virginia.gov/?p=302"
+      },
+      {
+        "title": "Virginia DARS: Contact VATS (checked Dec 13, 2026)",
+        "url": "https://dars.virginia.gov/?p=581"
+      }
+    ],
+    "last_checked": "2026-12-13"
+  },
+  {
+    "id": "va-free-foundation-rehab-equipment",
+    "name": "F.R.E.E. Foundation (Foundation for Rehabilitation Equipment and Endowment)",
+    "state": "VA",
+    "region": "statewide",
+    "city": "Salem (headquarters; sites around Virginia)",
+    "county": "Salem (city)",
+    "address": "1489 East Main Street, Salem, VA 24153",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Manual wheelchairs",
+      "Walkers and rollators",
+      "Canes and crutches",
+      "Bath and toilet aids",
+      "Bedside commodes",
+      "Hoyer lifts"
+    ],
+    "serves": "Uninsured and underinsured adults anywhere in Virginia, when other resources haven't worked.",
+    "cost": "No fee (per its SeniorNavigator listing).",
+    "loan_terms": "Apply online, by email, fax or mail, with a letter of medical necessity or a prescription. Self-referrals and referrals from providers are both accepted.",
+    "accepts_donations": "yes",
+    "phone": "540-777-4929",
+    "email": "",
+    "website": "http://www.free-foundation.org",
+    "hours": "",
+    "notes": "A volunteer-led nonprofit that collects donated mobility equipment, cleans and repairs it, and passes it on. It does not provide hospital beds or breathing equipment (oxygen, nebulizers). Besides Roanoke/Salem, it lists sites in Richmond, Williamsburg, Lynchburg, the Northern Shenandoah Valley, Harrisonburg, Smyth County and Virginia Beach. Its Williamsburg-area office phone in a 2021 local story was 757-707-4741. Call to confirm the site nearest you.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "KFF Health News: Refurbished walkers and wheelchairs fill gaps created by supply chain problems (Apr 11, 2022)",
+        "url": "https://kffhealthnews.org/news/article/loan-closets-medical-equipment-shortage-supply-chain-problem/"
+      },
+      {
+        "title": "SeniorNavigator (Chesterfield): F.R.E.E. Mobility Related Rehabilitation Equipment (checked Dec 13, 2026)",
+        "url": "https://chesterfield.seniornavigator.org/node/75765"
+      },
+      {
+        "title": "WYDaily: F.R.E.E. of Williamsburg (sponsored, Dec 8, 2021)",
+        "url": "https://wydaily.com/business/spotlight/2021/12/08/bc-wheelchairs-canes-lifts-and-more-f-r-e-e-of-williamsburg-gives-area-residents-the-gift-of-independence-and-safety-all-year-long/"
+      },
+      {
+        "title": "Virginia DARS: Virginia Assistive Technology System names F.R.E.E. as a reuse partner (checked Dec 13, 2026)",
+        "url": "https://dars.virginia.gov/?p=285"
+      }
+    ],
+    "last_checked": "2026-12-13"
+  },
+  {
+    "id": "va-mission-central-equipment-for-caring",
+    "name": "Mission Central — Equipment for Caring (Harrisonburg District UMC)",
+    "state": "VA",
+    "region": "local",
+    "city": "Rockingham (Harrisonburg area)",
+    "county": "Rockingham",
+    "address": "Mt. Tabor UMC, 8335 North Valley Pike, Rockingham, VA 22802",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Hospital beds",
+      "Wheelchairs",
+      "Walkers",
+      "Rollators",
+      "Shower seats",
+      "Toilet seat risers",
+      "Canes",
+      "Crutches"
+    ],
+    "serves": "Anyone who needs equipment. A 2023 story says there are no limits on who can borrow, whatever their income or insurance.",
+    "cost": "Free (no fee mentioned in news stories).",
+    "loan_terms": "Return items when you no longer need them. A 2022 story says borrowers sign a liability release form.",
+    "accepts_donations": "yes",
+    "phone": "540-404-1159",
+    "email": "",
+    "website": "",
+    "hours": "Monday 5–7 pm and Thursday 9–11 am (as of May 2023; call first)",
+    "notes": "A faith-based loan closet run by volunteers with the Harrisonburg District of the United Methodist Church. It moved in April 2023 from Smithland Road in Harrisonburg to rooms at Mt. Tabor UMC. It takes donations of new and gently used equipment and supplies, but not medications, walking boots, CPAP/BiPAP machines or oxygen equipment. Hours come from a 2023 story, so call before you go.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "The Chimney Rock Chronicle: Mission Central's Equipment for Caring (May 3, 2023)",
+        "url": "https://thechimneyrockchronicle.com/?p=3820"
+      },
+      {
+        "title": "The Harrisonburg Citizen: Loaner program steps up to fill gap with medical equipment (Oct 17, 2022)",
+        "url": "https://hburgcitizen.com/2022/10/17/loaner-program-steps-up-to-fill-gap-with-medical-equipment/"
+      }
+    ],
+    "last_checked": "2026-12-13"
+  },
+  {
+    "id": "va-endependence-center-northern-virginia",
+    "name": "ENDependence Center of Northern Virginia (ECNV) — Equipment closet and DME Link",
+    "state": "VA",
+    "region": "local",
+    "city": "Arlington",
+    "county": "Arlington",
+    "address": "1550 Crystal Drive, Suite 810, Arlington, VA 22202",
+    "offers": [
+      "donate"
+    ],
+    "equipment": [
+      "Manual wheelchairs",
+      "Power wheelchairs",
+      "Rollator walkers",
+      "Quad canes",
+      "Shower benches",
+      "Portable ramps (up to 4 feet)"
+    ],
+    "serves": "People in ECNV's service area: Arlington, Alexandria, Fairfax County, the City of Fairfax, Falls Church and Loudoun. People outside it are pointed to the Virginia AT reuse network.",
+    "cost": "No fee stated. Ask when you call.",
+    "loan_terms": "A small, donation-based closet with a waitlist. Popular items go quickly. Email or call with what you need.",
+    "accepts_donations": "yes",
+    "phone": "703-525-3268",
+    "email": "info@ecnv.org",
+    "website": "https://ecnv.squarespace.com/services-1",
+    "hours": "",
+    "notes": "A center for independent living. Donations must be clean, complete and working; no CPAP machines. Drop-off is only if space allows, so call or email first. Larger items (hospital beds, lift chairs, Hoyer lifts, stair lifts) go through DME Link: you keep the item while ECNV looks for someone who needs it for 60 days, then connects you directly. ECNV can't pick those up. Closed to the public Dec 21, 2026 through Jan 1, 2027. TTY: 703-525-3553.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "ECNV: Services (checked Dec 13, 2026)",
+        "url": "https://ecnv.squarespace.com/services-1"
+      },
+      {
+        "title": "Virginia DARS: Endependence Center of Northern Virginia (checked Dec 13, 2026)",
+        "url": "https://dars.virginia.gov/cil/endependence-center-of-northern-virginia/"
+      }
+    ],
+    "last_checked": "2026-12-13"
+  },
+  {
+    "id": "va-community-support-of-the-piedmont",
+    "name": "Community Support of the Piedmont — Loan Closet",
+    "state": "VA",
+    "region": "local",
+    "city": "Warrenton",
+    "county": "Fauquier",
+    "address": "169 Broadview Avenue, Warrenton, VA 20186",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Hospital beds (electric)",
+      "Shower benches and chairs",
+      "Lift chairs",
+      "Hoyer lifts"
+    ],
+    "serves": "People of any age in Culpeper, Fauquier and Rappahannock counties.",
+    "cost": "Free, for as long as you need it (per its VirginiaNavigator listing).",
+    "loan_terms": "Call to check what's available, then visit to borrow.",
+    "accepts_donations": "ask",
+    "phone": "540-347-5922",
+    "email": "",
+    "website": "https://communitysupportofthepiedmont.com/",
+    "hours": "Monday to Friday, 10 am to 3 pm (per its VirginiaNavigator listing)",
+    "notes": "Madison County's resource list names this same phone number for Hospice Support of Fauquier County's large loan closet; the directory listing now uses the name Community Support of the Piedmont. It also gives out incontinence products and nutrition drinks while donated stock lasts. Call to confirm.",
+    "confidence": "directory",
+    "sources": [
+      {
+        "title": "VirginiaNavigator: Community Support of the Piedmont Loan Closet (checked Dec 13, 2026)",
+        "url": "https://virginianavigator.org/node/69787"
+      },
+      {
+        "title": "Madison County, VA: Community Resources Listing (checked Dec 13, 2026)",
+        "url": "https://www.madisonco.virginia.gov/391/Community-Resources-Listing"
+      }
+    ],
+    "last_checked": "2026-12-13"
+  },
+  {
+    "id": "va-project-mend-a-house-loan-closet",
+    "name": "Project Mend-A-House — Loan Closet Equipment Program",
+    "state": "VA",
+    "region": "local",
+    "city": "Manassas",
+    "county": "Prince William",
+    "address": "8787 Commerce Court, Manassas, VA 20110",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Hospital beds",
+      "Bed rails",
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Shower and transfer benches",
+      "Toilet seats and chairs",
+      "Stair climbers"
+    ],
+    "serves": "People with disabilities in need in Prince William County, Manassas and Manassas Park.",
+    "cost": "Ask. Items are given to you when you sign the program agreement.",
+    "loan_terms": "When you no longer need an item and it's in good shape, the program asks you to return it so someone else can use it.",
+    "accepts_donations": "ask",
+    "phone": "703-792-7663",
+    "email": "",
+    "website": "https://pmah.org/",
+    "hours": "",
+    "notes": "A nonprofit that does home repairs and modifications for older adults, veterans, people with disabilities and low-income residents. The loan closet details come from its application form on the Prince William County site (2021). Call to confirm.",
+    "confidence": "directory",
+    "sources": [
+      {
+        "title": "Prince William County: Project Mend-A-House application form (2021, checked Dec 13, 2026)",
+        "url": "https://www.pwcva.gov/assets/2021-02/PMAH%20Application%20form.pdf"
+      },
+      {
+        "title": "Formed Families Forward: Project Mend-A-House provider page (checked Dec 13, 2026)",
+        "url": "https://formedfamiliesforward.org/provider/project-mend-a-house/"
+      }
+    ],
+    "last_checked": "2026-12-13"
   }
 ]

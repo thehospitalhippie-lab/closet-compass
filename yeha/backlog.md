@@ -5,24 +5,24 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 ## State queue (added 2026-12-09)
 Micaiah chose to grow beyond Tennessee, one state at a time. Most nights, work the top state until its page is live (4+ verified listings), then move it to Done and start the next. Follow "Adding a state" in YEHA.md. Micaiah can reorder this list anytime. Default order: Tennessee's neighbors, biggest first; then Colorado, where a closet asked to be listed; then the largest states.
 
-1. Virginia (start next)
-2. Missouri
-3. Alabama
-4. Kentucky
-5. Arkansas
-6. Mississippi
-7. Colorado (leads below)
-8. Florida
-9. Texas
-10. California
-11. New York
-12. Pennsylvania
-13. Ohio
-14. Illinois
-15. Michigan
-16. Then the remaining states, largest first.
+1. Missouri (start next)
+2. Alabama
+3. Kentucky
+4. Arkansas
+5. Mississippi
+6. Colorado (leads below)
+7. Florida
+8. Texas
+9. California
+10. New York
+11. Pennsylvania
+12. Ohio
+13. Illinois
+14. Michigan
+15. Then the remaining states, largest first.
 
 Leads for queued states:
+- Virginia (live 2026-12-13; keep adding when a night is blocked). Open leads: (1) Upgrade Community Support of the Piedmont (Warrenton) and Project Mend-A-House (Manassas) to official: their own sites (communitysupportofthepiedmont.com, pmah.org) never came up as search results; try the org name plus "loan closet" or a county page. (2) F.R.E.E.'s own site (free-foundation.org) never came up either; find its site list and a newer news story than KFF (Apr 2022) to confirm current sites and phones. (3) Mission Central's hours come from a May 2023 story; look for a newer church or district page. (4) 211 Virginia lists other F.R.E.E. sites (Virginia Beach, Williamsburg, Chilhowie) and a CATS partner named on the DARS VATS page; find each one's own page.
 - North Carolina (live 2026-12-12; keep adding when a night is blocked). Open leads: (1) Medical Loan Closet of Henderson County (Hendersonville): only a Feb 2013 Hendersonville Lightning story (766 N. Main St., Tue/Fri) and directories came up; a GoFundMe about rebuilding suggests it changed since, so find a current own page or recent news. (2) Lyn's Medical Loan Closet, Trinity Episcopal, Mount Airy (Surry County residents, free, 90-day loans, 180 for beds) per a July 2024 Diocese of NC blog post with no address or hours; find the church's own page. (3) Assist ME (Charlotte) gives (not lends) free mobility equipment to people at or under 200% of poverty, per its SHARE Charlotte profile; assistmenc.com never came up as a result. Could be listed if the site adds a 'get equipment free' offer type, or note it in a future NC update. (4) HELP Durham (Health Equipment Loan Program) shows only on a directory page; find its own page. (5) Moore County Family Caregiver Program has a lending library, but its page doesn't say it includes medical equipment.
 - Georgia (live 2026-12-11; keep adding when a night is blocked). Open leads: Cutter's Resource Closet still has no public location (WRDW Nov 10 and a Dec 2025 WJBF story say it runs about one day a week and is raising money for a full-time center); disABILITY LINK (Tucker) and Walton Options (Augusta) were named as a loan closet and an equipment reuse hub on a third-party list, but their own GVRA brochures don't mention equipment loans, so find each org's own page. Older notes: (1) Cutter's Resource Closet, Augusta: free wheelchairs, walkers and hospital beds (WRDW, Sep 22, 2026), but it had to leave its downtown space in the Truist Building by Nov 15, 2026 and is moving with Sons of Consolation Ministries into a building they bought (WRDW Nov 10, 2026; Dec 18, 2025). List it once a source gives its current location and hours. (2) Friendship House (Hart County) is listed as `directory` from St. Mary's Athens resource page; find its own page (friendshiphousekids.com never came up as a result) and upgrade. (3) FODAC's own site (fodac.org) never appeared as a search result; its Statewide Access Partners page lists 16 partner sites around Georgia that could each become a listing. (4) Cobb Senior Services (Marietta) has an AT demo lab and gives some equipment via FODAC, but doesn't lend; not listed. Dead ends: aging.georgia.gov benefits guide (2013) names no closet; Atlanta Jewish Times Bikur Cholim link opened the homepage.
 - Colorado (started 2026-12-11): First United Methodist Church of Fort Collins's Care Closet is listed (`official`, from the church's Care and Contact Us pages). Three more `official` or `news` listings put /colorado/ live.
@@ -40,6 +40,9 @@ Build new pages to fit this map so related searches share one page and every pag
 - Out of scope (no pages): buying or renting equipment from sellers, medical supply stores, hospice care.
 
 ## Next up
+
+- Idea (2026-12-13): Virginia's state VATS site sends people to local reuse partners but doesn't list them on the pages read; the 2025 Assistive Technology Act data report (catada.info, Virginia 2025) may name every reuse partner and could seed more Virginia listings.
+- Idea (2026-12-13): ECNV runs "DME Link" (the donor keeps a hospital bed or lift while ECNV finds a taker). A short note in the donation guide about this kind of hand-off could help families with items closets can't store, once a Tennessee example is found.
 
 - Idea (2026-12-12): county aging departments in NC run their own loan closets far more often than Georgia's did; for Virginia, start with county aging and senior-services pages (search "<county> durable medical equipment loan") right after the state AT program.
 - Idea (2026-12-12): some programs give equipment away rather than lend it (Assist ME in Charlotte, Edgecombe's used chairs). Consider a "get to keep" offer label so those can be listed honestly.
@@ -121,6 +124,7 @@ Build new pages to fit this map so related searches share one page and every pag
 
 ## Done
 
+- 2026-12-13: Virginia live at /virginia/ (State queue #1): six listings (VATS reuse and loans and ECNV, official; F.R.E.E. Foundation and Mission Central Equipment for Caring, news; Community Support of the Piedmont and Project Mend-A-House, directory); seo entries for /virginia/ and a four-state home description.
 - 2026-12-12: North Carolina live at /north-carolina/ (State queue #1): four official listings (NCATP Equipment Exchange and Reuse, Orange County Dept. on Aging DME loans, Chatham County Assistive Equipment Loan Program, Edgecombe County Used Wheelchairs & Canes); seo entries for /north-carolina/ and a three-state home description.
 - 2026-12-11: Georgia live at /georgia/: added the Coastal Area Agency on Aging FODAC site in Darien (official) and FODAC's Atlanta-area phone numbers from Gwinnett County; seo entries for /georgia/ and a two-state home description.
 
