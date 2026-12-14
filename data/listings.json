@@ -1329,5 +1329,171 @@
       }
     ],
     "last_checked": "2026-12-13"
+  },
+  {
+    "id": "mo-assistive-technology-device-reutilization",
+    "name": "Missouri Assistive Technology (MoAT) — AT/DME Device Reutilization",
+    "state": "MO",
+    "region": "statewide",
+    "city": "Blue Springs (statewide program)",
+    "county": "Jackson",
+    "address": "1501 NW Jefferson St., Blue Springs, MO 64015 (state office; equipment goes out through partner sites)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs and wheelchair parts",
+      "Walkers",
+      "Scooters",
+      "Canes and crutches",
+      "Shower chairs",
+      "Positioning equipment"
+    ],
+    "serves": "Missourians who need equipment. Each partner site sets its own rules.",
+    "cost": "No cost or a small cost, depending on the partner site.",
+    "loan_terms": "Donated equipment is cleaned and refurbished, then passed on through partner sites around the state. What's on hand changes by day and by site, so call first.",
+    "accepts_donations": "yes",
+    "phone": "816-655-6700",
+    "email": "info@mo-at.org",
+    "website": "https://at.mo.gov/?p=1231",
+    "hours": "",
+    "notes": "Missouri's state assistive technology program. Its reuse partners include centers for independent living in Gallatin, St. Louis, Farmington, Kirksville, Columbia, Cape Girardeau, Springfield, Nevada and Hannibal, plus a Kansas City site. Call the partner nearest you, or call MoAT's reuse line at 816-655-6705 about donating. MoAT also runs a free online Swap 'n Shop where people give away, trade or sell used equipment to each other.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Missouri Assistive Technology: Device Reutilization (checked Dec 14, 2026)",
+        "url": "https://at.mo.gov/?p=1231"
+      }
+    ],
+    "last_checked": "2026-12-14"
+  },
+  {
+    "id": "paraquad-reuse-program-st-louis",
+    "name": "Paraquad — Assistive Technology Reuse Program",
+    "state": "MO",
+    "region": "local",
+    "city": "St. Louis",
+    "county": "St. Louis City",
+    "address": "5240 Oakland Ave., St. Louis, MO 63110",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Manual and power wheelchairs",
+      "Scooters",
+      "Walkers and rollators",
+      "Canes and crutches",
+      "Hospital beds and mattresses",
+      "Bed rails",
+      "Commodes",
+      "Shower and tub benches",
+      "Hoyer and sit-to-stand lifts"
+    ],
+    "serves": "People with disabilities, including those without insurance or coverage for the equipment.",
+    "cost": "Ask when you call.",
+    "loan_terms": "Paraquad's page describes open-ended loans of used equipment. Call to make an appointment with an assistive technology specialist.",
+    "accepts_donations": "yes",
+    "phone": "314-289-4266",
+    "email": "",
+    "website": "https://paraquad.org/independent-living-services/assistive-technology-services",
+    "hours": "By appointment",
+    "notes": "A St. Louis center for independent living and a Missouri Assistive Technology reuse partner. It does not take oxygen equipment, feeding pumps, lift chairs, stair lifts or wheelchair lifts. Main line: 314-289-4200.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Paraquad: Assistive Technology Services (checked Dec 14, 2026)",
+        "url": "https://paraquad.org/independent-living-services/assistive-technology-services"
+      },
+      {
+        "title": "Paraquad: Reuse Program: Recycling All Types of Assistive Technology (checked Dec 14, 2026)",
+        "url": "https://paraquad.org/news/trm200vraqb4zlz8gk9y15wd7elfhp"
+      },
+      {
+        "title": "Missouri Assistive Technology: Device Reutilization (checked Dec 14, 2026)",
+        "url": "https://at.mo.gov/?p=1231"
+      }
+    ],
+    "last_checked": "2026-12-14"
+  },
+  {
+    "id": "rail-kirksville-equipment-loans",
+    "name": "Rural Advocates for Independent Living (RAIL) — Free Equipment Lending",
+    "state": "MO",
+    "region": "local",
+    "city": "Kirksville",
+    "county": "Adair",
+    "address": "1100 S. Jamison, Kirksville, MO",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Hospital beds",
+      "Walkers and rollators",
+      "Canes",
+      "Shower chairs",
+      "Toilet safety frames",
+      "Grab bars"
+    ],
+    "serves": "Anyone in the community. No doctor's order needed. RAIL serves 10 counties in northeast Missouri.",
+    "cost": "Free",
+    "loan_terms": "Return the equipment when you're done so it can go to the next person.",
+    "accepts_donations": "yes",
+    "phone": "800-681-7245",
+    "email": "",
+    "website": "https://www.kbia.org/podcast/missouri-health-talks/2025-07-17/our-goal-is-to-keep-people-as-independent-as-possible-in-the-communities-of-their-choice",
+    "hours": "",
+    "notes": "A center for independent living and a Missouri Assistive Technology reuse partner. It takes donated equipment in good shape and holds a yearly equipment drive. Call first to check what's on hand.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "KBIA (Missouri Health Talks): RAIL keeps people independent in their communities (Jul 17, 2025)",
+        "url": "https://www.kbia.org/podcast/missouri-health-talks/2025-07-17/our-goal-is-to-keep-people-as-independent-as-possible-in-the-communities-of-their-choice"
+      },
+      {
+        "title": "Missouri Assistive Technology: Device Reutilization, partner list (checked Dec 14, 2026)",
+        "url": "https://at.mo.gov/?p=1231"
+      }
+    ],
+    "last_checked": "2026-12-14"
+  },
+  {
+    "id": "medical-loan-closet-of-joplin",
+    "name": "Medical Loan Closet of Joplin",
+    "state": "MO",
+    "region": "local",
+    "city": "Joplin",
+    "county": "Jasper",
+    "address": "415 E. Seventh St., Joplin, MO",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Hospital beds (sometimes)",
+      "Incontinence and wound-care supplies"
+    ],
+    "serves": "Anyone who needs it. No age, income or location limits.",
+    "cost": "Free",
+    "loan_terms": "Ask how long you can keep an item and how to return it.",
+    "accepts_donations": "yes",
+    "phone": "417-986-3131",
+    "email": "",
+    "website": "https://www.yahoo.com/news/articles/medical-loan-closet-joplin-offers-104600512.html",
+    "hours": "Tue and Thu 10 a.m.–2 p.m.; Wed 5–7 p.m. (as of July 2025; call to confirm)",
+    "notes": "A volunteer-run nonprofit, started in 2020, that runs on donations. Drop off donated items during open hours.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "The Joplin Globe (via Yahoo News): Medical Loan Closet of Joplin offers items, opportunities for seniors (Jul 30, 2025)",
+        "url": "https://www.yahoo.com/news/articles/medical-loan-closet-joplin-offers-104600512.html"
+      }
+    ],
+    "last_checked": "2026-12-14"
   }
 ]

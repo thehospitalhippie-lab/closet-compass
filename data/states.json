@@ -45,5 +45,9 @@
   "VA": {
     "name": "Virginia",
     "slug": "virginia"
+  },
+  "MO": {
+    "name": "Missouri",
+    "slug": "missouri"
   }
 }
