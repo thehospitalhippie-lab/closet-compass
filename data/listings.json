@@ -1495,5 +1495,237 @@
       }
     ],
     "last_checked": "2026-12-14"
+  },
+  {
+    "id": "al-aptat-device-reuse-network",
+    "name": "Alabama's Assistive Technology Resource (APTAT) — Device Reuse Network",
+    "state": "AL",
+    "region": "statewide",
+    "city": "Montgomery (statewide program)",
+    "county": "Montgomery",
+    "address": "602 S. Lawrence St., Montgomery, AL 36104 (state office; equipment goes out through five reuse sites)",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "Alabama residents of any age, with or without a disability, whatever their income.",
+    "cost": "Free",
+    "loan_terms": "Donated equipment is cleaned and passed on through five reuse sites: Huntsville, Homewood (Birmingham area), Montgomery, Dothan and Mobile. What's on hand changes, so call the site nearest you first. APTAT also runs short-term device loans.",
+    "accepts_donations": "ask",
+    "phone": "800-441-7607",
+    "email": "",
+    "website": "https://rehab.alabama.gov/services/vr/aptat",
+    "hours": "",
+    "notes": "Alabama's state assistive technology program, run by the Alabama Department of Rehabilitation Services. Its reuse network has an online inventory at accessingpotential.org. ADRS state office: 334-293-7500 or 800-782-7656.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Alabama Dept. of Rehabilitation Services: Alabama's Assistive Technology Resource (APTAT) (read Dec 15, 2026)",
+        "url": "https://rehab.alabama.gov/services/vr/aptat"
+      },
+      {
+        "title": "Alabama Dept. of Rehabilitation Services: APTAT Device Reuse card (Apr 2024; read Dec 15, 2026)",
+        "url": "https://www.rehab.alabama.gov/Documents/STAR/APTAT_Device_Reuse_Card_4-23-24.pdf"
+      }
+    ],
+    "last_checked": "2026-12-15"
+  },
+  {
+    "id": "al-ccyr-waste-not-huntsville",
+    "name": "Christmas Charities Year Round — Waste Not medical equipment program",
+    "state": "AL",
+    "region": "local",
+    "city": "Huntsville",
+    "county": "Madison",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "People in need in the Huntsville and Madison County area. Call to ask who qualifies.",
+    "cost": "Free",
+    "loan_terms": "A reuse site in Alabama's state device reuse network. Call to ask what's on hand and whether you keep or return items.",
+    "accepts_donations": "ask",
+    "phone": "256-837-2373",
+    "email": "",
+    "website": "",
+    "hours": "Weekdays (call first; sources differ on exact hours)",
+    "notes": "Christmas Charities Year Round has served Madison County since 1949 and gives free clothes and durable medical equipment. Sources list two different Huntsville addresses (Putman Dr. and Leeman Ferry Rd.), so call for the current location before you go.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "Alabama Dept. of Rehabilitation Services: APTAT Device Reuse card (Apr 2024; read Dec 15, 2026)",
+        "url": "https://www.rehab.alabama.gov/Documents/STAR/APTAT_Device_Reuse_Card_4-23-24.pdf"
+      },
+      {
+        "title": "Madison County nonprofit celebrates 75th year of service (news, about Jan 2024)",
+        "url": "https://news.yahoo.com/madison-county-nonprofit-celebrates-75th-180000027.html"
+      },
+      {
+        "title": "Huntsville/Madison County Chamber: Christmas Charities Year Round member page (read Dec 15, 2026)",
+        "url": "https://cm.hsvchamber.org/list/member/christmas-charities-year-round-6794"
+      }
+    ],
+    "last_checked": "2026-12-15"
+  },
+  {
+    "id": "al-goodwill-gulf-coast-we-share-mobile",
+    "name": "Goodwill Gulf Coast — We Share medical equipment program",
+    "state": "AL",
+    "region": "local",
+    "city": "Mobile",
+    "county": "Mobile",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Personal care items"
+    ],
+    "serves": "People in the Mobile area who need equipment. Call to ask who qualifies.",
+    "cost": "Free (limited funding from the state STAR program)",
+    "loan_terms": "A reuse site in Alabama's state device reuse network. Volunteers repair and clean donated equipment before it goes out. Call to ask what's on hand.",
+    "accepts_donations": "ask",
+    "phone": "251-300-6094",
+    "email": "",
+    "website": "",
+    "hours": "",
+    "notes": "Goodwill Gulf Coast also says medical equipment may be available at its retail stores, while supplies last; ask a cashier. Sources list different Mobile addresses, so call before you go.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Alabama Dept. of Rehabilitation Services: APTAT Device Reuse card (Apr 2024; read Dec 15, 2026)",
+        "url": "https://www.rehab.alabama.gov/Documents/STAR/APTAT_Device_Reuse_Card_4-23-24.pdf"
+      },
+      {
+        "title": "Mobile Public Library: Community resources, Goodwill Gulf Coast (read Dec 15, 2026)",
+        "url": "https://mobilepubliclibrary.org/community-resources/goodwill-gulf-coast"
+      }
+    ],
+    "last_checked": "2026-12-15"
+  },
+  {
+    "id": "al-wiregrass-real-project-dothan",
+    "name": "Wiregrass Rehabilitation Center — R.E.A.L. Project equipment reuse",
+    "state": "AL",
+    "region": "local",
+    "city": "Dothan",
+    "county": "Houston",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "Alabama residents in the Wiregrass area, whatever their income or disability status.",
+    "cost": "Free",
+    "loan_terms": "A reuse site in Alabama's state device reuse network. Call to ask what's on hand.",
+    "accepts_donations": "ask",
+    "phone": "334-699-7727",
+    "email": "",
+    "website": "",
+    "hours": "",
+    "notes": "Named in Alabama's 2025 federal assistive technology report as a reuse program of the Wiregrass Rehabilitation Center in Dothan.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Alabama Dept. of Rehabilitation Services: APTAT Device Reuse card (Apr 2024; read Dec 15, 2026)",
+        "url": "https://www.rehab.alabama.gov/Documents/STAR/APTAT_Device_Reuse_Card_4-23-24.pdf"
+      },
+      {
+        "title": "Catada (National AT Act Data System): Alabama 2025 annual report (read Dec 15, 2026)",
+        "url": "https://catada.info/apr_reports25/alabama_2025"
+      }
+    ],
+    "last_checked": "2026-12-15"
+  },
+  {
+    "id": "al-care-project-montgomery",
+    "name": "CARE Project (Montgomery) — equipment reuse",
+    "state": "AL",
+    "region": "local",
+    "city": "Montgomery",
+    "county": "Montgomery",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "Alabama residents in the Montgomery area, whatever their income or disability status.",
+    "cost": "Free",
+    "loan_terms": "A reuse site in Alabama's state device reuse network. Call to ask what's on hand.",
+    "accepts_donations": "ask",
+    "phone": "334-387-3261",
+    "email": "",
+    "website": "",
+    "hours": "",
+    "notes": "A 2020 state list placed this site with Easterseals Central Alabama on Normandie Dr.; call to confirm the location.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Alabama Dept. of Rehabilitation Services: APTAT Device Reuse card (Apr 2024; read Dec 15, 2026)",
+        "url": "https://www.rehab.alabama.gov/Documents/STAR/APTAT_Device_Reuse_Card_4-23-24.pdf"
+      },
+      {
+        "title": "Alabama Dept. of Rehabilitation Services: Reuse Centers Info (rev. Nov 2, 2020; read Dec 15, 2026)",
+        "url": "https://www.rehab.alabama.gov/Documents/star/Reuse%20Centers%20Info%20(rev%2011-02-2020).pdf"
+      }
+    ],
+    "last_checked": "2026-12-15"
+  },
+  {
+    "id": "al-remedy-project-homewood",
+    "name": "The ReMEDy Project — equipment reuse (Homewood)",
+    "state": "AL",
+    "region": "local",
+    "city": "Homewood",
+    "county": "Jefferson",
+    "address": "209 Oxmoor Blvd., Homewood, AL 35209 (per a 2020 state list; call to confirm)",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "Alabama residents in the Birmingham area, whatever their income or disability status.",
+    "cost": "Free",
+    "loan_terms": "A reuse site in Alabama's state device reuse network. A 2020 state list said visits are by appointment only. Call to ask what's on hand.",
+    "accepts_donations": "ask",
+    "phone": "205-783-9170",
+    "email": "",
+    "website": "",
+    "hours": "",
+    "notes": "",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Alabama Dept. of Rehabilitation Services: APTAT Device Reuse card (Apr 2024; read Dec 15, 2026)",
+        "url": "https://www.rehab.alabama.gov/Documents/STAR/APTAT_Device_Reuse_Card_4-23-24.pdf"
+      },
+      {
+        "title": "Alabama Dept. of Rehabilitation Services: Reuse Centers Info (rev. Nov 2, 2020; read Dec 15, 2026)",
+        "url": "https://www.rehab.alabama.gov/Documents/star/Reuse%20Centers%20Info%20(rev%2011-02-2020).pdf"
+      }
+    ],
+    "last_checked": "2026-12-15"
   }
 ]

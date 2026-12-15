@@ -49,5 +49,9 @@
   "MO": {
     "name": "Missouri",
     "slug": "missouri"
+  },
+  "AL": {
+    "name": "Alabama",
+    "slug": "alabama"
   }
 }
