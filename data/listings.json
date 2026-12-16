@@ -1727,5 +1727,305 @@
       }
     ],
     "last_checked": "2026-12-15"
+  },
+  {
+    "id": "ky-kats-network",
+    "name": "Kentucky Assistive Technology Service (KATS) Network — Lending library and Project CARAT reuse",
+    "state": "KY",
+    "region": "statewide",
+    "city": "Covington (statewide program)",
+    "county": "Kenton",
+    "address": "1324 Madison Ave., Covington, KY 41011 (coordinating center; equipment goes out through regional sites)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Shower chairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "Kentuckians of any age with any disability, and their families. Reused equipment is for Kentucky residents who need it.",
+    "cost": "Free",
+    "loan_terms": "Two programs. The lending library offers short-term loans so you can try a device before you buy one. Project CARAT gives cleaned, repaired donated equipment to new owners at no cost, through six sites: Lexington, Louisville, Fort Mitchell, Owensboro, Hazard and Thelma. Shower chairs and manual wheelchairs are in steady demand, so supply varies. Call or use the request form on katsnet.org.",
+    "accepts_donations": "yes",
+    "phone": "800-327-5287",
+    "email": "info@katsnet.org",
+    "website": "https://www.katsnet.org/services/at-reuse/",
+    "hours": "",
+    "notes": "Kentucky's state assistive technology program. To donate, fill out the donation form on katsnet.org or call the CARAT site nearest you. Items available for reuse or loan are listed on the KY AT Locator (katsnet.at4all.com).",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "KATS Network: Services (lending library and AT Reuse/CARAT) (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/?p=13"
+      },
+      {
+        "title": "KATS Network: AT Reuse / Project CARAT (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/services/at-reuse/"
+      },
+      {
+        "title": "KATS Network: Project CARAT reuse locations (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/?p=70"
+      }
+    ],
+    "last_checked": "2026-12-16"
+  },
+  {
+    "id": "ky-carat-lexington-hdi-cats",
+    "name": "UK Human Development Institute CATS — Project CARAT Lexington",
+    "state": "KY",
+    "region": "local",
+    "city": "Lexington",
+    "county": "Fayette",
+    "address": "2358 Nicholasville Rd., Suite 180, Lexington, KY 40503",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Shower chairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "Kentucky residents who need equipment. KATS says it may ask for a prescription if it's unsure an item is right for you.",
+    "cost": "Free",
+    "loan_terms": "Free reused equipment through Project CARAT: donated items are cleaned, repaired if needed and given to a new owner at no cost. What's on hand changes daily, so call first. You can also browse items on the KY AT Locator (katsnet.at4all.com) or send the request form on katsnet.org; KATS says a team member replies within three business days.",
+    "accepts_donations": "yes",
+    "phone": "859-218-7979",
+    "email": "hdiatcenter@l.uky.edu",
+    "website": "https://hdi.uky.edu/HDICATS",
+    "hours": "",
+    "notes": "Run by the University of Kentucky's Human Development Institute. Its Center for Assistive Technology Services also lends assistive devices to people in the Bluegrass region. A 2020 UK story says donations are taken here by appointment. Call before dropping off a donation.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "UK Human Development Institute: HDI Center for Assistive Technology Services (read Dec 16, 2026)",
+        "url": "https://hdi.uky.edu/HDICATS"
+      },
+      {
+        "title": "KATS Network: Project CARAT reuse locations (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/?p=70"
+      },
+      {
+        "title": "UK College of Health Sciences: Refurbish medical equipment (Jul 2, 2020; read Dec 16, 2026)",
+        "url": "https://chs.uky.edu/karrn/refurbish-medical-equipment"
+      }
+    ],
+    "last_checked": "2026-12-16"
+  },
+  {
+    "id": "ky-carat-louisville-caltech",
+    "name": "Center for Accessible Living CALTech — Project CARAT Louisville",
+    "state": "KY",
+    "region": "local",
+    "city": "Louisville",
+    "county": "Jefferson",
+    "address": "501 E. Broadway, Suite 310, Louisville, KY 40202",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Shower chairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "Kentucky residents who need equipment. KATS says it may ask for a prescription if it's unsure an item is right for you.",
+    "cost": "Free",
+    "loan_terms": "Free reused equipment through Project CARAT: donated items are cleaned, repaired if needed and given to a new owner at no cost. What's on hand changes daily, so call first. You can also browse items on the KY AT Locator (katsnet.at4all.com) or send the request form on katsnet.org; KATS says a team member replies within three business days.",
+    "accepts_donations": "yes",
+    "phone": "502-589-6620",
+    "email": "",
+    "website": "https://www.katsnet.org/services/at-reuse/",
+    "hours": "",
+    "notes": "The Louisville CARAT site, at the Center for Accessible Living. Call before dropping off a donation.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "KATS Network: Project CARAT reuse locations (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/?p=70"
+      },
+      {
+        "title": "KATS Network: AT Reuse / Project CARAT (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/services/at-reuse/"
+      }
+    ],
+    "last_checked": "2026-12-16"
+  },
+  {
+    "id": "ky-carat-fort-mitchell-easterseals-redwood",
+    "name": "Easterseals Redwood Assistive Technology Resource Center — Project CARAT Northern Kentucky",
+    "state": "KY",
+    "region": "local",
+    "city": "Fort Mitchell",
+    "county": "Kenton",
+    "address": "71 Orphanage Rd., Fort Mitchell, KY 41017",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Shower chairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "Kentucky residents who need equipment. KATS says it may ask for a prescription if it's unsure an item is right for you.",
+    "cost": "Free",
+    "loan_terms": "Free reused equipment through Project CARAT: donated items are cleaned, repaired if needed and given to a new owner at no cost. What's on hand changes daily, so call first. You can also browse items on the KY AT Locator (katsnet.at4all.com) or send the request form on katsnet.org; KATS says a team member replies within three business days.",
+    "accepts_donations": "yes",
+    "phone": "859-331-0880",
+    "email": "",
+    "website": "https://www.katsnet.org/services/at-reuse/",
+    "hours": "",
+    "notes": "The Northern Kentucky CARAT site. A 2018 Northern Kentucky Tribune story says the center also lends devices to try before buying and lends temporary portable ramps; ask if that still runs. Call before dropping off a donation.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "KATS Network: Project CARAT reuse locations (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/?p=70"
+      },
+      {
+        "title": "KATS Network: AT Reuse / Project CARAT (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/services/at-reuse/"
+      },
+      {
+        "title": "Northern Kentucky Tribune: Redwood's Assistive Technology Resource Center celebrates 20th anniversary (Aug 15, 2018)",
+        "url": "https://nkytribune.com/?p=160527"
+      }
+    ],
+    "last_checked": "2026-12-16"
+  },
+  {
+    "id": "ky-carat-owensboro-wendell-foster",
+    "name": "Wendell Foster Assistive Technology Resource Center — Project CARAT Western Kentucky",
+    "state": "KY",
+    "region": "local",
+    "city": "Owensboro",
+    "county": "Daviess",
+    "address": "815 Triplett St., Owensboro, KY 42303",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Shower chairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "Kentucky residents who need equipment. KATS says it may ask for a prescription if it's unsure an item is right for you.",
+    "cost": "Free",
+    "loan_terms": "Free reused equipment through Project CARAT: donated items are cleaned, repaired if needed and given to a new owner at no cost. What's on hand changes daily, so call first. You can also browse items on the KY AT Locator (katsnet.at4all.com) or send the request form on katsnet.org; KATS says a team member replies within three business days.",
+    "accepts_donations": "yes",
+    "phone": "270-683-4517",
+    "email": "",
+    "website": "https://www.katsnet.org/services/at-reuse/",
+    "hours": "",
+    "notes": "The Western Kentucky CARAT site. A UK list of KATS centers gives 800-209-6202 for the Wendell Foster center. Call before dropping off a donation.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "KATS Network: Project CARAT reuse locations (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/?p=70"
+      },
+      {
+        "title": "KATS Network: AT Reuse / Project CARAT (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/services/at-reuse/"
+      },
+      {
+        "title": "UK Human Development Institute: KATS Network Locations (Aug 2025; read Dec 16, 2026)",
+        "url": "https://hdi.uky.edu/setp/wp-content/uploads/sites/6/2025/08/KATS-Network-Locations.pdf"
+      }
+    ],
+    "last_checked": "2026-12-16"
+  },
+  {
+    "id": "ky-carat-hazard-acat",
+    "name": "Appalachian Center for Assistive Technology (ACAT) — Project CARAT Hazard",
+    "state": "KY",
+    "region": "local",
+    "city": "Hazard",
+    "county": "Perry",
+    "address": "750 Morton Rd., Hazard, KY 41701 (UK Center of Excellence in Rural Health; ACAT's own page says Morton Blvd.)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Shower chairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "Kentucky residents who need equipment. KATS says it may ask for a prescription if it's unsure an item is right for you.",
+    "cost": "Free",
+    "loan_terms": "Free reused equipment through Project CARAT: donated items are cleaned, repaired if needed and given to a new owner at no cost. What's on hand changes daily, so call first. You can also browse items on the KY AT Locator (katsnet.at4all.com) or send the request form on katsnet.org; KATS says a team member replies within three business days.",
+    "accepts_donations": "yes",
+    "phone": "606-439-3557",
+    "email": "",
+    "website": "https://chs.uky.edu/karrn/services/acat",
+    "hours": "",
+    "notes": "Eastern Kentucky's assistive technology center, run with the University of Kentucky. ACAT also has a short-term loan program and a second site in Morehead. KATS lists a CARAT satellite in Harlan: KY Homeplace, 313 Central St., Harlan, 606-574-0239. Call before dropping off a donation.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "KATS Network: Project CARAT reuse locations (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/?p=70"
+      },
+      {
+        "title": "UK College of Health Sciences: ACAT, Appalachian Center for Assistive Technology (read Dec 16, 2026)",
+        "url": "https://chs.uky.edu/karrn/services/acat"
+      },
+      {
+        "title": "KATS Network: AT Reuse / Project CARAT (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/services/at-reuse/"
+      }
+    ],
+    "last_checked": "2026-12-16"
+  },
+  {
+    "id": "ky-carat-thelma-perkins",
+    "name": "Carl D. Perkins Vocational Training Center — Project CARAT Paintsville area",
+    "state": "KY",
+    "region": "local",
+    "city": "Thelma",
+    "county": "Johnson",
+    "address": "5659 Main St., Thelma, KY 41260",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Shower chairs",
+      "Walkers",
+      "Other durable medical equipment"
+    ],
+    "serves": "Kentucky residents who need equipment. KATS says it may ask for a prescription if it's unsure an item is right for you.",
+    "cost": "Free",
+    "loan_terms": "Free reused equipment through Project CARAT: donated items are cleaned, repaired if needed and given to a new owner at no cost. What's on hand changes daily, so call first. You can also browse items on the KY AT Locator (katsnet.at4all.com) or send the request form on katsnet.org; KATS says a team member replies within three business days.",
+    "accepts_donations": "yes",
+    "phone": "606-788-6630",
+    "email": "",
+    "website": "https://www.katsnet.org/services/at-reuse/",
+    "hours": "",
+    "notes": "The Paintsville-area CARAT site. Call before dropping off a donation.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "KATS Network: Project CARAT reuse locations (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/?p=70"
+      },
+      {
+        "title": "KATS Network: AT Reuse / Project CARAT (read Dec 16, 2026)",
+        "url": "https://www.katsnet.org/services/at-reuse/"
+      }
+    ],
+    "last_checked": "2026-12-16"
   }
 ]

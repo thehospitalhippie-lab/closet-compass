@@ -53,5 +53,9 @@
   "AL": {
     "name": "Alabama",
     "slug": "alabama"
+  },
+  "KY": {
+    "name": "Kentucky",
+    "slug": "kentucky"
   }
 }
