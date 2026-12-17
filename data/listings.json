@@ -2027,5 +2027,175 @@
       }
     ],
     "last_checked": "2026-12-16"
+  },
+  {
+    "id": "ar-ican",
+    "name": "Increasing Capabilities Access Network (ICAN) — Equipment loans and reuse",
+    "state": "AR",
+    "region": "statewide",
+    "city": "Little Rock (statewide program)",
+    "county": "Pulaski",
+    "address": "5401 S. University Ave., Little Rock, AR 72209 (in the Arkansas Workforce Center)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Other mobility equipment",
+      "Daily living aids"
+    ],
+    "serves": "Any Arkansan with a health issue or disability, of any age, whatever their income or where they live in the state.",
+    "cost": "Free",
+    "loan_terms": "Two programs. Short-term loans let you try a device for a few weeks before you decide. The reuse program cleans and repairs donated equipment and passes it on to a new owner for free or at low cost. Mobility equipment is the biggest part of both. ICAN keeps an online list of what's on hand and can put you on a waiting list if nothing fits. Call first.",
+    "accepts_donations": "yes",
+    "phone": "800-828-2799",
+    "email": "",
+    "website": "https://www.ar-ican.org/",
+    "hours": "",
+    "notes": "Arkansas's state assistive technology program, run by Arkansas Rehabilitation Services. Its 2025 federal report gives a local number, 501-666-8868, and says ICAN reused about 1,379 devices that year. Hospital beds aren't mentioned in the sources, so ask.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Arkansas Division of Workforce Services: Increasing Capabilities Access Network (ICAN) (read Dec 17, 2026)",
+        "url": "https://dws.arkansas.gov/ar-rehabilitation-services/access-accommodations/increasing-capabilities-access-network-ican/"
+      },
+      {
+        "title": "Arkansas Rehabilitation Services: Independent Living resource guide (read Dec 17, 2026)",
+        "url": "https://dws.arkansas.gov/wp-content/uploads/ARS-Independent-Living-Brochure-Resource-Guide-to-Increased-Quality-of-Life.pdf"
+      },
+      {
+        "title": "National AT Act Data System: Arkansas 2025 annual report (read Dec 17, 2026)",
+        "url": "https://catada.info/apr_reports25/arkansas_2025"
+      },
+      {
+        "title": "AT3 Center: AT Reuse Serendipity in Arkansas (Dec 22, 2021; read Dec 17, 2026)",
+        "url": "https://at3center.net/?p=6265"
+      }
+    ],
+    "last_checked": "2026-12-17"
+  },
+  {
+    "id": "ar-sources-loan-closet",
+    "name": "SOURCES for Community Independent Living — Loan Closet",
+    "state": "AR",
+    "region": "local",
+    "city": "Fayetteville",
+    "county": "Washington",
+    "address": "1918 North Birch Ave., Fayetteville, AR 72703",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Power wheelchairs",
+      "Walkers",
+      "Commodes",
+      "Crutches",
+      "Canes",
+      "Transfer boards",
+      "Shower chairs"
+    ],
+    "serves": "People in Benton, Washington, Madison and Carroll counties in Northwest Arkansas. No eligibility requirement.",
+    "cost": "Free",
+    "loan_terms": "Items are usually loaned for a short time, depending on your situation. Call to ask what's on hand.",
+    "accepts_donations": "yes",
+    "phone": "479-442-5600",
+    "email": "",
+    "website": "https://arsources.org/loancloset",
+    "hours": "",
+    "notes": "A center for independent living. Toll-free 888-284-7521; video phone 479-439-8314. It takes most small medical equipment in good condition and gives a written receipt for taxes. Call before dropping off.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "SOURCES for Community Independent Living: Loan Closet (read Dec 17, 2026)",
+        "url": "https://arsources.org/loancloset"
+      },
+      {
+        "title": "Arkansas Rehabilitation Services: Independent Living resource guide (address; read Dec 17, 2026)",
+        "url": "https://dws.arkansas.gov/wp-content/uploads/ARS-Independent-Living-Brochure-Resource-Guide-to-Increased-Quality-of-Life.pdf"
+      }
+    ],
+    "last_checked": "2026-12-17"
+  },
+  {
+    "id": "ar-goodwill-help",
+    "name": "Goodwill Industries of Arkansas — Health Equipment Loan Program (HELP)",
+    "state": "AR",
+    "region": "statewide",
+    "city": "Statewide (Goodwill stores)",
+    "county": "",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Shower chairs",
+      "Lift aids"
+    ],
+    "serves": "Anyone in Arkansas, first come, first served.",
+    "cost": "Free",
+    "loan_terms": "Free, gently used equipment with no time limit to give it back. Ask at any Goodwill store whether an item is available, or call.",
+    "accepts_donations": "ask",
+    "phone": "501-372-5100",
+    "email": "",
+    "website": "",
+    "hours": "",
+    "notes": "Goodwill says HELP gave out 2,197 pieces of equipment in its 2025 fiscal year and runs on community donations. Call to ask how to donate.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Goodwill Industries of Arkansas: Mission Magazine, Spring 2026 (read Dec 17, 2026)",
+        "url": "https://online.flippingbook.com/view/9560373/14-15/"
+      }
+    ],
+    "last_checked": "2026-12-17"
+  },
+  {
+    "id": "ar-ascc-equipment-loan",
+    "name": "Arkansas Spinal Cord Commission — Equipment Loan Program (regional loan closets)",
+    "state": "AR",
+    "region": "statewide",
+    "city": "Little Rock (12 regional closets)",
+    "county": "Pulaski",
+    "address": "",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Power wheelchairs",
+      "Walkers",
+      "Portable ramps",
+      "Cushions",
+      "Bathroom equipment",
+      "Daily living aids"
+    ],
+    "serves": "Clients of the Arkansas Spinal Cord Commission, whatever their income. To be a client you must live in Arkansas and have a spinal cord disability that meets the agency's medical rules.",
+    "cost": "No fee listed",
+    "loan_terms": "Loans for emergencies, short-term needs, or trying equipment before you buy it. There are 12 regional loan closets: one at the Little Rock central office and one at each field office. Supplies are limited. Ask your ASCC case manager.",
+    "accepts_donations": "yes",
+    "phone": "501-296-1788",
+    "email": "",
+    "website": "https://healthy.arkansas.gov/boards-commissions/commissions/arkansas-spinal-cord-commission/ascc-programs-services/",
+    "hours": "Mon–Fri 8 a.m.–4:30 p.m. (office)",
+    "notes": "Part of the Arkansas Department of Health. Toll-free 800-459-1517. ASCC says equipment donations to the Commission are tax deductible; call before donating.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Arkansas Department of Health: ASCC Programs & Services (updated Mar 9, 2026; read Dec 17, 2026)",
+        "url": "https://healthy.arkansas.gov/boards-commissions/commissions/arkansas-spinal-cord-commission/ascc-programs-services/"
+      },
+      {
+        "title": "Arkansas Department of Health: ASCC Equipment Loan Program (read Dec 17, 2026)",
+        "url": "https://Healthy.arkansas.gov/images/uploads/pdf/ASCC_Equipment_Loan_Program.pdf"
+      }
+    ],
+    "last_checked": "2026-12-17"
   }
 ]

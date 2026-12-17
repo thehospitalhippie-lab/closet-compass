@@ -5,20 +5,20 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 ## State queue (added 2026-12-09)
 Micaiah chose to grow beyond Tennessee, one state at a time. Most nights, work the top state until its page is live (4+ verified listings), then move it to Done and start the next. Follow "Adding a state" in YEHA.md. Micaiah can reorder this list anytime. Default order: Tennessee's neighbors, biggest first; then Colorado, where a closet asked to be listed; then the largest states.
 
-1. Arkansas (start next)
-2. Mississippi
-3. Colorado (leads below)
-4. Florida
-5. Texas
-6. California
-7. New York
-8. Pennsylvania
-9. Ohio
-10. Illinois
-11. Michigan
-12. Then the remaining states, largest first.
+1. Mississippi (start next)
+2. Colorado (leads below)
+3. Florida
+4. Texas
+5. California
+6. New York
+7. Pennsylvania
+8. Ohio
+9. Illinois
+10. Michigan
+11. Then the remaining states, largest first.
 
 Leads for queued states:
+- Arkansas (live 2026-12-17; keep adding when a night is blocked). Open leads: (1) ICAN's own site (ar-ican.org) and its online reuse inventory (equipment.ar-ican.org) never came up as search results; ICAN's email differs between sources (info@ar-ican.org on the ARS guide vs ican@arkansas.gov in the 2025 federal report), so the listing leaves email blank until its own site confirms one. (2) Goodwill HELP is sourced only from Goodwill's Spring 2026 magazine; find a goodwillar.org HELP page for donation steps and a store list. (3) Other Arkansas centers for independent living (Mainstream in Little Rock, SAILS in White Hall, Spa Area IL Services in Hot Springs) appear on the ARS guide without equipment loans; check each one's own site. (4) Local church and county loan closets in Arkansas haven't turned up in search yet (results were mostly directories and sellers).
 - Kentucky (live 2026-12-16; keep adding when a night is blocked). Open leads: (1) Phones differ for two CARAT sites: Wendell Foster (270-683-4517 on KATS's CARAT page vs 800-209-6202 on a UK locations list) and Easterseals Redwood (859-331-0880 vs 800-728-9807); find each host's own page. (2) ACAT Hazard's street is Morton Rd. on KATS but Morton Blvd. on ACAT's own page. (3) AARP Community Challenge 2022 grantee in Hazard (durable medical equipment reuse) (AARP page failed to load Dec 16; try another result link). (4) Local church and county loan closets in Kentucky haven't been searched yet (try Louisville and Lexington congregational-care pages). (5) KY Homeplace Harlan (CARAT satellite) and ACAT Morehead could become their own listings from their own pages.
 - Alabama (live 2026-12-15; keep adding when a night is blocked). Open leads: (1) Upgrade the five APTAT reuse sites with each host's own page: Christmas Charities Year Round (ccyr.org; two different Huntsville addresses in sources, Putman Dr. vs Leeman Ferry Rd.), Goodwill Gulf Coast (goodwillgc.org; three different Mobile addresses), Wiregrass Rehabilitation Center (wrcjobs.com), Easterseals Central Alabama (CARE Project host per a 2020 state list; alabama.easterseals.com asked for permission when fetched as a redirect, so search for it), and the ReMEDy Project host (bmbaonline.org per the 2020 list). None of these own sites came up as results on Dec 15. (2) APTAT's 2025 report names short-term loan partners: Independent Living Center of Mobile, United Ability (Birmingham) and The Arc of Central Alabama; check whether any lends mobility equipment. (3) Local church and county loan closets in Alabama haven't been searched yet.
 - Missouri (live 2026-12-14; keep adding when a night is blocked). Open leads: (1) MoAT's reuse page names partner CILs not yet listed: ACCESS II (Gallatin), LIFE (Farmington), SIL (Columbia), SADI (Cape Girardeau), Empower: Abilities (Springfield), On My Own (Nevada), NEILS (Hannibal) and Accessibility Medical (Kansas City). Find each one's own page. SIL Columbia gives away refurbished equipment (ABC17, undated) but its address differs between ABC17 (1401 Hathman Place) and MoAT (1905 W Ash St.); SADI's differs too (755 S. Kingshighway in a Nov 2024 sponsored story vs 1913 Rusmar Ave. on MoAT). (2) St. Louis HELP (Olivette; 314-567-4700; free loans of beds, wheelchairs, lift chairs) appears only in Patch stories from 2014–2017 and a Points of Light page; stlhelp.org never came up as a result. Find a current source before listing. (3) RAIL's own site (railkv.org) never came up; upgrade RAIL to official from it.
@@ -41,6 +41,8 @@ Build new pages to fit this map so related searches share one page and every pag
 
 ## Next up
 
+- Idea (2026-12-17): Mississippi is next. Start with its AT Act program (Project START) and any Goodwill or center-for-independent-living equipment loans, the pattern that seeded Arkansas.
+- Idea (2026-12-17): statewide Goodwill equipment programs (Arkansas HELP, Gulf Coast We Share, Chattanooga HELPs) are a quick anchor for new states; a short note in the borrowing guide that some Goodwills lend equipment could help Tennessee readers too, once Goodwill Chattanooga's current rules are confirmed.
 - Idea (2026-12-16): many state AT reuse networks are run with a state university (UK in Kentucky). For Arkansas, search both the state AT program (Increasing Capabilities Access Network) and Goodwill's HELP program first.
 - Idea (2026-12-16): NewsChannel 5 (Aug 2025) covered Christ Church Nashville's Medical Equipment Ministry with a phone and a ministry email; use it as a second source when re-verifying that listing, and check whether the email is the ministry's own published address.
 - Idea (2026-12-15): Alabama's reuse network moved about 5,300 mobility devices in a year (Catada 2025). State reuse networks are the fastest way to seed a new state; for Kentucky, start with its AT Act program's reuse partners, then find each partner's own page.
@@ -130,6 +132,7 @@ Build new pages to fit this map so related searches share one page and every pag
 
 ## Done
 
+- 2026-12-17: Arkansas live at /arkansas/ (State queue #1): four official listings (ICAN statewide loans and reuse, Goodwill Industries of Arkansas HELP, Arkansas Spinal Cord Commission regional loan closets, SOURCES Loan Closet in Fayetteville); seo entries for /arkansas/ and an eight-state home description.
 - 2026-12-16: Kentucky live at /kentucky/ (State queue #1): seven official listings (KATS Network statewide lending and Project CARAT reuse, plus CARAT sites in Lexington, Louisville, Fort Mitchell, Owensboro, Hazard and Thelma); seo entries for /kentucky/ and a seven-state home description.
 - 2026-12-15: Alabama live at /alabama/ (State queue #1): six listings (APTAT Device Reuse Network, Goodwill Gulf Coast We Share, R.E.A.L. Project Dothan, CARE Project Montgomery and ReMEDy Project Homewood, official from ADRS pages; Christmas Charities Year Round Waste Not, Huntsville, news); seo entries for /alabama/ and a six-state home description.
 - 2026-12-14: Missouri live at /missouri/ (State queue #1): four listings (MoAT Device Reutilization and Paraquad St. Louis, official; RAIL Kirksville and Medical Loan Closet of Joplin, news); seo entries for /missouri/ and a five-state home description.
