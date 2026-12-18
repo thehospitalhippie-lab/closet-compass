@@ -61,5 +61,9 @@
   "AR": {
     "name": "Arkansas",
     "slug": "arkansas"
+  },
+  "MS": {
+    "name": "Mississippi",
+    "slug": "mississippi"
   }
 }

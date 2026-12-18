@@ -2197,5 +2197,129 @@
       }
     ],
     "last_checked": "2026-12-17"
+  },
+  {
+    "id": "ms-project-start",
+    "name": "Project START (Mississippi Department of Rehabilitation Services) — Device loans and reuse",
+    "state": "MS",
+    "region": "statewide",
+    "city": "Madison (statewide program)",
+    "county": "Madison",
+    "address": "1281 Highway 51 North, Madison, MS 39110 (visits by appointment only; mail goes to P.O. Box 1698, Jackson, MS 39215)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Canes, crutches and walkers",
+      "Other durable medical equipment",
+      "Communication devices",
+      "Daily living aids"
+    ],
+    "serves": "Mississippians of any age with any disability, plus caregivers, students and professionals. Free reused equipment is for Mississippians with a disability or chronic health condition who have no other way to get it.",
+    "cost": "Free reused equipment; no fee listed for loans",
+    "loan_terms": "Two programs. Short-term loans, usually about 45 days (it depends on the device), let you try something before you buy it, or use it while your own is repaired or while funding comes through. The reuse program takes donated equipment, cleans and fixes it, and passes it on free. Apply with the online form or the paper form; the form asks for a Mississippi ID and proof of disability.",
+    "accepts_donations": "yes",
+    "phone": "601-853-5249",
+    "email": "",
+    "website": "https://www.mdrs.ms.gov/assistive-technology/project-start",
+    "hours": "Phone: Monday–Friday, 8 a.m.–5 p.m.",
+    "notes": "Mississippi's state assistive technology program. Toll-free in Mississippi: 800-852-8328. Loan coordinator: 601-853-5155. Demonstration partners in Oxford, Starkville (T.K. Martin Center) and Long Beach. Call first: what's on hand changes.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Mississippi Department of Rehabilitation Services: Project START (read Dec 18, 2026)",
+        "url": "https://www.mdrs.ms.gov/assistive-technology/project-start"
+      },
+      {
+        "title": "Mississippi Department of Rehabilitation Services: Project START application form (read Dec 18, 2026)",
+        "url": "https://mdrs.ms.gov/node/576"
+      },
+      {
+        "title": "Mississippi Department of Rehabilitation Services: Project START Annual Report 2025 (read Dec 18, 2026)",
+        "url": "https://www.mdrs.ms.gov/sites/default/files/2025-12/25%20Project%20START%20Annual%20Report%20small.pdf"
+      }
+    ],
+    "last_checked": "2026-12-18"
+  },
+  {
+    "id": "ms-methodist-rehab-recycle-for-rehab",
+    "name": "Methodist Rehabilitation Center — Recycle for Rehab",
+    "state": "MS",
+    "region": "local",
+    "city": "Jackson",
+    "county": "Hinds",
+    "address": "1350 E. Woodrow Wilson Ave., Jackson, MS (main hospital)",
+    "offers": [
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Shower chairs"
+    ],
+    "serves": "Methodist Rehabilitation Center patients who have no way to pay for equipment, or who are waiting for funding to be approved.",
+    "cost": "No fee listed",
+    "loan_terms": "The hospital passes donated equipment on to its own patients. Its page doesn't say whether items must be returned. If you're a patient, ask your therapy team.",
+    "accepts_donations": "yes",
+    "phone": "601-364-3374",
+    "email": "",
+    "website": "https://methodistonline.org/node/54415",
+    "hours": "",
+    "notes": "A good place to give a wheelchair, walker, cane or shower chair in the Jackson area. New and used items are welcome if they're in good to very good shape. Call before you bring anything. Main hospital line: 1-800-223-6672.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Methodist Rehabilitation Center: Recycle for Rehab (read Dec 18, 2026)",
+        "url": "https://methodistonline.org/node/54415"
+      },
+      {
+        "title": "Methodist Rehabilitation Center: Latest news (address and main phone; read Dec 18, 2026)",
+        "url": "https://www.methodistonline.org/news-events/latest-news"
+      }
+    ],
+    "last_checked": "2026-12-18"
+  },
+  {
+    "id": "ms-nmmc-second-time-around",
+    "name": "North Mississippi Medical Center Rehabilitation Institute — Second Time Around",
+    "state": "MS",
+    "region": "local",
+    "city": "Tupelo",
+    "county": "Lee",
+    "address": "",
+    "offers": [
+      "donate"
+    ],
+    "equipment": [
+      "Power wheelchairs",
+      "Shower chairs",
+      "Walkers",
+      "Canes",
+      "Crutches"
+    ],
+    "serves": "Rehabilitation Institute patients who can't afford equipment they need, such as people recovering from a stroke, illness or injury with no insurance, or whose insurance won't pay for bath equipment.",
+    "cost": "No fee listed",
+    "loan_terms": "The program makes donated equipment available to patients. Its page doesn't say whether items are given or loaned. If you're a patient, ask your therapy team.",
+    "accepts_donations": "yes",
+    "phone": "662-377-4058",
+    "email": "",
+    "website": "https://nmhs.net/ways-to-give/medical-equipment",
+    "hours": "",
+    "notes": "Takes new and used home medical equipment. Call to arrange a donation; the page gives no drop-off address. You can also call 1-800-843-3375.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "North Mississippi Health Services: Donate Medical Equipment (read Dec 18, 2026)",
+        "url": "https://nmhs.net/ways-to-give/medical-equipment"
+      },
+      {
+        "title": "North Mississippi Health Services: Medical Equipment Donation (read Dec 18, 2026)",
+        "url": "https://nmhs.net/Ways-to-Give/Medical-Equipment-Donation"
+      }
+    ],
+    "last_checked": "2026-12-18"
   }
 ]
