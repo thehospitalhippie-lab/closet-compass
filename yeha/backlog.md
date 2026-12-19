@@ -5,20 +5,19 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 ## State queue (added 2026-12-09)
 Micaiah chose to grow beyond Tennessee, one state at a time. Most nights, work the top state until its page is live (4+ verified listings), then move it to Done and start the next. Follow "Adding a state" in YEHA.md. Micaiah can reorder this list anytime. Default order: Tennessee's neighbors, biggest first; then Colorado, where a closet asked to be listed; then the largest states.
 
-1. Mississippi (started 2026-12-18; 3 of 4)
-2. Colorado (leads below)
-3. Florida
-4. Texas
-5. California
-6. New York
-7. Pennsylvania
-8. Ohio
-9. Illinois
-10. Michigan
-11. Then the remaining states, largest first.
+1. Colorado (leads below)
+2. Florida
+3. Texas
+4. California
+5. New York
+6. Pennsylvania
+7. Ohio
+8. Illinois
+9. Michigan
+10. Then the remaining states, largest first.
 
 Leads for queued states:
-- Mississippi (started 2026-12-18): three official listings (Project START statewide loans and reuse; Methodist Rehabilitation Center Recycle for Rehab, Jackson; NMMC Second Time Around, Tupelo). One more `official` or `news` listing puts /mississippi/ live. Open leads: (1) Project START's demonstration partners (North Mississippi Regional Center, Oxford; T.K. Martin Center, Starkville; Institute for Disability Studies, Long Beach): check each one's own page for loans or reuse. (2) LIFE of Mississippi (center for independent living; Jackson, McComb, Biloxi, Tupelo, Greenwood, Hattiesburg) appears only on directories; find its own page and ask whether it lends equipment. (3) The ALS Association Louisiana-Mississippi Chapter (Baton Rouge) lends communication devices with The W's Speech and Hearing Center (Commercial Dispatch, undated); look for a chapter DME loan page naming Mississippi. (4) Local church and county closets in Mississippi barely surface in search (Dec 18: results were sellers, BBB lists and out-of-state closets); try "health ministry" or "congregational care" plus a Mississippi city.
+- Mississippi (live 2026-12-19; keep adding when a night is blocked). Open leads: (a) Disability Connection (Gulfport; 700 Pass Rd., 228-604-4020 per a CauseIQ profile) offers medical equipment help, but no own page or news story says whether it lends or gives equipment; disabilityconnection.org never came up as a result. (b) DeSoto County's Fall 2026 Senior Resource Guide is linked from desotocountyms.gov/855 but its PDF never came up as a result; it may name a north Mississippi closet. (c) The T.K. Martin Center (Starkville) pages that came up cover AT services and an early-intervention lending center for young children; check whether either lends mobility equipment. Older notes: three official listings (Project START statewide loans and reuse; Methodist Rehabilitation Center Recycle for Rehab, Jackson; NMMC Second Time Around, Tupelo). One more `official` or `news` listing puts /mississippi/ live. Open leads: (1) Project START's demonstration partners (North Mississippi Regional Center, Oxford; T.K. Martin Center, Starkville; Institute for Disability Studies, Long Beach): check each one's own page for loans or reuse. (2) LIFE of Mississippi (center for independent living; Jackson, McComb, Biloxi, Tupelo, Greenwood, Hattiesburg) appears only on directories; find its own page and ask whether it lends equipment. (3) The ALS Association Louisiana-Mississippi Chapter (Baton Rouge) lends communication devices with The W's Speech and Hearing Center (Commercial Dispatch, undated); look for a chapter DME loan page naming Mississippi. (4) Local church and county closets in Mississippi barely surface in search (Dec 18: results were sellers, BBB lists and out-of-state closets); try "health ministry" or "congregational care" plus a Mississippi city.
 - Arkansas (live 2026-12-17; keep adding when a night is blocked). Open leads: (1) ICAN's own site (ar-ican.org) and its online reuse inventory (equipment.ar-ican.org) never came up as search results; ICAN's email differs between sources (info@ar-ican.org on the ARS guide vs ican@arkansas.gov in the 2025 federal report), so the listing leaves email blank until its own site confirms one. (2) Goodwill HELP is sourced only from Goodwill's Spring 2026 magazine; find a goodwillar.org HELP page for donation steps and a store list. (3) Other Arkansas centers for independent living (Mainstream in Little Rock, SAILS in White Hall, Spa Area IL Services in Hot Springs) appear on the ARS guide without equipment loans; check each one's own site. (4) Local church and county loan closets in Arkansas haven't turned up in search yet (results were mostly directories and sellers).
 - Kentucky (live 2026-12-16; keep adding when a night is blocked). Open leads: (1) Phones differ for two CARAT sites: Wendell Foster (270-683-4517 on KATS's CARAT page vs 800-209-6202 on a UK locations list) and Easterseals Redwood (859-331-0880 vs 800-728-9807); find each host's own page. (2) ACAT Hazard's street is Morton Rd. on KATS but Morton Blvd. on ACAT's own page. (3) AARP Community Challenge 2022 grantee in Hazard (durable medical equipment reuse) (AARP page failed to load Dec 16; try another result link). (4) Local church and county loan closets in Kentucky haven't been searched yet (try Louisville and Lexington congregational-care pages). (5) KY Homeplace Harlan (CARAT satellite) and ACAT Morehead could become their own listings from their own pages.
 - Alabama (live 2026-12-15; keep adding when a night is blocked). Open leads: (1) Upgrade the five APTAT reuse sites with each host's own page: Christmas Charities Year Round (ccyr.org; two different Huntsville addresses in sources, Putman Dr. vs Leeman Ferry Rd.), Goodwill Gulf Coast (goodwillgc.org; three different Mobile addresses), Wiregrass Rehabilitation Center (wrcjobs.com), Easterseals Central Alabama (CARE Project host per a 2020 state list; alabama.easterseals.com asked for permission when fetched as a redirect, so search for it), and the ReMEDy Project host (bmbaonline.org per the 2020 list). None of these own sites came up as results on Dec 15. (2) APTAT's 2025 report names short-term loan partners: Independent Living Center of Mobile, United Ability (Birmingham) and The Arc of Central Alabama; check whether any lends mobility equipment. (3) Local church and county loan closets in Alabama haven't been searched yet.
@@ -42,6 +41,8 @@ Build new pages to fit this map so related searches share one page and every pag
 
 ## Next up
 
+- Idea (2026-12-19): university disability institutes (USM's IDS in Mississippi) run AT lending libraries on MyTurn, including beach wheelchairs. When starting Colorado, Florida and Texas, search each state's university disability center (UCEDD) for a lending library right after the state AT program.
+- Idea (2026-12-19): beach and outdoor wheelchairs are lendable in coastal states (Mississippi Gulf Coast). For Florida, look for county or city beach wheelchair loan programs as quick official listings.
 - Idea (2026-12-18): in Mississippi, rehab hospitals (Methodist Rehab in Jackson, NMMC in Tupelo) run equipment recycling for their own patients. A short "rehab hospitals that take donations" line in each new state's research could find donation outlets fast; check Tennessee rehab hospitals for the same and add any to the donation guide.
 - Idea (2026-12-18): some programs only pass donated equipment to their own patients (Methodist Rehab, NMMC). Consider a "patients only" note on listing cards so readers don't call expecting a public loan closet.
 - Idea (2026-12-17): Mississippi is next. Start with its AT Act program (Project START) and any Goodwill or center-for-independent-living equipment loans, the pattern that seeded Arkansas.
@@ -135,6 +136,7 @@ Build new pages to fit this map so related searches share one page and every pag
 
 ## Done
 
+- 2026-12-19: Mississippi live at /mississippi/ (State queue #1): added the USM Institute for Disability Studies Project START Lending Library (Long Beach and Hattiesburg; official, usm.edu); seo entry for /mississippi/ and a nine-state home description.
 - 2026-12-18: Started Mississippi (State queue #1): three official listings (Project START, Methodist Rehabilitation Center Recycle for Rehab, NMMC Second Time Around); /mississippi/ goes live at one more verified listing.
 - 2026-12-17: Arkansas live at /arkansas/ (State queue #1): four official listings (ICAN statewide loans and reuse, Goodwill Industries of Arkansas HELP, Arkansas Spinal Cord Commission regional loan closets, SOURCES Loan Closet in Fayetteville); seo entries for /arkansas/ and an eight-state home description.
 - 2026-12-16: Kentucky live at /kentucky/ (State queue #1): seven official listings (KATS Network statewide lending and Project CARAT reuse, plus CARAT sites in Lexington, Louisville, Fort Mitchell, Owensboro, Hazard and Thelma); seo entries for /kentucky/ and a seven-state home description.

@@ -2321,5 +2321,43 @@
       }
     ],
     "last_checked": "2026-12-18"
+  },
+  {
+    "id": "ms-usm-ids-project-start-lending-library",
+    "name": "University of Southern Mississippi Institute for Disability Studies — Project START Lending Library",
+    "state": "MS",
+    "region": "local",
+    "city": "Long Beach and Hattiesburg",
+    "county": "Harrison and Forrest",
+    "address": "Gulf Park Campus, 730 East Beach Blvd., Long Beach, MS 39560; also 118 College Drive #5163, Hattiesburg, MS 39406",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Beach wheelchairs",
+      "Hand cycles",
+      "Assistive technology devices"
+    ],
+    "serves": "Mississippians of all abilities. The page sets no age or residency rule; ask when you call.",
+    "cost": "No fee listed; ask when you call",
+    "loan_terms": "Borrow assistive technology for up to 90 days, for example to try a device before you buy one. Beach wheelchairs and hand cycles are lent to community members for outdoor recreation. Run with Project START (Mississippi Department of Rehabilitation Services). You browse and request items through the institute's online lending library.",
+    "accepts_donations": "ask",
+    "phone": "228-214-3412",
+    "email": "",
+    "website": "https://www.usm.edu/ids/community-living.php",
+    "hours": "",
+    "notes": "The phone above is the Project START coordinator's line, as listed on the institute's page. Main institute lines: 601-266-5163 or 800-671-0051 (Hattiesburg) and 228-865-4500 (Gulf Park campus, Long Beach). The page doesn't say which campus holds each item, so call first.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "University of Southern Mississippi Institute for Disability Studies: Community Living (last updated Jul 16, 2026; read Dec 19, 2026)",
+        "url": "https://www.usm.edu/ids/community-living.php"
+      },
+      {
+        "title": "University of Southern Mississippi Institute for Disability Studies: Wellness, contact section (read Dec 19, 2026)",
+        "url": "https://www.usm.edu/ids/wellness.php"
+      }
+    ],
+    "last_checked": "2026-12-19"
   }
 ]

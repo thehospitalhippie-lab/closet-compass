@@ -16,7 +16,7 @@
   "seo": {
     "/": {
       "title": "Free Medical Equipment Loan Closets | Closet Compass",
-      "description": "Borrow a wheelchair, walker or hospital bed free in Tennessee, Kentucky, Arkansas, Alabama, Georgia, North Carolina, Virginia or Missouri, or donate."
+      "description": "Borrow a wheelchair, walker or hospital bed free in Tennessee and 8 more states, from Virginia to Mississippi, or donate yours. Every listing sourced."
     },
     "/tennessee/": {
       "title": "Medical Equipment Loan Closets in Tennessee | Closet Compass",
@@ -85,6 +85,10 @@
     "/arkansas/": {
       "title": "Medical Equipment Loan Closets in Arkansas | Closet Compass",
       "description": "Borrow a wheelchair, walker or shower chair free in Arkansas: ICAN, Goodwill HELP, SOURCES in Fayetteville and more. Every listing sourced. Call first."
+    },
+    "/mississippi/": {
+      "title": "Medical Equipment Loans in Mississippi | Closet Compass",
+      "description": "Borrow equipment free in Mississippi through Project START and a Gulf Coast lending library, or donate in Jackson or Tupelo. Every listing sourced."
     }
   },
   "more_help": {

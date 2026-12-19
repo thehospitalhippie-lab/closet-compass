@@ -51,3 +51,5 @@ Gists only. No usernames, no links to personal posts.
 - 2026-12-17: Tennessee searches again surface places already listed (ALS loan closet, NewsChannel 5 equipment library, AARP articles) plus the DDA Innovation Centers page on tn.gov (web search).
 - 2026-12-18: Mississippi searches route people to the state AT program (Project START) and to rehab-hospital equipment recycling for patients (Jackson, Tupelo); independent Mississippi church or county loan closets barely show up online (web search).
 - 2026-12-18: Tennessee searches again surface places already listed (ALS loan closet, NewsChannel 5 equipment library, AARP articles) plus the tn.gov Innovation Centers page (web search).
+- 2026-12-19: Mississippi searches still surface mostly Project START, rehab-hospital donation programs and directories; a university disability institute on the Gulf Coast lends AT and beach wheelchairs through an online library (web search).
+- 2026-12-19: Tennessee searches again surface places already listed (ALS loan closet, NewsChannel 5 equipment library, AARP articles) plus the tn.gov Innovation Centers page (web search).
