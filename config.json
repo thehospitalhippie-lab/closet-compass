@@ -16,7 +16,7 @@
   "seo": {
     "/": {
       "title": "Free Medical Equipment Loan Closets | Closet Compass",
-      "description": "Borrow a wheelchair, walker or hospital bed free in Tennessee and 8 more states, from Virginia to Mississippi, or donate yours. Every listing sourced."
+      "description": "Borrow a wheelchair, walker or hospital bed free in Tennessee and 9 more states, from Virginia to Colorado, or donate yours. Every listing sourced."
     },
     "/tennessee/": {
       "title": "Medical Equipment Loan Closets in Tennessee | Closet Compass",
@@ -89,6 +89,10 @@
     "/mississippi/": {
       "title": "Medical Equipment Loans in Mississippi | Closet Compass",
       "description": "Borrow equipment free in Mississippi through Project START and a Gulf Coast lending library, or donate in Jackson or Tupelo. Every listing sourced."
+    },
+    "/colorado/": {
+      "title": "Medical Equipment Loan Closets in Colorado | Closet Compass",
+      "description": "Borrow a wheelchair, walker or hospital bed free in Colorado: loan closets in Denver, Centennial, Arvada and Fort Collins. Each one sourced. Call first."
     }
   },
   "more_help": {

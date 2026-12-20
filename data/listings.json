@@ -2359,5 +2359,142 @@
       }
     ],
     "last_checked": "2026-12-19"
+  },
+  {
+    "id": "assistance-league-denver-help",
+    "name": "Assistance League of Denver — Hospital Equipment Lending Program (HELP)",
+    "state": "CO",
+    "region": "local",
+    "city": "Denver",
+    "county": "Denver",
+    "address": "6265 E. Evans Ave., Suite 7, Denver, CO 80222 (north side of Evans between Holly and Monaco, in a strip mall next to McDonald's)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Rollators",
+      "Canes",
+      "Bath benches",
+      "Toilet risers"
+    ],
+    "serves": "People who need equipment after surgery or during an illness. Walk-ins are welcome, or you can make an appointment.",
+    "cost": "Free",
+    "loan_terms": "Bring items back promptly when you're done so the next person can use them.",
+    "accepts_donations": "yes",
+    "phone": "720-598-6126",
+    "email": "help@aldenver.org",
+    "website": "https://chapters.assistanceleague.org/chapter/denver/community-programs/hospital-equipment-lending-program-help",
+    "hours": "Mon–Thu 9 a.m.–1 p.m.; first Saturday of the month 9 a.m.–noon. Call to confirm.",
+    "notes": "Run by volunteers of Assistance League of Denver and paid for by its thrift shop and gifts. It takes donated equipment; ask which items it can use before you bring them. Instructions for some equipment are on hand, in English and Spanish.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Assistance League of Denver: Hospital Equipment Lending Program (HELP) (hours; checked Dec 20, 2026)",
+        "url": "https://chapters.assistanceleague.org/chapter/denver/community-programs/hospital-equipment-lending-program-help"
+      },
+      {
+        "title": "Assistance League of Denver: Hospital Equipment Lending Program (phone, email, donations; checked Dec 20, 2026)",
+        "url": "https://www.assistanceleague.org/denver/assault-survivor-kits-hospital-equipment-lending-program-aldo-bears/"
+      }
+    ],
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "south-metro-medical-equipment-loan-closet",
+    "name": "South Metro Medical Equipment Loan Closet",
+    "state": "CO",
+    "region": "local",
+    "city": "Centennial",
+    "county": "Arapahoe",
+    "address": "",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Transport chairs",
+      "Walkers",
+      "Shower benches",
+      "Toilet risers",
+      "Bedside commodes",
+      "Knee scooters",
+      "Crutches",
+      "Canes",
+      "Hospital beds with mattresses",
+      "Some bariatric equipment"
+    ],
+    "serves": "Adults 18 and older in the Denver metro area, including Arapahoe and Douglas counties.",
+    "cost": "Free (cash gifts help pay for insurance and cleaning)",
+    "loan_terms": "Up to three months.",
+    "accepts_donations": "ask",
+    "phone": "720-443-2013",
+    "email": "",
+    "website": "https://www.coloradogives.org/organization/Smmelc",
+    "hours": "Volunteers answer the phone weekdays. Call to set up a pickup.",
+    "notes": "A volunteer-run nonprofit. Its Colorado Gives profile lists 7334 S. Alton Way in Centennial; a 9NEWS story calls it Greenwood Village-based, so call for the pickup spot. 9NEWS said knee scooters, hospital beds and wheelchairs were the most-needed donations; call before you bring anything.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "9NEWS: Donated medical equipment loaned for free to those who need it (undated; read Dec 20, 2026)",
+        "url": "https://9news.com/article/news/health/donated-medical-equipment-loaned-for-free-to-those-who-need-it/73-430834807"
+      },
+      {
+        "title": "AARP Colorado: South Metro Medical Equipment Loan Closet (equipment list, three-month loans; undated)",
+        "url": "https://states.aarp.org/151837-2"
+      },
+      {
+        "title": "Colorado Gives: South Metro Medical Equipment Loan Closet profile (address, service area; checked Dec 20, 2026)",
+        "url": "https://www.coloradogives.org/organization/Smmelc"
+      }
+    ],
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "daves-locker-arvada-fire",
+    "name": "Dave's Locker (Arvada Fire) — Medical Equipment Loans",
+    "state": "CO",
+    "region": "local",
+    "city": "Arvada",
+    "county": "Jefferson",
+    "address": "7903 Allison Way, Arvada, CO (Arvada Fire headquarters, near 80th Ave. and Allison)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Crutches",
+      "Canes",
+      "Knee scooters",
+      "Shower stools",
+      "Grab bars",
+      "Bathroom aids"
+    ],
+    "serves": "Anyone in need, for a short-term loan. No fee to borrow.",
+    "cost": "Free",
+    "loan_terms": "Borrow for as long as you need it, then bring it back.",
+    "accepts_donations": "yes",
+    "phone": "",
+    "email": "daveslocker@arvadafireco.gov",
+    "website": "https://insidearvada.buzzsprout.com/2320363/episodes/17755793-inside-arvada-fire-with-steven-parker",
+    "hours": "Mon–Fri 10 a.m.–2 p.m.",
+    "notes": "Started in 2017 by an Arvada Fire lieutenant after his own hip surgery. Overseen by Arvada Fire and run mostly by volunteers. It gets more donations than it can store, so email or stop by before you drop off a large item.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "City of Arvada, Inside Arvada podcast: Inside Arvada Fire with Steven Parker (Sep 3, 2025)",
+        "url": "https://insidearvada.buzzsprout.com/2320363/episodes/17755793-inside-arvada-fire-with-steven-parker"
+      },
+      {
+        "title": "Developmental Pathways community resources: Dave's Locker (address, items, email; checked Dec 20, 2026)",
+        "url": "https://www.community.dpcolo.org/adaptive-assistive-technology/daves-locker"
+      }
+    ],
+    "last_checked": "2026-12-20"
   }
 ]
