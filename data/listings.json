@@ -1213,6 +1213,7 @@
     "county": "Arlington",
     "address": "1550 Crystal Drive, Suite 810, Arlington, VA 22202",
     "offers": [
+      "borrow",
       "donate"
     ],
     "equipment": [
@@ -1225,13 +1226,13 @@
     ],
     "serves": "People in ECNV's service area: Arlington, Alexandria, Fairfax County, the City of Fairfax, Falls Church and Loudoun. People outside it are pointed to the Virginia AT reuse network.",
     "cost": "No fee stated. Ask when you call.",
-    "loan_terms": "A small, donation-based closet with a waitlist. Popular items go quickly. Email or call with what you need.",
+    "loan_terms": "What's on hand is whatever people have donated, so call and ask about the item you need. People keep what they receive. To give an item back later, make an appointment to drop it off; ECNV takes it back if it still works and there's room.",
     "accepts_donations": "yes",
     "phone": "703-525-3268",
     "email": "info@ecnv.org",
     "website": "https://ecnv.squarespace.com/services-1",
     "hours": "",
-    "notes": "A center for independent living. Donations must be clean, complete and working; no CPAP machines. Drop-off is only if space allows, so call or email first. Larger items (hospital beds, lift chairs, Hoyer lifts, stair lifts) go through DME Link: you keep the item while ECNV looks for someone who needs it for 60 days, then connects you directly. ECNV can't pick those up. Closed to the public Dec 21, 2026 through Jan 1, 2027. TTY: 703-525-3553.",
+    "notes": "A center for independent living. In some cases ECNV can deliver to Loudoun County addresses; it can't deliver anywhere else right now. Donations must be clean, complete and working; no CPAP machines. Drop-off is only if space allows, so call or email first. Larger items (hospital beds, lift chairs, Hoyer lifts, stair lifts) go through DME Link: you keep the item while ECNV looks for someone who needs it for 60 days, then connects you directly. ECNV can't pick those up. Closed to the public Dec 21, 2026 through Jan 1, 2027; back Jan 4. TTY: 703-525-3553. ECNV's staff confirmed how stock, keeping items and delivery work by email on Dec 18, 2026.",
     "confidence": "official",
     "sources": [
       {
@@ -1243,7 +1244,7 @@
         "url": "https://dars.virginia.gov/cil/endependence-center-of-northern-virginia/"
       }
     ],
-    "last_checked": "2026-12-13"
+    "last_checked": "2026-12-18"
   },
   {
     "id": "va-community-support-of-the-piedmont",
