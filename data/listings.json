@@ -2409,7 +2409,7 @@
     "region": "local",
     "city": "Centennial",
     "county": "Arapahoe",
-    "address": "",
+    "address": "Centennial, CO 80112 (exact spot given when you book)",
     "offers": [
       "borrow",
       "donate"
@@ -2427,17 +2427,21 @@
       "Hospital beds with mattresses",
       "Some bariatric equipment"
     ],
-    "serves": "Adults 18 and older in the Denver metro area, including Arapahoe and Douglas counties.",
+    "serves": "Adults 18 and older in the south Denver metro area who are recovering from surgery, illness or injury.",
     "cost": "Free (cash gifts help pay for insurance and cleaning)",
-    "loan_terms": "Up to three months.",
-    "accepts_donations": "ask",
+    "loan_terms": "Up to three months. Loans, returns and donations are by appointment only.",
+    "accepts_donations": "yes",
     "phone": "720-443-2013",
     "email": "",
-    "website": "https://www.coloradogives.org/organization/Smmelc",
-    "hours": "Volunteers answer the phone weekdays. Call to set up a pickup.",
-    "notes": "A volunteer-run nonprofit. Its Colorado Gives profile lists 7334 S. Alton Way in Centennial; a 9NEWS story calls it Greenwood Village-based, so call for the pickup spot. 9NEWS said knee scooters, hospital beds and wheelchairs were the most-needed donations; call before you bring anything.",
-    "confidence": "news",
+    "website": "http://smmelc.org/",
+    "hours": "Phone answered Mon–Fri 9 a.m.–5 p.m., except holidays. Pickups by appointment.",
+    "notes": "A volunteer-run nonprofit. Cash gifts help pay for insurance and cleaning. Call to set up an appointment to drop off equipment; 9NEWS said knee scooters, hospital beds and wheelchairs were most needed.",
+    "confidence": "official",
     "sources": [
+      {
+        "title": "South Metro Medical Equipment Loan Closet: home page (eligibility, loan length, appointments, phone hours; checked Dec 20, 2026)",
+        "url": "http://smmelc.org/"
+      },
       {
         "title": "9NEWS: Donated medical equipment loaned for free to those who need it (undated; read Dec 20, 2026)",
         "url": "https://9news.com/article/news/health/donated-medical-equipment-loaned-for-free-to-those-who-need-it/73-430834807"
@@ -2460,7 +2464,7 @@
     "region": "local",
     "city": "Arvada",
     "county": "Jefferson",
-    "address": "7903 Allison Way, Arvada, CO (Arvada Fire headquarters, near 80th Ave. and Allison)",
+    "address": "7903 Allison Way, Arvada, CO 80005 (south door of Arvada Fire headquarters)",
     "offers": [
       "borrow",
       "donate"
@@ -2479,20 +2483,20 @@
     "cost": "Free",
     "loan_terms": "Borrow for as long as you need it, then bring it back.",
     "accepts_donations": "yes",
-    "phone": "",
-    "email": "daveslocker@arvadafireco.gov",
-    "website": "https://insidearvada.buzzsprout.com/2320363/episodes/17755793-inside-arvada-fire-with-steven-parker",
+    "phone": "720-624-6486",
+    "email": "daveslocker@fafpd.org",
+    "website": "https://arvadafireco.gov/160/Daves-Locker",
     "hours": "Mon–Fri 10 a.m.–2 p.m.",
-    "notes": "Started in 2017 by an Arvada Fire lieutenant after his own hip surgery. Overseen by Arvada Fire and run mostly by volunteers. It gets more donations than it can store, so email or stop by before you drop off a large item.",
-    "confidence": "news",
+    "notes": "Started in 2017 by a retired Arvada Fire lieutenant, who gave his own equipment after hip surgery. Run by Arvada Fire Protection District, mostly with volunteers. It has had more donations than it can store, so call or email before you drop off a large item.",
+    "confidence": "official",
     "sources": [
+      {
+        "title": "Arvada Fire Protection District: Dave's Locker (address, phone, email, hours; checked Dec 20, 2026)",
+        "url": "https://arvadafireco.gov/160/Daves-Locker"
+      },
       {
         "title": "City of Arvada, Inside Arvada podcast: Inside Arvada Fire with Steven Parker (Sep 3, 2025)",
         "url": "https://insidearvada.buzzsprout.com/2320363/episodes/17755793-inside-arvada-fire-with-steven-parker"
-      },
-      {
-        "title": "Developmental Pathways community resources: Dave's Locker (address, items, email; checked Dec 20, 2026)",
-        "url": "https://www.community.dpcolo.org/adaptive-assistive-technology/daves-locker"
       }
     ],
     "last_checked": "2026-12-20"
