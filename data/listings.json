@@ -1353,21 +1353,25 @@
     ],
     "serves": "Missourians who need equipment. Each partner site sets its own rules.",
     "cost": "No cost or a small cost, depending on the partner site.",
-    "loan_terms": "Donated equipment is cleaned and refurbished, then passed on through partner sites around the state. What's on hand changes by day and by site, so call first.",
+    "loan_terms": "Donated equipment is cleaned and refurbished, then passed on through partner sites around the state. What's on hand changes by day and by site, so call the partner site nearest you first.",
     "accepts_donations": "yes",
     "phone": "816-655-6700",
     "email": "info@mo-at.org",
     "website": "https://at.mo.gov/?p=1231",
     "hours": "",
-    "notes": "Missouri's state assistive technology program. Its reuse partners include centers for independent living in Gallatin, St. Louis, Farmington, Kirksville, Columbia, Cape Girardeau, Springfield, Nevada and Hannibal, plus a Kansas City site. Call the partner nearest you, or call MoAT's reuse line at 816-655-6705 about donating. MoAT also runs a free online Swap 'n Shop where people give away, trade or sell used equipment to each other.",
+    "notes": "Missouri's state assistive technology program. To borrow or donate, call the partner site nearest you, not MoAT's office. Partners: ACCESS II in Gallatin (660-663-2423), Accessibility Medical in Kansas City (866-201-3829), Paraquad in St. Louis (314-289-4238), LIFE in Farmington (573-756-4314), RAIL in Kirksville (800-681-7245), Services for Independent Living in Columbia (573-874-1646), SADI in Cape Girardeau (573-651-6464), Empower: Abilities in Springfield (417-886-1188), On My Own in Nevada (417-667-7007) and NEILS in Hannibal (573-221-8282). MoAT also runs a free online Swap 'n Shop where people give away, trade or sell used equipment to each other.",
     "confidence": "official",
     "sources": [
       {
-        "title": "Missouri Assistive Technology: Device Reutilization (checked Dec 14, 2026)",
+        "title": "Missouri Assistive Technology: Device Reutilization, partner list (checked Dec 20, 2026)",
+        "url": "https://at.mo.gov/?p=1231"
+      },
+      {
+        "title": "Confirmed by email with Missouri Assistive Technology (Dec 2026)",
         "url": "https://at.mo.gov/?p=1231"
       }
     ],
-    "last_checked": "2026-12-14"
+    "last_checked": "2026-12-20"
   },
   {
     "id": "paraquad-reuse-program-st-louis",
@@ -1487,15 +1491,72 @@
     "email": "",
     "website": "https://www.yahoo.com/news/articles/medical-loan-closet-joplin-offers-104600512.html",
     "hours": "Tue and Thu 10 a.m.–2 p.m.; Wed 5–7 p.m. (as of July 2025; call to confirm)",
-    "notes": "A volunteer-run nonprofit, started in 2020, that runs on donations. Drop off donated items during open hours.",
+    "notes": "A volunteer-run nonprofit, started in 2020, that runs on donations. Drop off donated items during open hours. Call or text. It can ship supplies to families out of town and has shipped to about 14 states.",
     "confidence": "news",
     "sources": [
       {
         "title": "The Joplin Globe (via Yahoo News): Medical Loan Closet of Joplin offers items, opportunities for seniors (Jul 30, 2025)",
         "url": "https://www.yahoo.com/news/articles/medical-loan-closet-joplin-offers-104600512.html"
+      },
+      {
+        "title": "Show Me the Ozarks: Medical Loan Closet of Joplin helped over 2,000 people in 2025 (Jan 6, 2026)",
+        "url": "https://www.showmetheozarks.com/post/medical-loan-closet-of-joplin-helped-over-2-000-people-in-2025"
       }
     ],
-    "last_checked": "2026-12-14"
+    "last_checked": "2026-12-20"
+  },
+  {
+    "id": "st-louis-help-equipment-lending",
+    "name": "St. Louis HELP — Health Equipment Lending Program",
+    "state": "MO",
+    "region": "local",
+    "city": "St. Louis area",
+    "county": "St. Louis County",
+    "address": "53 Millwell Court, Maryland Heights, MO 63043 (warehouse; pick-ups are by appointment at HELP Hubs around the area)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Manual and transfer wheelchairs",
+      "Walkers and rollators",
+      "Canes, crutches and knee scooters",
+      "Hospital beds and bed rails",
+      "Hoyer and sit-to-stand lifts",
+      "Lift chairs",
+      "Bedside commodes and raised toilet seats",
+      "Shower chairs and tub transfer benches",
+      "Children's equipment"
+    ],
+    "serves": "Anyone who needs equipment, for themselves or a loved one. No insurance needed and no age or income limits.",
+    "cost": "Free",
+    "loan_terms": "Request equipment online or by phone and sign a lending agreement. Pick-up is by appointment, with no walk-in pick-ups. Returns are encouraged so the next person can use it. What's on hand depends on donations, so call first.",
+    "accepts_donations": "yes",
+    "phone": "314-897-4357",
+    "email": "manager@stlhelp.org",
+    "website": "https://www.stlhelp.org/requesthelp",
+    "hours": "HELP Hubs open on different days around St. Louis; the warehouse takes drop-offs Tue 11:30 a.m.–3 p.m., Wed and Sat 9 a.m.–3 p.m. Check its Locations page before you go.",
+    "notes": "A nonprofit that cleans and repairs donated equipment and lends it for free. Drop off donations at any HELP Hub or the warehouse while it's open, no appointment needed. Large items like hospital beds and power wheelchairs go to the warehouse. Health professionals use a separate request form.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "St. Louis HELP: Request HELP (checked Dec 20, 2026)",
+        "url": "https://www.stlhelp.org/requesthelp"
+      },
+      {
+        "title": "St. Louis HELP: Locations and hours (checked Dec 20, 2026)",
+        "url": "https://www.stlhelp.org/locationshours"
+      },
+      {
+        "title": "St. Louis HELP: Donate or return medical equipment (checked Dec 20, 2026)",
+        "url": "https://www.stlhelp.org/donatemedicalequipment"
+      },
+      {
+        "title": "St. Louis HELP: Adult equipment inventory (checked Dec 20, 2026)",
+        "url": "https://www.stlhelp.org/inventoryacceptgiveaway"
+      }
+    ],
+    "last_checked": "2026-12-20"
   },
   {
     "id": "al-aptat-device-reuse-network",
