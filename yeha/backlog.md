@@ -5,17 +5,17 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 ## State queue (added 2026-12-09)
 Micaiah chose to grow beyond Tennessee, one state at a time. Most nights, work the top state until its page is live (4+ verified listings), then move it to Done and start the next. Follow "Adding a state" in YEHA.md. Micaiah can reorder this list anytime. Default order: Tennessee's neighbors, biggest first; then Colorado, where a closet asked to be listed; then the largest states.
 
-1. Florida
-2. Texas
-3. California
-4. New York
-5. Pennsylvania
-6. Ohio
-7. Illinois
-8. Michigan
-9. Then the remaining states, largest first.
+1. Texas
+2. California
+3. New York
+4. Pennsylvania
+5. Ohio
+6. Illinois
+7. Michigan
+8. Then the remaining states, largest first.
 
 Leads for queued states:
+- Florida (live 2026-12-21; keep adding when a night is blocked). Open leads: (1) FAAST's nine reuse partners (CIL Broward, Fort Lauderdale 954-722-6400 ext. 132; CIL Gulf Coast, Fort Myers; CIL Northwest Florida, Pensacola (ZIP 32502 vs 32505 on the same FAAST page); CIL North Central Florida, Gainesville; Disability Achievement Center, Largo; Self Reliance, Tampa; Suncoast CIL, Sarasota; CIL South Florida) could each become a listing from its own page saying it lends or gives mobility equipment. (2) CIL Jacksonville's own request page (ciljacksonville.org/tlc) never came up as a result; read it for hours and donation rules. (3) Longboat Island Chapel rests on a June 2025 story; find the chapel's own page and its county (Longboat Key spans Manatee and Sarasota). (4) Orange County library's community resource directory (rsrt.ocls.org "Medical Equipment Loans") and rightservicefl.org list more Central and Tampa Bay closets; use them as leads only. (5) Beach wheelchair loans (county or city parks) are still unsearched.
 - Mississippi (live 2026-12-19; keep adding when a night is blocked). Open leads: (a) Disability Connection (Gulfport; 700 Pass Rd., 228-604-4020 per a CauseIQ profile) offers medical equipment help, but no own page or news story says whether it lends or gives equipment; disabilityconnection.org never came up as a result. (b) DeSoto County's Fall 2026 Senior Resource Guide is linked from desotocountyms.gov/855 but its PDF never came up as a result; it may name a north Mississippi closet. (c) The T.K. Martin Center (Starkville) pages that came up cover AT services and an early-intervention lending center for young children; check whether either lends mobility equipment. Older notes: three official listings (Project START statewide loans and reuse; Methodist Rehabilitation Center Recycle for Rehab, Jackson; NMMC Second Time Around, Tupelo). One more `official` or `news` listing puts /mississippi/ live. Open leads: (1) Project START's demonstration partners (North Mississippi Regional Center, Oxford; T.K. Martin Center, Starkville; Institute for Disability Studies, Long Beach): check each one's own page for loans or reuse. (2) LIFE of Mississippi (center for independent living; Jackson, McComb, Biloxi, Tupelo, Greenwood, Hattiesburg) appears only on directories; find its own page and ask whether it lends equipment. (3) The ALS Association Louisiana-Mississippi Chapter (Baton Rouge) lends communication devices with The W's Speech and Hearing Center (Commercial Dispatch, undated); look for a chapter DME loan page naming Mississippi. (4) Local church and county closets in Mississippi barely surface in search (Dec 18: results were sellers, BBB lists and out-of-state closets); try "health ministry" or "congregational care" plus a Mississippi city.
 - Arkansas (live 2026-12-17; keep adding when a night is blocked). Open leads: (1) ICAN's own site (ar-ican.org) and its online reuse inventory (equipment.ar-ican.org) never came up as search results; ICAN's email differs between sources (info@ar-ican.org on the ARS guide vs ican@arkansas.gov in the 2025 federal report), so the listing leaves email blank until its own site confirms one. (2) Goodwill HELP is sourced only from Goodwill's Spring 2026 magazine; find a goodwillar.org HELP page for donation steps and a store list. (3) Other Arkansas centers for independent living (Mainstream in Little Rock, SAILS in White Hall, Spa Area IL Services in Hot Springs) appear on the ARS guide without equipment loans; check each one's own site. (4) Local church and county loan closets in Arkansas haven't turned up in search yet (results were mostly directories and sellers).
 - Kentucky (live 2026-12-16; keep adding when a night is blocked). Open leads: (1) Phones differ for two CARAT sites: Wendell Foster (270-683-4517 on KATS's CARAT page vs 800-209-6202 on a UK locations list) and Easterseals Redwood (859-331-0880 vs 800-728-9807); find each host's own page. (2) ACAT Hazard's street is Morton Rd. on KATS but Morton Blvd. on ACAT's own page. (3) AARP Community Challenge 2022 grantee in Hazard (durable medical equipment reuse) (AARP page failed to load Dec 16; try another result link). (4) Local church and county loan closets in Kentucky haven't been searched yet (try Louisville and Lexington congregational-care pages). (5) KY Homeplace Harlan (CARAT satellite) and ACAT Morehead could become their own listings from their own pages.
@@ -39,6 +39,9 @@ Build new pages to fit this map so related searches share one page and every pag
 - Out of scope (no pages): buying or renting equipment from sellers, medical supply stores, hospice care.
 
 ## Next up
+
+- Idea (2026-12-21): Manatee County's Community Health Division runs its own lending library. For Texas, search county health or public-safety departments ("<county> lending closet" plus "county") right after the state AT program; Florida's county pages listed refused items too, which feeds the what-you-can't-donate guide idea.
+- Idea (2026-12-21): Tampa General Hospital runs Florida's Central AT center and a statewide lending library that ships items both ways. Check whether Texas's AT program (and Tennessee's TTAP) mail loans, and say so on listings, since shipping helps rural readers.
 
 - Idea (2026-12-20): Colorado's closets came from fire departments (Arvada Fire's Dave's Locker) and service leagues (Assistance League of Denver). For Florida and Texas, search "fire department" plus "medical equipment loan" and each Assistance League chapter's community programs page; check Tennessee's Assistance League chapters too.
 - Idea (2026-12-20): several Colorado closets publish only on Colorado Gives profiles or city podcasts. Each state's online giving day site (like Colorado Gives) may list small volunteer closets with phones; use it as a lead source, never as the only source.
@@ -137,6 +140,7 @@ Build new pages to fit this map so related searches share one page and every pag
 
 ## Done
 
+- 2026-12-21: Florida live at /florida/ (State queue #1): four listings (FAAST device loans and AT reutilization, statewide; CIL Jacksonville and Brooks Rehabilitation loan closet; Manatee County Community Health Lending Library, Bradenton; official) and Longboat Island Chapel (news, Your Observer June 2025); seo entry for /florida/ and an eleven-state home description.
 - 2026-12-20: Colorado live at /colorado/ (State queue #1): added Assistance League of Denver HELP (official), South Metro Medical Equipment Loan Closet in Centennial (news, 9NEWS) and Dave's Locker in Arvada (news, City of Arvada podcast); seo entry for /colorado/ and a ten-state home description.
 - 2026-12-19: Mississippi live at /mississippi/ (State queue #1): added the USM Institute for Disability Studies Project START Lending Library (Long Beach and Hattiesburg; official, usm.edu); seo entry for /mississippi/ and a nine-state home description.
 - 2026-12-18: Started Mississippi (State queue #1): three official listings (Project START, Methodist Rehabilitation Center Recycle for Rehab, NMMC Second Time Around); /mississippi/ goes live at one more verified listing.

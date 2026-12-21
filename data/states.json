@@ -65,5 +65,9 @@
   "MS": {
     "name": "Mississippi",
     "slug": "mississippi"
+  },
+  "FL": {
+    "name": "Florida",
+    "slug": "florida"
   }
 }

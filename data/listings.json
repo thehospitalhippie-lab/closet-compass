@@ -2562,5 +2562,171 @@
       }
     ],
     "last_checked": "2026-12-20"
+  },
+  {
+    "id": "fl-faast-at-reutilization",
+    "name": "FAAST (Florida's Assistive Technology Program) — Device Loans and AT Reutilization",
+    "state": "FL",
+    "region": "statewide",
+    "city": "Tallahassee",
+    "county": "Leon",
+    "address": "2145 Delta Blvd., Suite 200, Tallahassee, FL 32303 (state office; call to find the center nearest you)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Mobility aids",
+      "Durable medical equipment",
+      "Daily-living aids",
+      "Communication devices"
+    ],
+    "serves": "Floridians of any age with a disability, plus their families and representatives.",
+    "cost": "Free (items given out by a reuse partner are free; short-term device loans are free)",
+    "loan_terms": "Short-term device loans at no cost, including a statewide lending library that ships items and pays return shipping. Reused equipment is shared as supplies allow; return it when you're done so someone else can use it.",
+    "accepts_donations": "yes",
+    "phone": "1-844-353-2278 (1-844-FL-FAAST); TTY 1-877-506-2723",
+    "email": "Info@FAAST.org",
+    "website": "https://faast.org/services/device-reuse-and-reutilization/",
+    "hours": "",
+    "notes": "FAAST has twelve regional centers and nine reuse partners around Florida. Reuse partners (mostly centers for independent living in Fort Lauderdale, Fort Myers, Pensacola, Jacksonville, Gainesville, Largo, Tampa, Sarasota and South Florida) take donated equipment, clean and fix it, and pass it on. Call the statewide number to find the one nearest you. Repairs may be possible through partners while funds last. Delivery is decided case by case.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "FAAST: Device Reuse and Reutilization (cost, eligibility, donating, contact; checked Dec 21, 2026)",
+        "url": "https://faast.org/services/device-reuse-and-reutilization/"
+      },
+      {
+        "title": "FAAST: Regional Service Centers (12 regional centers and 9 reuse partners; page modified Feb 5, 2026)",
+        "url": "https://faast.org/regional-service-centers/"
+      },
+      {
+        "title": "Tampa General Hospital: Florida Assistive Technology Program (free device loans, statewide lending library; checked Dec 21, 2026)",
+        "url": "https://tgh.org/institutes-and-services/rehabilitation/florida-assistive-technology-program"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "fl-cil-jacksonville-brooks-loan-closet",
+    "name": "CIL Jacksonville and Brooks Rehabilitation — Medical Equipment Loan Closet",
+    "state": "FL",
+    "region": "local",
+    "city": "Jacksonville",
+    "county": "Duval",
+    "address": "2709 Art Museum Dr., Jacksonville, FL 32207 (CIL Jacksonville)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs (manual and electric)",
+      "Walkers",
+      "Canes",
+      "Crutches",
+      "Shower equipment"
+    ],
+    "serves": "People who live in Baker, Clay, Duval, Nassau or St. Johns County. The request should come from the person's medical provider.",
+    "cost": "Free",
+    "loan_terms": "Short-term and long-term loans. After the request form is sent, CIL Jacksonville calls within two business days to confirm what's available and set up pickup.",
+    "accepts_donations": "ask",
+    "phone": "904-399-8484 ext. 325",
+    "email": "",
+    "website": "https://brooksrehab.org/tlc/",
+    "hours": "",
+    "notes": "Brooks Rehabilitation and the Center for Independent Living of Jacksonville run this together; CIL stores and hands out the equipment. CIL Jacksonville is also a FAAST equipment reuse partner, which takes donated equipment; call to ask what it can use. The phone number is the reuse-partner line on FAAST's list.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Brooks Rehabilitation: Medical Equipment Loan Closet (counties, equipment, how to request; checked Dec 21, 2026)",
+        "url": "https://brooksrehab.org/tlc/"
+      },
+      {
+        "title": "FAAST: Regional Service Centers (CIL Jacksonville reuse partner address and phone; page modified Feb 5, 2026)",
+        "url": "https://faast.org/regional-service-centers/"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "fl-manatee-county-lending-library",
+    "name": "Manatee County Community Health — Lending Library (Lending Closet)",
+    "state": "FL",
+    "region": "local",
+    "city": "Bradenton",
+    "county": "Manatee",
+    "address": "202 6th Avenue East, Suite B, Bradenton, FL 34208 (donation drop-off)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Crutches",
+      "Commodes",
+      "Orthopedic boots and braces",
+      "Incontinence supplies"
+    ],
+    "serves": "Ask who can borrow; the county's pages don't list limits.",
+    "cost": "Free",
+    "loan_terms": "No time limit. Call to check what's available, then fill out the county's loan agreement form.",
+    "accepts_donations": "yes",
+    "phone": "941-744-3951",
+    "email": "communityhealth@mymanatee.org",
+    "website": "https://www.mymanatee.org/services-and-amenities/service-listing/service-details/borrow-medical-equipment",
+    "hours": "Donations 8 a.m.–5 p.m. Call first.",
+    "notes": "Run by the county's Community Health Division. It takes gently used, like-new canes, walkers, crutches, commodes, toilet seats, shower chairs and wheelchairs with footrests, plus unopened supplies. It can't take hospital beds or other large furniture, CPAP or BiPAP machines, oxygen concentrators, upholstered items, prosthetics, medicines, catheters or expired items.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Manatee County: Borrow Medical Equipment (free, no-time-limit loans, phone, email; checked Dec 21, 2026)",
+        "url": "https://www.mymanatee.org/services-and-amenities/service-listing/service-details/borrow-medical-equipment"
+      },
+      {
+        "title": "Manatee County: Donate Medical Equipment to the Lending Closet (address, hours, items taken and refused; checked Dec 21, 2026)",
+        "url": "https://www.mymanatee.org/services-and-amenities/service-listing/service-details/donate-medical-equipment-to-the-lending-closet"
+      }
+    ],
+    "last_checked": "2026-12-21"
+  },
+  {
+    "id": "fl-longboat-island-chapel-medical-closet",
+    "name": "Longboat Island Chapel — Medical Equipment Lending",
+    "state": "FL",
+    "region": "local",
+    "city": "Longboat Key",
+    "county": "",
+    "address": "6200 Gulf of Mexico Drive, Longboat Key, FL (office on the second floor)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Rollators",
+      "Shower chairs",
+      "Bedside commodes",
+      "Canes",
+      "Crutches"
+    ],
+    "serves": "Anyone who needs equipment, not just church members.",
+    "cost": "Free",
+    "loan_terms": "Keep items as long as you need them. Volunteers check that items are clean and in good shape, but test each one yourself before use.",
+    "accepts_donations": "yes",
+    "phone": "941-383-6491",
+    "email": "",
+    "website": "https://www.yourobserver.com/news/2025/jun/04/chapel-helping-hand-medical-supplies",
+    "hours": "Donation drop-off Mon–Thu 9 a.m.–3 p.m., or before or after the 10 a.m. Sunday service. Call ahead.",
+    "notes": "Call before you drop off and describe your items. In June 2025 it couldn't take oxygen tanks, hospital beds or very heavy items while a storm-damaged elevator was out. Extra items may go to a church in Arcadia.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "Your Observer: Chapel lends a helping hand with medical supplies (June 4, 2025)",
+        "url": "https://www.yourobserver.com/news/2025/jun/04/chapel-helping-hand-medical-supplies"
+      }
+    ],
+    "last_checked": "2026-12-21"
   }
 ]
