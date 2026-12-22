@@ -5,16 +5,16 @@ Work top-down. One item per night. Move finished items to **Done** with the date
 ## State queue (added 2026-12-09)
 Micaiah chose to grow beyond Tennessee, one state at a time. Most nights, work the top state until its page is live (4+ verified listings), then move it to Done and start the next. Follow "Adding a state" in YEHA.md. Micaiah can reorder this list anytime. Default order: Tennessee's neighbors, biggest first; then Colorado, where a closet asked to be listed; then the largest states.
 
-1. Texas
-2. California
-3. New York
-4. Pennsylvania
-5. Ohio
-6. Illinois
-7. Michigan
-8. Then the remaining states, largest first.
+1. California
+2. New York
+3. Pennsylvania
+4. Ohio
+5. Illinois
+6. Michigan
+7. Then the remaining states, largest first.
 
 Leads for queued states:
+- Texas (live 2026-12-22; keep adding when a night is blocked). Open leads: (1) Project MEND (San Antonio) rests on news (TPR Jun 2026, KSAT Jul 2025); projectmend.org never came up as a result, so find its own page for how to apply, fees and drop-off hours. (2) AGE of Central Texas HELP rests on 2024 stories; find ageofcentraltx.org's health equipment page (drop-off list, pickup site, donation rules). (3) TTAP's reuse page names other groups to check from their own pages: Living Hope Wheelchair Association and RSVP Texas (Houston) and CPath's equipment closet (Austin); Medical Bridges (Houston) mainly ships supplies overseas, so likely out of scope. (4) DME Exchange (East Dallas; 214-997-3639 per an undated KERA page) cleans and gives equipment to patients without coverage; find a current page. (5) UMHB's Cru Community Clinic DME loaner program (Belton) is free but paused until mid-January and takes no donations now; list it once it reopens. (6) Austin-Travis County EMS Senior Home Safety Program mentions free safety equipment (canes, wheelchairs) for residents 65+; check whether it lends or gives and add it if so.
 - Florida (live 2026-12-21; keep adding when a night is blocked). Open leads: (1) FAAST's nine reuse partners (CIL Broward, Fort Lauderdale 954-722-6400 ext. 132; CIL Gulf Coast, Fort Myers; CIL Northwest Florida, Pensacola (ZIP 32502 vs 32505 on the same FAAST page); CIL North Central Florida, Gainesville; Disability Achievement Center, Largo; Self Reliance, Tampa; Suncoast CIL, Sarasota; CIL South Florida) could each become a listing from its own page saying it lends or gives mobility equipment. (2) CIL Jacksonville's own request page (ciljacksonville.org/tlc) never came up as a result; read it for hours and donation rules. (3) Longboat Island Chapel rests on a June 2025 story; find the chapel's own page and its county (Longboat Key spans Manatee and Sarasota). (4) Orange County library's community resource directory (rsrt.ocls.org "Medical Equipment Loans") and rightservicefl.org list more Central and Tampa Bay closets; use them as leads only. (5) Beach wheelchair loans (county or city parks) are still unsearched.
 - Mississippi (live 2026-12-19; keep adding when a night is blocked). Open leads: (a) Disability Connection (Gulfport; 700 Pass Rd., 228-604-4020 per a CauseIQ profile) offers medical equipment help, but no own page or news story says whether it lends or gives equipment; disabilityconnection.org never came up as a result. (b) DeSoto County's Fall 2026 Senior Resource Guide is linked from desotocountyms.gov/855 but its PDF never came up as a result; it may name a north Mississippi closet. (c) The T.K. Martin Center (Starkville) pages that came up cover AT services and an early-intervention lending center for young children; check whether either lends mobility equipment. Older notes: three official listings (Project START statewide loans and reuse; Methodist Rehabilitation Center Recycle for Rehab, Jackson; NMMC Second Time Around, Tupelo). One more `official` or `news` listing puts /mississippi/ live. Open leads: (1) Project START's demonstration partners (North Mississippi Regional Center, Oxford; T.K. Martin Center, Starkville; Institute for Disability Studies, Long Beach): check each one's own page for loans or reuse. (2) LIFE of Mississippi (center for independent living; Jackson, McComb, Biloxi, Tupelo, Greenwood, Hattiesburg) appears only on directories; find its own page and ask whether it lends equipment. (3) The ALS Association Louisiana-Mississippi Chapter (Baton Rouge) lends communication devices with The W's Speech and Hearing Center (Commercial Dispatch, undated); look for a chapter DME loan page naming Mississippi. (4) Local church and county closets in Mississippi barely surface in search (Dec 18: results were sellers, BBB lists and out-of-state closets); try "health ministry" or "congregational care" plus a Mississippi city.
 - Arkansas (live 2026-12-17; keep adding when a night is blocked). Open leads: (1) ICAN's own site (ar-ican.org) and its online reuse inventory (equipment.ar-ican.org) never came up as search results; ICAN's email differs between sources (info@ar-ican.org on the ARS guide vs ican@arkansas.gov in the 2025 federal report), so the listing leaves email blank until its own site confirms one. (2) Goodwill HELP is sourced only from Goodwill's Spring 2026 magazine; find a goodwillar.org HELP page for donation steps and a store list. (3) Other Arkansas centers for independent living (Mainstream in Little Rock, SAILS in White Hall, Spa Area IL Services in Hot Springs) appear on the ARS guide without equipment loans; check each one's own site. (4) Local church and county loan closets in Arkansas haven't turned up in search yet (results were mostly directories and sellers).
@@ -40,6 +40,8 @@ Build new pages to fit this map so related searches share one page and every pag
 
 ## Next up
 
+- Idea (2026-12-22): Texas county EMS agencies run or host equipment lending (Williamson County EMS with AGE of Central Texas; Austin-Travis County EMS senior safety equipment). For California and Tennessee, search "<county> EMS" plus "medical equipment" or "lending closet".
+- Idea (2026-12-22): hospital foundations take donated equipment for their own uninsured patients (UMC El Paso's Project C.A.R.E.). Check Tennessee safety-net hospitals (Nashville General, Regional One in Memphis, Erlanger) for the same and add any to the donation guide.
 - Idea (2026-12-21): Manatee County's Community Health Division runs its own lending library. For Texas, search county health or public-safety departments ("<county> lending closet" plus "county") right after the state AT program; Florida's county pages listed refused items too, which feeds the what-you-can't-donate guide idea.
 - Idea (2026-12-21): Tampa General Hospital runs Florida's Central AT center and a statewide lending library that ships items both ways. Check whether Texas's AT program (and Tennessee's TTAP) mail loans, and say so on listings, since shipping helps rural readers.
 
@@ -140,6 +142,7 @@ Build new pages to fit this map so related searches share one page and every pag
 
 ## Done
 
+- 2026-12-22: Texas live at /texas/ (State queue #1): four listings (TTAP device loans and reuse referrals, statewide, official; Project MEND, San Antonio, news; AGE of Central Texas HELP, Austin, news; UMC Foundation of El Paso Project C.A.R.E. donations, official); seo entry for /texas/ and an eleven-state home description.
 - 2026-12-21: Florida live at /florida/ (State queue #1): four listings (FAAST device loans and AT reutilization, statewide; CIL Jacksonville and Brooks Rehabilitation loan closet; Manatee County Community Health Lending Library, Bradenton; official) and Longboat Island Chapel (news, Your Observer June 2025); seo entry for /florida/ and an eleven-state home description.
 - 2026-12-20: Colorado live at /colorado/ (State queue #1): added Assistance League of Denver HELP (official), South Metro Medical Equipment Loan Closet in Centennial (news, 9NEWS) and Dave's Locker in Arvada (news, City of Arvada podcast); seo entry for /colorado/ and a ten-state home description.
 - 2026-12-19: Mississippi live at /mississippi/ (State queue #1): added the USM Institute for Disability Studies Project START Lending Library (Long Beach and Hattiesburg; official, usm.edu); seo entry for /mississippi/ and a nine-state home description.

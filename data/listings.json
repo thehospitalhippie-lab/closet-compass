@@ -2728,5 +2728,174 @@
       }
     ],
     "last_checked": "2026-12-21"
+  },
+  {
+    "id": "tx-ttap-device-loans-reuse",
+    "name": "Texas Technology Access Program (TTAP) — Device Loans and Reuse Referrals",
+    "state": "TX",
+    "region": "statewide",
+    "city": "Austin",
+    "county": "Travis",
+    "address": "UT Austin, L4000 Commons Learning Center, Suite 1.154, 10100 Burnet Road, Austin, TX 78758 (state office)",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Assistive technology devices",
+      "Mobility aids (through reuse programs)"
+    ],
+    "serves": "Texans with disabilities, plus their families and the people who work with them.",
+    "cost": "Call to ask; TTAP's pages don't list a fee for loans",
+    "loan_terms": "Short-term device loans of 35 days, so you can try a device before you buy it. For used wheelchairs, walkers and beds, TTAP points people to reuse programs around the state, such as Project MEND in San Antonio.",
+    "accepts_donations": "ask",
+    "phone": "512-232-0740; toll-free 1-800-828-7839",
+    "email": "",
+    "website": "https://ttap.disabilitystudies.utexas.edu",
+    "hours": "",
+    "notes": "Texas's statewide assistive technology program, run by the Texas Center for Disability Studies at UT Austin. Its reuse page also lists other equipment reuse groups in Houston, El Paso and Austin that it doesn't run. TTAP is closed for winter break from Dec 21, 2026 to Jan 4, 2027, so call after that.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Texas Technology Access Program: Home (services, 35-day device loans, contact; read Dec 22, 2026)",
+        "url": "https://ttap.disabilitystudies.utexas.edu"
+      },
+      {
+        "title": "Texas Technology Access Program: Recycle & Reuse (reuse programs, winter break dates; read Dec 22, 2026)",
+        "url": "https://ttap.disabilitystudies.utexas.edu/recycle-reuse"
+      }
+    ],
+    "last_checked": "2026-12-22"
+  },
+  {
+    "id": "tx-project-mend-san-antonio",
+    "name": "Project MEND (Medical Equipment Network for the Disabled)",
+    "state": "TX",
+    "region": "local",
+    "city": "San Antonio",
+    "county": "Bexar",
+    "address": "5015 Wurzbach Road, San Antonio, TX 78238",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Power wheelchairs",
+      "Walkers",
+      "Rollators",
+      "Scooters",
+      "Hospital beds",
+      "Shower chairs",
+      "Tub transfer benches",
+      "Bedside commodes",
+      "Patient lifts",
+      "Canes",
+      "Crutches"
+    ],
+    "serves": "People of any age living with a disability or illness who need equipment they can't afford. TTAP says loans are for low-income people who can show financial need, and a June 2026 news story says you need a prescription for the item.",
+    "cost": "Call to ask. Fees were waived for 2025 flood survivors; the sources read don't list fees for others.",
+    "loan_terms": "Refurbished equipment is lent long-term, for as long as you need it, per TTAP's reuse page.",
+    "accepts_donations": "yes",
+    "phone": "210-223-6363 (donation questions, per KSAT, Jul 2025)",
+    "email": "",
+    "website": "https://projectmend.org",
+    "hours": "",
+    "notes": "A licensed nonprofit that cleans, repairs and passes on used medical equipment. Wheelchairs are its biggest need. It doesn't take oxygen tanks. Call before you drop anything off, and call to confirm how to apply.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "Texas Public Radio: Twin siblings launch medical equipment drive for San Antonio nonprofit (Jun 12, 2026)",
+        "url": "https://www.tpr.org/disability-access/2026-06-12/twin-siblings-launch-medical-equipment-drive-for-san-antonio-nonprofit"
+      },
+      {
+        "title": "KSAT: Project MEND calls for durable medical equipment donations to aid in flood recovery (Jul 15, 2025; address and phone)",
+        "url": "https://gmg-ksat-prod.cdn.arcpublishing.com/news/local/2025/07/15/project-mend-calls-for-durable-medical-equipment-donations-to-aid-in-flood-recovery"
+      },
+      {
+        "title": "Texas Technology Access Program: Recycle & Reuse (loan terms and items; read Dec 22, 2026)",
+        "url": "https://ttap.disabilitystudies.utexas.edu/recycle-reuse"
+      },
+      {
+        "title": "City of San Antonio: San Antonio Int'l Airport & Project MEND Donate Medical Equipment (Jun 4, 2026)",
+        "url": "https://www.sa.gov/Directory/News-Releases/San-Antonio-Intl.-Airport-Project-MEND-Donate-Medical-Equipment"
+      }
+    ],
+    "last_checked": "2026-12-22"
+  },
+  {
+    "id": "tx-age-central-texas-help",
+    "name": "AGE of Central Texas — Health Equipment Lending Program (HELP)",
+    "state": "TX",
+    "region": "local",
+    "city": "Austin",
+    "county": "Travis",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Durable medical equipment",
+      "Incontinence supplies"
+    ],
+    "serves": "Low-income older adults in the Austin area. Williamson County residents can also borrow through Williamson County EMS, which partners with AGE.",
+    "cost": "Free",
+    "loan_terms": "Free loans of gently used medical equipment to help older adults stay safe at home. People who qualify can also get a free monthly supply of incontinence products.",
+    "accepts_donations": "ask",
+    "phone": "512-451-4611",
+    "email": "",
+    "website": "",
+    "hours": "",
+    "notes": "AGE is a nonprofit that helps people as they age. In 2024, Williamson County EMS began offering free loans of AGE's equipment at sites around the county. Call to confirm what's in stock, where to pick it up, and whether they take equipment donations.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "Community Impact: Williamson County partnership increases access to durable medical equipment (May 2, 2024)",
+        "url": "https://communityimpact.com/austin/cedar-park-far-northwest-austin/government/2024/05/02/williamson-county-partnership-increases-access-to-durable-medical-equipment"
+      },
+      {
+        "title": "Yahoo News: Dignity Drive At AGE Of Central Texas (Apr 11, 2024; phone and who qualifies)",
+        "url": "https://www.yahoo.com/lifestyle/dignity-drive-age-central-texas-170233222.html"
+      },
+      {
+        "title": "VOMO: AGE of Central Texas H.E.L.P. program (read Dec 22, 2026)",
+        "url": "https://app.vomo.org/initiative/help-program"
+      }
+    ],
+    "last_checked": "2026-12-22"
+  },
+  {
+    "id": "tx-umc-el-paso-project-care",
+    "name": "UMC Foundation of El Paso — Project C.A.R.E.",
+    "state": "TX",
+    "region": "local",
+    "city": "El Paso",
+    "county": "El Paso",
+    "address": "303 N. Oregon, Suite 1200, El Paso, TX 79901 (UMC Foundation office)",
+    "offers": [
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Shower chairs",
+      "Hospital beds"
+    ],
+    "serves": "Uninsured patients, and patients who can't afford equipment, at University Medical Center of El Paso and El Paso Children's Hospital, by referral from a UMC social worker.",
+    "cost": "Free",
+    "loan_terms": "The foundation gives donated equipment free to its own patients. It isn't a public loan closet. If you're a patient, ask your social worker.",
+    "accepts_donations": "yes",
+    "phone": "915-521-7229, ext. 80528 (to donate equipment)",
+    "email": "foundation@umcelpaso.org",
+    "website": "https://umcfoundationelpaso.org/project-c-a-r-e",
+    "hours": "",
+    "notes": "A good place to give a wheelchair, walker, shower chair or hospital bed in El Paso. New and gently used items are welcome, and the foundation can arrange pickup. Call first.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "UMC Foundation of El Paso: Project C.A.R.E. (read Dec 22, 2026)",
+        "url": "https://umcfoundationelpaso.org/project-c-a-r-e"
+      }
+    ],
+    "last_checked": "2026-12-22"
   }
 ]

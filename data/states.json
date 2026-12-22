@@ -69,5 +69,9 @@
   "FL": {
     "name": "Florida",
     "slug": "florida"
+  },
+  "TX": {
+    "name": "Texas",
+    "slug": "texas"
   }
 }
