@@ -2897,5 +2897,166 @@
       }
     ],
     "last_checked": "2026-12-22"
+  },
+  {
+    "id": "ca-ability-tools-loans-reuse",
+    "name": "Ability Tools — California's Assistive Technology Program (Device Loans and Reuse)",
+    "state": "CA",
+    "region": "statewide",
+    "city": "Sacramento",
+    "county": "Sacramento",
+    "address": "3900 Lennane Drive, Suite 100, Sacramento, CA 95834 (CFILC office; not a drop-off site)",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Assistive technology devices",
+      "Wheelchairs and other mobility equipment (through reuse)",
+      "Daily living aids"
+    ],
+    "serves": "Californians with disabilities and older adults, plus their families and the people who work with them.",
+    "cost": "Call to ask; the pages read don't list a fee",
+    "loan_terms": "Short-term device loans, usually 30 days, so you can try a device before you get one. Its reuse program passes on refurbished used equipment through partner sites around the state, and it runs an online marketplace for free or low-cost used devices. In its 2025 federal report, most reused items were mobility, seating and positioning equipment.",
+    "accepts_donations": "ask",
+    "phone": "916-390-2690; toll-free 1-800-390-2699; TTY 1-800-900-0706",
+    "email": "info@abilitytools.org",
+    "website": "https://abilitytools.org",
+    "hours": "",
+    "notes": "California's statewide assistive technology program, run by the California Foundation for Independent Living Centers (CFILC) with the California Department of Rehabilitation. It isn't a drop-off site: call to find the reuse or lending center nearest you, such as CRIL in Hayward.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "National Assistive Technology Act Data System: California 2025 annual report (program contacts, device loans, reuse; read Dec 23, 2026)",
+        "url": "https://catada.info/apr_reports25/california_2025"
+      },
+      {
+        "title": "California Department of Aging: Learn More About Hearing, Vision, and Speech Assistive Technology (Ability Tools services; read Dec 23, 2026)",
+        "url": "https://aging.ca.gov/How_Do_I/Learn_More_About_Hearing_Vision_and_Speech%20Assistive_Technology/"
+      },
+      {
+        "title": "Marin County: Assistive technology (Ability Tools phone numbers; read Dec 23, 2026)",
+        "url": "https://publicworks.marincounty.gov/question/assistive-technology"
+      },
+      {
+        "title": "Zero Waste Sonoma: Medical supplies and equipment (Ability Tools listing; read Dec 23, 2026)",
+        "url": "https://zerowastesonoma.gov/materials/medical-supplies-and-equipment"
+      }
+    ],
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "ca-cril-hayward-at-reuse-center",
+    "name": "Community Resources for Independent Living (CRIL) — Assistive Technology Reuse Center",
+    "state": "CA",
+    "region": "local",
+    "city": "Hayward",
+    "county": "Alameda",
+    "address": "439 A Street, Hayward, CA 94541 (other offices in Livermore and Fremont)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Hospital beds",
+      "Other assistive technology"
+    ],
+    "serves": "People with disabilities and community members in need. Its main office is in Hayward, in southern Alameda County.",
+    "cost": "Free",
+    "loan_terms": "Open-ended loans of donated equipment: keep it as long as you need it. What's on hand depends on donations. Run with Ability Tools, California's assistive technology program.",
+    "accepts_donations": "yes",
+    "phone": "510-881-5743",
+    "email": "AT@crilhayward.org",
+    "website": "https://crilhayward.org/assistive-technology",
+    "hours": "Mon–Fri 9 a.m.–5 p.m.",
+    "notes": "CRIL says it answers within 7 business days. Call or email before you drop off a donation, and ask what's in stock before you go.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "CRIL: What Assistive Technology Can Do For You (Assistive Technology Reuse Center; read Dec 23, 2026)",
+        "url": "https://crilhayward.org/assistive-technology"
+      }
+    ],
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "ca-camarillo-umc-medical-supply-project",
+    "name": "Camarillo United Methodist Church — Camarillo Medical Supply Project",
+    "state": "CA",
+    "region": "local",
+    "city": "Camarillo",
+    "county": "Ventura",
+    "address": "300 Mission Drive, Camarillo, CA 93010",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Crutches",
+      "Canes",
+      "Shower chairs",
+      "Bedside commodes",
+      "Bed pads and incontinence supplies"
+    ],
+    "serves": "Anyone in Camarillo, Somis and the rest of Ventura County. You don't need to be a church member, and there are no qualifications.",
+    "cost": "Free",
+    "loan_terms": "Borrow items or keep them, depending on what you need. No appointment needed.",
+    "accepts_donations": "yes",
+    "phone": "805-491-1028",
+    "email": "medsupply@camarilloumc.org",
+    "website": "https://camarilloumc.snappages.site/medical-supply-project",
+    "hours": "Mon–Thu 9 a.m.–3 p.m.; Sun 10:30–11:30 a.m.",
+    "notes": "A volunteer ministry that started in the 1980s. Its page doesn't show a date, so call to confirm hours before you go.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Camarillo United Methodist Church: Medical Supply Project (read Dec 23, 2026)",
+        "url": "https://camarilloumc.snappages.site/medical-supply-project"
+      }
+    ],
+    "last_checked": "2026-12-23"
+  },
+  {
+    "id": "ca-hospice-lake-county-lending-closet",
+    "name": "Hospice Services of Lake County — Durable Medical Lending Closet",
+    "state": "CA",
+    "region": "local",
+    "city": "Lakeport",
+    "county": "Lake",
+    "address": "Lakeport, CA (donations go to 1862 Parallel Drive, or to the hospice thrift stores in Clearlake, Lakeport and Middletown)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers with seats",
+      "Shower chairs",
+      "Hospital beds",
+      "Bedside commodes",
+      "Transfer chairs",
+      "Bath benches",
+      "Quad canes"
+    ],
+    "serves": "Lake County community members, by appointment.",
+    "cost": "Free",
+    "loan_terms": "By appointment; same-day requests are often possible. Items can be picked up at the hospice thrift stores, and drivers may deliver to people who can't get out when schedules allow. Some items can't be lent without medical oversight, so ask when you call.",
+    "accepts_donations": "yes",
+    "phone": "707-263-6222",
+    "email": "",
+    "website": "https://dev3.lakeconews.com/news/community/80620-durable-medical-lending-closet-now-open",
+    "hours": "",
+    "notes": "Opened in January 2025, with a storage building put up by the Kelseyville Sunrise and Lakeport Rotary clubs. Call ahead before you donate, to make sure the item can be taken.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "Lake County News: Durable Medical Lending Closet now open (Jan 20, 2025)",
+        "url": "https://dev3.lakeconews.com/news/community/80620-durable-medical-lending-closet-now-open"
+      }
+    ],
+    "last_checked": "2026-12-23"
   }
 ]

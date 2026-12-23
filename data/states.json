@@ -73,5 +73,9 @@
   "TX": {
     "name": "Texas",
     "slug": "texas"
+  },
+  "CA": {
+    "name": "California",
+    "slug": "california"
   }
 }
