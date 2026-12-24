@@ -18,6 +18,9 @@ Status 2026-12-10: No new replies, bounces or opt-outs since Dec 8 (no Yeha/DNC 
 
 | Org | Address | Why |
 |---|---|---|
+| Southern Tier Independence Center (STIC), Binghamton, NY — Loan Closet / TRAID | stic@stic-cil.org (general address on its own page: https://stic-cil.org/traid, checked 2026-12-24) | Confirm the listing; ask about loan length and whether they take donated equipment |
+| Brighton Volunteer Ambulance (Rochester, NY) — Loan Closet | donor@brightonambulance.org (donations address on its own page: https://brightonambulance.org/loan-closet-blood-pressure-checks, checked 2026-12-24) | Confirm the listing; ask about loan length and any deposit |
+| Sullivan County Office for the Aging (Monticello, NY) — Equipment Loans | sullivanofa@sullivanny.us (county flyer: https://sullivanny.gov/sites/default/files/departments/aging/Equipment%20Loans.pdf, checked 2026-12-24) | Confirm the undated flyer is current and whether they take donations |
 | Christ Church Nashville — Medical Equipment Ministry | ~~medicalequipment@ccnash.org~~ **BOUNCED 2026-11-05** (and ccnash.org is down). Find a current published address before writing again. 2026-12-01: the church's site is now christchurchnashville.org (Find Care page https://christchurchnashville.org/?p=181 links a Medical Equipment Ministry registration page; office 615-834-6171, 15354 Old Hickory Blvd). Only a named staff address there, so no org email yet. | Confirm details, ask about donations, upgrade to official |
 | Mid-South Access Center for Technology | act@memphis.edu (official site) | Confirm what DME they lend and accept |
 | Tennessee Technology Access Program | TN.TTAP@tn.gov (official site) | Ask which regional center serves which counties, and whether they'll share a list |

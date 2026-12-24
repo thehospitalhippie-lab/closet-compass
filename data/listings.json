@@ -3058,5 +3058,235 @@
       }
     ],
     "last_checked": "2026-12-23"
+  },
+  {
+    "id": "ny-traid-program-statewide",
+    "name": "New York State TRAID Program — Assistive technology device loans",
+    "state": "NY",
+    "region": "statewide",
+    "city": "Statewide",
+    "county": "",
+    "address": "",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Assistive technology devices",
+      "Durable medical equipment (varies by center)"
+    ],
+    "serves": "Any New Yorker with a disability, through a Regional TRAID Center for their area.",
+    "cost": "Varies by center; many loans are free. Ask your regional center.",
+    "loan_terms": "Run by the NYS Justice Center. Devices are lent through Regional TRAID Centers for use at home, school or work, with hands-on training. Centers include the Adirondack Regional Technology Center (Clinton, Essex, Franklin, St. Lawrence), Hudson Valley Regional TRAID (Orange, Rockland, Sullivan, Ulster), Lower Hudson Valley Technology Center (Dutchess, Putnam, Westchester), Suffolk Independent Living Organization (Nassau, Suffolk), and centers in Western, Central and Southern Tier New York.",
+    "accepts_donations": "ask",
+    "phone": "800-624-4143",
+    "email": "",
+    "website": "https://www.justicecenter.ny.gov/traid-program",
+    "hours": "",
+    "notes": "The phone number is the Justice Center's main line; ask for the TRAID program or your regional center. The Justice Center invites people to donate used assistive technology. Some centers ask for a note from a doctor or therapist.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "NYS Justice Center: TRAID Program (read Dec 24, 2026)",
+        "url": "https://www.justicecenter.ny.gov/traid-program"
+      },
+      {
+        "title": "Suffolk County: What is the Technology Related Assistance Program (TRAID)? (read Dec 24, 2026)",
+        "url": "https://www.suffolkcountyny.gov/Departments/People-With-Disabilities/Assistive-Technology-Advocacy-Project"
+      }
+    ],
+    "last_checked": "2026-12-24"
+  },
+  {
+    "id": "ny-ulster-county-ofa-loan-closet",
+    "name": "Ulster County Office for the Aging — Medical Equipment Loan Closet",
+    "state": "NY",
+    "region": "local",
+    "city": "Kingston",
+    "county": "Ulster",
+    "address": "Ulster County, 244 Fair Street, PO Box 1800, Kingston, NY 12402 (county mailing address; pickup is by appointment)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Rollators",
+      "Knee walkers",
+      "Canes",
+      "Crutches",
+      "Shower seats",
+      "Bath transfer benches",
+      "Commodes",
+      "Raised toilet seats",
+      "Portable ramps",
+      "Bed rails"
+    ],
+    "serves": "People who can't afford to buy equipment, or whose insurance won't cover it.",
+    "cost": "Small fees: $10 for walkers, canes and other small items; $15 for rollators and knee walkers; $30 for wheelchairs; $50 for ramps. No one is turned away for not being able to pay.",
+    "loan_terms": "Usually 3 months, and it can be extended. First come, first served. Call to check that the item is in stock, then staff set up a pickup time.",
+    "accepts_donations": "yes",
+    "phone": "845-331-0541",
+    "email": "",
+    "website": "https://www.ulstercountyny.gov/Departments/Aging/Services/Medical-Supports/Medical-Equipment-Loan-Closet",
+    "hours": "Mon–Fri 10 a.m.–3 p.m.",
+    "notes": "Calls go to RCAL, which handles the closet with the county. The county takes used equipment, including items not on its list. If the closet doesn't have what you need, it points people to the state TRAID program.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Ulster County Office for the Aging: Medical Equipment Loan Closet (fees as of July 1, 2024; read Dec 24, 2026)",
+        "url": "https://www.ulstercountyny.gov/Departments/Aging/Services/Medical-Supports/Medical-Equipment-Loan-Closet"
+      }
+    ],
+    "last_checked": "2026-12-24"
+  },
+  {
+    "id": "ny-stic-binghamton-loan-closet",
+    "name": "Southern Tier Independence Center (STIC) — Loan Closet and TRAID",
+    "state": "NY",
+    "region": "local",
+    "city": "Binghamton",
+    "county": "Broome",
+    "address": "135 East Frederick Street, Binghamton, NY 13904",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Tub seats",
+      "Commodes",
+      "Other assistive technology"
+    ],
+    "serves": "Anyone living in Broome, Chenango, Delaware, Otsego or Tioga County. No prescription, referral or paperwork needed.",
+    "cost": "No fee listed; call to confirm.",
+    "loan_terms": "Short-term loans of medical equipment and assistive technology. Some items may be given to keep when supplies allow. People outside the five counties are referred to another TRAID center.",
+    "accepts_donations": "ask",
+    "phone": "607-724-2111 ext. 359",
+    "email": "stic@stic-cil.org",
+    "website": "https://stic-cil.org/traid",
+    "hours": "Main office Mon–Thu 8:30 a.m.–4:30 p.m., Fri 8:30 a.m.–3 p.m.",
+    "notes": "STIC is the Regional TRAID Center for the Southern Tier. Toll-free: 877-722-9150. Ask whether the loan closet keeps the main office's hours.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "STIC: Loan Closet / Assistive Tech (read Dec 24, 2026)",
+        "url": "https://stic-cil.org/traid"
+      }
+    ],
+    "last_checked": "2026-12-24"
+  },
+  {
+    "id": "ny-brighton-ambulance-loan-closet",
+    "name": "Brighton Volunteer Ambulance — Loan Closet",
+    "state": "NY",
+    "region": "local",
+    "city": "Rochester (Brighton)",
+    "county": "Monroe",
+    "address": "1551 Winton Road South, Rochester, NY 14618 (corner of Westfall Road; use the public entrance off Winton Road South and ring the bell)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Crutches",
+      "Walkers",
+      "Canes",
+      "Wheelchairs (sometimes)",
+      "Knee scooters (sometimes)"
+    ],
+    "serves": "Brighton residents.",
+    "cost": "Not listed; call to ask.",
+    "loan_terms": "Crutches, walkers and canes are usually on hand; wheelchairs, knee scooters and other items sometimes.",
+    "accepts_donations": "yes",
+    "phone": "585-271-2718",
+    "email": "donor@brightonambulance.org",
+    "website": "https://brightonambulance.org/loan-closet-blood-pressure-checks",
+    "hours": "Daytime hours; call first.",
+    "notes": "It doesn't take or keep commode chairs or shower chairs, for hygiene reasons. To donate, email or call 585-271-2718 ext. 4222.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Brighton Volunteer Ambulance: Loan Closet & Blood Pressure Checks (read Dec 24, 2026)",
+        "url": "https://brightonambulance.org/loan-closet-blood-pressure-checks"
+      }
+    ],
+    "last_checked": "2026-12-24"
+  },
+  {
+    "id": "ny-hamlin-lions-medical-loan-closet",
+    "name": "Hamlin Lions Club — Medical Loan Closet",
+    "state": "NY",
+    "region": "local",
+    "city": "Hamlin",
+    "county": "Monroe",
+    "address": "1384 Lake Road, Hamlin, NY",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Knee walkers",
+      "Crutches",
+      "Canes",
+      "Shower benches",
+      "Raised toilet seats"
+    ],
+    "serves": "Community members; register with the volunteers.",
+    "cost": "Free",
+    "loan_terms": "Up to 12 weeks at a time. Register with a volunteer, and bring items back when you're done.",
+    "accepts_donations": "yes",
+    "phone": "585-270-0713",
+    "email": "",
+    "website": "https://spectrumlocalnews.com/nys/rochester/health/2025/11/14/hamlin-lions-club-medical-closet",
+    "hours": "",
+    "notes": "Lions Club volunteers sort and fix the equipment. It took in the stock of Brockport's village loan program when that program ended. No hours were given, so call first.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "Spectrum News Rochester: Hamlin Lions Club medical closet (Nov 2025)",
+        "url": "https://spectrumlocalnews.com/nys/rochester/health/2025/11/14/hamlin-lions-club-medical-closet"
+      }
+    ],
+    "last_checked": "2026-12-24"
+  },
+  {
+    "id": "ny-sullivan-county-ofa-equipment-loans",
+    "name": "Sullivan County Office for the Aging — Equipment Loans",
+    "state": "NY",
+    "region": "local",
+    "city": "Monticello",
+    "county": "Sullivan",
+    "address": "100 North Street, PO Box 5012, Monticello, NY 12701 (mailing address)",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Shower seats",
+      "Commodes"
+    ],
+    "serves": "Older adults in Sullivan County, for personal use.",
+    "cost": "Suggested contribution of $10 per item for each 3 months.",
+    "loan_terms": "Used equipment, lent for as long as you need it. Return it when you're done.",
+    "accepts_donations": "ask",
+    "phone": "845-807-0241",
+    "email": "sullivanofa@sullivanny.us",
+    "website": "https://sullivanny.gov/sites/default/files/departments/aging/Equipment%20Loans.pdf",
+    "hours": "Mon–Fri 8 a.m.–5 p.m.",
+    "notes": "The county's flyer has no date, so call to confirm what's in stock.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Sullivan County Office for the Aging: Equipment Loans flyer (undated; read Dec 24, 2026)",
+        "url": "https://sullivanny.gov/sites/default/files/departments/aging/Equipment%20Loans.pdf"
+      }
+    ],
+    "last_checked": "2026-12-24"
   }
 ]
