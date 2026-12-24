@@ -674,19 +674,23 @@
       "borrow"
     ],
     "equipment": [
-      "Assistive technology devices to try before you buy"
+      "Assistive technology devices to try before you buy: daily living aids, computer access, reading and writing, hearing, vision and communication devices"
     ],
     "serves": "Georgians with disabilities and their families, plus the teachers, health workers and job coaches who support them.",
     "cost": "Free demonstrations. Loans let you try a device at no cost for a limited time.",
     "loan_terms": "Short-term loans so you can try a device before deciding to buy it. Ask how long you can keep it.",
-    "accepts_donations": "ask",
+    "accepts_donations": "no",
     "phone": "1-800-497-8665",
-    "email": "cidi-support@design.gatech.edu",
+    "email": "info@gatfl.gatech.edu",
     "website": "https://gatfl.gatech.edu/services",
     "hours": "Demonstrations by appointment.",
-    "notes": "Georgia's state assistive technology program, run by Georgia Tech. Besides the lending library, it offers free device demonstrations by appointment at its Atlanta location and help finding ways to pay for equipment. You request a loan or demo through an online form on its Services page. TTY: 1-866-373-7778.",
+    "notes": "Georgia's state assistive technology program, run by Georgia Tech. It does not carry mobility equipment such as wheelchairs or walkers; it focuses on devices that help with daily activities, computer access, reading and writing, hearing, vision and communication. Besides the lending library, it offers free device demonstrations by appointment at its Atlanta location and help finding ways to pay for equipment. You request a loan or demo through the online form on its Services page, or by email. It does not take donated equipment: Georgia's equipment reuse program is run mainly by FODAC (Friends of Disabled Adults and Children, fodac.org), which accepts donated medical equipment, computers and other devices. TTY: 1-866-373-7778.",
     "confidence": "official",
     "sources": [
+      {
+        "title": "Confirmed by email with the organization (Dec 2026)",
+        "url": "https://gatfl.gatech.edu/services"
+      },
       {
         "title": "Georgia Tools for Life: Services (checked Dec 10, 2026)",
         "url": "https://gatfl.gatech.edu/services"
@@ -696,7 +700,7 @@
         "url": "https://ada.georgia.gov/node/19"
       }
     ],
-    "last_checked": "2026-12-10"
+    "last_checked": "2026-12-24"
   },
   {
     "id": "fodac-georgia",
