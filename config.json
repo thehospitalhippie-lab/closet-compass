@@ -16,7 +16,7 @@
   "seo": {
     "/": {
       "title": "Free Medical Equipment Loan Closets | Closet Compass",
-      "description": "Borrow a wheelchair, walker or hospital bed free in Tennessee and 13 more states, from California to New York, or donate yours. Every listing sourced."
+      "description": "Borrow a wheelchair, walker or hospital bed free in Tennessee and 14 more states, from California to Pennsylvania, or donate yours. Every listing sourced."
     },
     "/tennessee/": {
       "title": "Medical Equipment Loan Closets in Tennessee | Closet Compass",
@@ -109,6 +109,10 @@
     "/new-york/": {
       "title": "Medical Equipment Loan Closets in New York | Closet Compass",
       "description": "Borrow a wheelchair or walker in New York: the state TRAID program and loan closets in Ulster, Sullivan, Binghamton and the Rochester area. Call first."
+    },
+    "/pennsylvania/": {
+      "title": "Pennsylvania Medical Equipment Loan Closets | Closet Compass",
+      "description": "Borrow a wheelchair, walker or hospital bed in Pennsylvania: TechOWL's free statewide lending library and closets in Philadelphia, Mercer County and Bally."
     }
   },
   "more_help": {

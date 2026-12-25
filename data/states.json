@@ -81,5 +81,9 @@
   "NY": {
     "name": "New York",
     "slug": "new-york"
+  },
+  "PA": {
+    "name": "Pennsylvania",
+    "slug": "pennsylvania"
   }
 }

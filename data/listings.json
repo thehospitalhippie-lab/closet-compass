@@ -3292,5 +3292,171 @@
       }
     ],
     "last_checked": "2026-12-24"
+  },
+  {
+    "id": "pa-techowl-statewide",
+    "name": "TechOWL (Temple University Institute on Disabilities) — AT Lending Library and used equipment",
+    "state": "PA",
+    "region": "statewide",
+    "city": "Statewide",
+    "county": "",
+    "address": "TechOWL Community Space, 1392 Cecil B. Moore Ave., Philadelphia, PA",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Rollators",
+      "Wheelchairs",
+      "Folding canes",
+      "Low vision and hearing devices",
+      "Other assistive technology"
+    ],
+    "serves": "Older adults and people with disabilities anywhere in Pennsylvania.",
+    "cost": "Free",
+    "loan_terms": "Pennsylvania's Assistive Technology Act program. You can borrow up to three items at a time from a library of 500+ devices, for about five to nine weeks depending on the item. Items are shipped to your home and picked up from your home at no cost. TechOWL also gives out gently used donated devices for free, and takes donations of used equipment.",
+    "accepts_donations": "yes",
+    "phone": "800-204-7428",
+    "email": "TechOWL@temple.edu",
+    "website": "https://disabilities.temple.edu/info-sheet-techowl",
+    "hours": "Community Space: Mon and Wed 10 a.m.–2 p.m., Tue and Thu 1–5 p.m. Walk-ins welcome; appointments recommended.",
+    "notes": "Lending and shipping details come from a March 2026 article by Philadelphia Corporation for Aging. What's on the shelf changes, so call or email to ask about the item you need.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Temple University Institute on Disabilities: TechOWL info sheet (read Dec 25, 2026)",
+        "url": "https://disabilities.temple.edu/info-sheet-techowl"
+      },
+      {
+        "title": "Temple University Institute on Disabilities: Pennsylvania's AT Act Program: TechOWL (read Dec 25, 2026)",
+        "url": "https://disabilities.temple.edu/node/55161"
+      },
+      {
+        "title": "Philadelphia Corporation for Aging: TechOWL program provides assistive technology to older adults (Mar 2, 2026)",
+        "url": "https://pcacares.org/news/techowl-program-provides-assistive-technology-to-older-adults/"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "pa-upmc-horizon-merp",
+    "name": "UPMC Horizon — Medical Equipment Recycling Program (MERP)",
+    "state": "PA",
+    "region": "local",
+    "city": "Farrell and Greenville",
+    "county": "Mercer",
+    "address": "707 Sharon-New Castle Road, Farrell, PA 16121; and 110 N. Main St., Second Floor, Greenville, PA 16125",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Tub benches",
+      "Shower chairs",
+      "Commodes",
+      "Lift chairs"
+    ],
+    "serves": "People in the Mercer County area served by UPMC Horizon who don't have insurance coverage or the means to buy new equipment.",
+    "cost": "Not stated; call to ask.",
+    "loan_terms": "Donated equipment is cleaned and fixed up by volunteers, checked by a qualified professional, then given to people who need it. The program can also point you to other local help.",
+    "accepts_donations": "yes",
+    "phone": "724-347-6377",
+    "email": "",
+    "website": "https://www.upmc.com/locations/hospitals/horizon/about/giving/equipment-recycling",
+    "hours": "Farrell: Mon–Fri 10:30 a.m.–4 p.m. Greenville (724-589-6377): Mon, Wed and Fri 11 a.m.–3 p.m.",
+    "notes": "The first phone number is the Farrell (Shenango Valley) site. Call first to check what's in stock and to drop off donations.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "UPMC Horizon: Medical Equipment Recycling Program (read Dec 25, 2026)",
+        "url": "https://www.upmc.com/locations/hospitals/horizon/about/giving/equipment-recycling"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "pa-trinity-cares-philadelphia",
+    "name": "Trinity Health Mid-Atlantic — CARES (Community Aid Refurbished Equipment Store)",
+    "state": "PA",
+    "region": "local",
+    "city": "Philadelphia",
+    "county": "Philadelphia",
+    "address": "12285 McNulty Road, Philadelphia, PA 19154",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Transport chairs",
+      "Rollators",
+      "Walkers",
+      "Knee scooters",
+      "Shower seats and benches",
+      "Commodes",
+      "Raised toilet seats",
+      "Bed rails",
+      "Canes",
+      "Crutches"
+    ],
+    "serves": "Area residents who need equipment.",
+    "cost": "The page lists no fees; call to confirm.",
+    "loan_terms": "Donated equipment is cleaned, fixed up and lent out. Please return it when you're done so someone else can use it.",
+    "accepts_donations": "yes",
+    "phone": "267-789-2077",
+    "email": "",
+    "website": "https://www.trinityhealthma.org/location/cares",
+    "hours": "Tue and Thu 10 a.m.–5 p.m.",
+    "notes": "CARES also takes unopened gloves and incontinence products. Call first before dropping off donations.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Trinity Health Mid-Atlantic: CARES (Community Aid Refurbished Equipment Store) (read Dec 25, 2026)",
+        "url": "https://www.trinityhealthma.org/location/cares"
+      }
+    ],
+    "last_checked": "2026-12-25"
+  },
+  {
+    "id": "pa-bally-lions-equipment-lending",
+    "name": "Bally Lions Club — Medical Equipment Lending Program",
+    "state": "PA",
+    "region": "local",
+    "city": "Bally",
+    "county": "Berks",
+    "address": "",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Hospital beds",
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Crutches",
+      "Lift chairs",
+      "Commodes"
+    ],
+    "serves": "People in and around Bally, including the Boyertown area.",
+    "cost": "Free",
+    "loan_terms": "Equipment is lent free for as long as you need it.",
+    "accepts_donations": "ask",
+    "phone": "610-845-2564",
+    "email": "",
+    "website": "https://boyertownareaexpression.town.news/g/boyertown-pa/n/145712/need-medical-equipment-bally-lions-club-will-come-your-rescue",
+    "hours": "",
+    "notes": "The phone number is the program manager's line from a March 2023 news story. A December 2023 update says the club can no longer deliver outside the Bally area, but people who can pick up should still call. Call to confirm before you go.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "The Boyertown Area Expression: Need Medical Equipment? The Bally Lions Club Will Come to Your Rescue (Mar 9, 2023; update Dec 19, 2023)",
+        "url": "https://boyertownareaexpression.town.news/g/boyertown-pa/n/145712/need-medical-equipment-bally-lions-club-will-come-your-rescue"
+      }
+    ],
+    "last_checked": "2026-12-25"
   }
 ]
