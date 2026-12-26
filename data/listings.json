@@ -3458,5 +3458,162 @@
       }
     ],
     "last_checked": "2026-12-25"
+  },
+  {
+    "id": "oh-goodwill-easterseals-miami-valley-loans",
+    "name": "Goodwill Easterseals Miami Valley — Medical Equipment Loan Program",
+    "state": "OH",
+    "region": "local",
+    "city": "Dayton",
+    "county": "Montgomery",
+    "address": "660 S. Main St., Dayton, OH 45402 (Main Street Campus)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Crutches",
+      "Commodes"
+    ],
+    "serves": "Anyone in need. Goodwill Easterseals Miami Valley also lists a Lima number for the program.",
+    "cost": "Free",
+    "loan_terms": "Non-motorized equipment from a changing supply of donated items. Ask for what you need on the program's online request form, then call to check what's in stock.",
+    "accepts_donations": "yes",
+    "phone": "937-528-6357",
+    "email": "",
+    "website": "https://gesmv.org/Specialty-Programs",
+    "hours": "Dayton: Mon, Wed and Fri 9:30 a.m.–4 p.m. (closed Tue and Thu)",
+    "notes": "Lima phone: 419-228-4821. It can't take motorized equipment or items that can't be fully cleaned, such as CPAP machines, thermometers or medical tubing. Call first.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Goodwill Easterseals Miami Valley: Specialty Services (read Dec 26, 2026)",
+        "url": "https://gesmv.org/Specialty-Programs"
+      },
+      {
+        "title": "Ohio's Hospice: Medical supply donations flyer (undated)",
+        "url": "https://www.ohioshospice.org/wp-content/uploads/2023/06/FL_OHI_20230605_MedicalDonations_02_08984.pdf"
+      }
+    ],
+    "last_checked": "2026-12-26"
+  },
+  {
+    "id": "oh-ohio-valley-goodwill-loaner",
+    "name": "Ohio Valley Goodwill Industries — Medical Equipment Loaner Program",
+    "state": "OH",
+    "region": "local",
+    "city": "Cincinnati",
+    "county": "Hamilton",
+    "address": "10600 Springfield Pike, Cincinnati, OH 45215",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Medical equipment (describe what you need on the request form)"
+    ],
+    "serves": "Residents of Greater Cincinnati. Pickup stores are in Ohio, Kentucky and Indiana.",
+    "cost": "$5 per item, refunded when you return it to the same store with your receipt.",
+    "loan_terms": "Fill out the online request form, pick a pickup store and accept the loan terms. Forms are handled Monday–Friday during business hours. Equipment is used and donated, with no warranty.",
+    "accepts_donations": "yes",
+    "phone": "513-771-4800",
+    "email": "",
+    "website": "https://cincinnatigoodwill.org/services/medical-equipment-loaner-program",
+    "hours": "Requests handled Mon–Fri during business hours",
+    "notes": "Goodwill's site has a separate Donate Medical Equipment page; call to ask what it takes.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Ohio Valley Goodwill Industries: Medical Equipment Loaner Program (read Dec 26, 2026)",
+        "url": "https://cincinnatigoodwill.org/services/medical-equipment-loaner-program"
+      }
+    ],
+    "last_checked": "2026-12-26"
+  },
+  {
+    "id": "oh-ability-center-toledo-equipment",
+    "name": "The Ability Center — Assistive Tech and Medical Equipment",
+    "state": "OH",
+    "region": "local",
+    "city": "Sylvania (Toledo area)",
+    "county": "Lucas",
+    "address": "5033 Skelly Rd., Sylvania, OH 43560 (pickup and donations)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Hospital beds",
+      "Wheelchairs",
+      "Transport chairs",
+      "Walkers",
+      "Rollators",
+      "Canes",
+      "Crutches",
+      "Shower chairs",
+      "Tub benches",
+      "Raised toilet seats",
+      "Commodes",
+      "Lift chairs",
+      "Ramps"
+    ],
+    "serves": "Not stated on its page; call to ask who can borrow.",
+    "cost": "Free",
+    "loan_terms": "Donated equipment is cleaned and sanitized by staff before it goes out. What's on hand (brands, styles, colors) varies.",
+    "accepts_donations": "yes",
+    "phone": "419-885-5733",
+    "email": "",
+    "website": "https://abilitycenter.org/?p=7170",
+    "hours": "Not listed; call first.",
+    "notes": "Main office: 5605 Monroe St., Sylvania. There is also an office in Bryan (1425 E. High St., Suite 105). It also has incontinence supplies and a Hoyer lift.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "The Ability Center: Assistive Tech/Medical Equipment (last modified Apr 20, 2026; read Dec 26, 2026)",
+        "url": "https://abilitycenter.org/?p=7170"
+      }
+    ],
+    "last_checked": "2026-12-26"
+  },
+  {
+    "id": "oh-ascension-johnstown-loan-closet",
+    "name": "Church of the Ascension — Medical Loan Closet of Johnstown",
+    "state": "OH",
+    "region": "local",
+    "city": "Johnstown",
+    "county": "Licking",
+    "address": "151 Woodgate Dr., Johnstown, OH 43031 (basement of a doctor's office off U.S. 62)",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Shower chairs",
+      "Knee scooters"
+    ],
+    "serves": "People in Johnstown and nearby communities, including parts of Franklin, Delaware and Knox counties.",
+    "cost": "Free. Knee scooters need a $50 deposit you get back.",
+    "loan_terms": "Loans usually last 30, 60 or 90 days. Items are cleaned and sanitized when they come back.",
+    "accepts_donations": "ask",
+    "phone": "740-967-7871",
+    "email": "",
+    "website": "https://catholictimescolumbus.org/news/johnstown-church-of-the-ascension-provides-free-medical-items/",
+    "hours": "Wednesdays 4–6 p.m., or by appointment (as of Dec 2021)",
+    "notes": "These details come from a December 2021 story; call the parish office to confirm hours. At that time it had paused donations and no longer took hospital beds. A Columbus resource list gives other numbers: 614-581-5286 or 740-390-8048.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "The Catholic Times (Columbus): Johnstown Church of the Ascension provides free medical items (Dec 29, 2021)",
+        "url": "https://catholictimescolumbus.org/news/johnstown-church-of-the-ascension-provides-free-medical-items/"
+      },
+      {
+        "title": "Cap4Kids Columbus: Medical and adaptive equipment lending (read Dec 26, 2026)",
+        "url": "https://www.cap4kids.org/columbus/?p=19842"
+      }
+    ],
+    "last_checked": "2026-12-26"
   }
 ]

@@ -85,5 +85,9 @@
   "PA": {
     "name": "Pennsylvania",
     "slug": "pennsylvania"
+  },
+  "OH": {
+    "name": "Ohio",
+    "slug": "ohio"
   }
 }
