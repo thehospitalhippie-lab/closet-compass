@@ -3615,5 +3615,207 @@
       }
     ],
     "last_checked": "2026-12-26"
+  },
+  {
+    "id": "il-iatp-device-loan-reuse",
+    "name": "Illinois Assistive Technology Program (IATP) — Device Loans and Reuse Program",
+    "state": "IL",
+    "region": "statewide",
+    "city": "Springfield",
+    "county": "Sangamon",
+    "address": "701 N. Walnut St., Springfield, IL 62702",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Mobility, seating and positioning equipment",
+      "Communication devices",
+      "Vision and hearing devices",
+      "Home adaptations",
+      "Other durable medical equipment"
+    ],
+    "serves": "People of all ages in Illinois with disabilities or health conditions. The Reuse program is for people who can't afford new equipment.",
+    "cost": "Free. Device loans ship to you at no cost; you pay only return shipping.",
+    "loan_terms": "Device loans last up to 6 weeks, to try a device before buying, cover a repair, or for a therapist's evaluation; start by making an account on IATP's website. Reuse items (new or gently used, safety-checked and cleaned) are yours to keep as long as you need them, then you return them.",
+    "accepts_donations": "yes",
+    "phone": "217-522-7985",
+    "email": "iatp@iltech.org",
+    "website": "https://iltech.org",
+    "hours": "Mon–Fri 8 a.m.–4:30 p.m.",
+    "notes": "Toll-free: 800-852-5110. For used equipment, call and ask for the Reuse program. IATP says it has more requests than equipment, so it welcomes gently used donations and can give a donation letter.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Illinois Assistive Technology Program: Brochure (March 2024; read Dec 27, 2026)",
+        "url": "https://iltech.org/wp-content/uploads/2024/03/IATP-Brochure-March-2024-KB-A11Y.pdf"
+      }
+    ],
+    "last_checked": "2026-12-27"
+  },
+  {
+    "id": "il-ela-township-lending-closet",
+    "name": "Ela Township — Medical Lending Closet",
+    "state": "IL",
+    "region": "local",
+    "city": "Lake Zurich",
+    "county": "Lake",
+    "address": "1155 East IL-22, Lake Zurich, IL 60047 (Ela Township Health & Wellness)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Rollators",
+      "Crutches",
+      "Canes",
+      "Commodes",
+      "Toilet seat risers",
+      "Some bariatric equipment"
+    ],
+    "serves": "Ela Township residents only.",
+    "cost": "Free",
+    "loan_terms": "Call first to make sure the item you need is in stock, then come in. Equipment is sanitized before and after each loan.",
+    "accepts_donations": "yes",
+    "phone": "847-540-8380",
+    "email": "",
+    "website": "https://elatownship.gov/lending-closet",
+    "hours": "Office: Mon–Thu 8 a.m.–5 p.m., Fri 8 a.m.–1 p.m.",
+    "notes": "Donations of gently used, clean equipment are welcome. Call first.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Ela Township: Lending Closet (read Dec 27, 2026)",
+        "url": "https://elatownship.gov/lending-closet"
+      },
+      {
+        "title": "Ela Township: Health & Wellness (read Dec 27, 2026)",
+        "url": "https://elatownship.gov/departments/health-wellness"
+      }
+    ],
+    "last_checked": "2026-12-27"
+  },
+  {
+    "id": "il-schaumburg-medical-equipment-lending",
+    "name": "Village of Schaumburg Nursing & Senior Services — Lending of Medical Equipment",
+    "state": "IL",
+    "region": "local",
+    "city": "Schaumburg",
+    "county": "Cook",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Rollators",
+      "Canes",
+      "Knee walkers",
+      "Transfer benches",
+      "Shower chairs",
+      "Commodes",
+      "Toilet rails",
+      "Bed rails",
+      "Some bariatric equipment"
+    ],
+    "serves": "Schaumburg Township residents only.",
+    "cost": "Free. No deposit.",
+    "loan_terms": "Loans last up to 90 days, and you can ask for one 90-day extension (not guaranteed). If others are waiting for an item, it's due back on the first due date. Return items in the same condition; items not returned are billed at full replacement cost. Call to book a pickup time and bring someone to help carry the equipment.",
+    "accepts_donations": "ask",
+    "phone": "847-923-3766",
+    "email": "",
+    "website": "https://www.villageofschaumburg.com/residents/health-and-wellness/lending-of-medical-equipment",
+    "hours": "Pickup and drop-off Mon–Fri 9:30 a.m.–4:30 p.m., by appointment",
+    "notes": "The village also gives away a small supply of donated equipment to residents, first come, first served (you sign a waiver). Call first.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Village of Schaumburg: Lending of Medical Equipment (read Dec 27, 2026)",
+        "url": "https://www.villageofschaumburg.com/residents/health-and-wellness/lending-of-medical-equipment"
+      }
+    ],
+    "last_checked": "2026-12-27"
+  },
+  {
+    "id": "il-milton-township-lending-closet",
+    "name": "Milton Township — Medical Lending Closet",
+    "state": "IL",
+    "region": "local",
+    "city": "Wheaton",
+    "county": "DuPage",
+    "address": "1492 N. Main St., Wheaton, IL 60187",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Knee scooters",
+      "Shower chairs",
+      "Toilet safety frames"
+    ],
+    "serves": "Milton Township residents who need medical equipment.",
+    "cost": "Free",
+    "loan_terms": "Loans last three months. Call to check that the item is in stock, or fill out the request form on the township's page. Bring a valid driver's license to pick up, and clean the equipment before you bring it back.",
+    "accepts_donations": "ask",
+    "phone": "630-668-1616",
+    "email": "",
+    "website": "https://miltontownship.net/how_do_i/utilize_the_medical_lending_closet.php",
+    "hours": "Mon–Fri 8:30 a.m.–4:30 p.m.",
+    "notes": "Storage space is tight, so call before donating to see what's needed.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Milton Township: Utilize the Medical Lending Closet (read Dec 27, 2026)",
+        "url": "https://miltontownship.net/how_do_i/utilize_the_medical_lending_closet.php"
+      }
+    ],
+    "last_checked": "2026-12-27"
+  },
+  {
+    "id": "il-lisle-township-lending-closet",
+    "name": "Lisle Township — Medical Lending Closet",
+    "state": "IL",
+    "region": "local",
+    "city": "Lisle",
+    "county": "DuPage",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Rollators",
+      "Canes",
+      "Crutches",
+      "Shower chairs"
+    ],
+    "serves": "Lisle Township residents in need.",
+    "cost": "Free, per the township's page. Ask whether a deposit is needed for wheelchairs or rollators.",
+    "loan_terms": "Loans last 90 days and can be renewed once. Call the Supervisor's Office to check stock and set a pickup time.",
+    "accepts_donations": "no",
+    "phone": "630-968-2087",
+    "email": "",
+    "website": "https://www.lisletownship.com/medical-lending-closet",
+    "hours": "Call during township business hours",
+    "notes": "Not taking donations for now because the closet is full; the township says this may change, so call. The page's search summary mentions a $50 deposit for wheelchairs and rollators, which its main text doesn't, so ask when you call.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Lisle Township: Medical Lending Closet (read Dec 27, 2026)",
+        "url": "https://www.lisletownship.com/medical-lending-closet"
+      },
+      {
+        "title": "Village of Woodridge: Medical Lending Closets (read Dec 27, 2026)",
+        "url": "https://www.woodridgeil.gov/my_community/seniors_resources/medical_lending_closets.php"
+      }
+    ],
+    "last_checked": "2026-12-27"
   }
 ]

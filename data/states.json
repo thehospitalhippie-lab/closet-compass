@@ -89,5 +89,9 @@
   "OH": {
     "name": "Ohio",
     "slug": "ohio"
+  },
+  "IL": {
+    "name": "Illinois",
+    "slug": "illinois"
   }
 }
