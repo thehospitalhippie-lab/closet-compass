@@ -93,5 +93,9 @@
   "IL": {
     "name": "Illinois",
     "slug": "illinois"
+  },
+  "MI": {
+    "name": "Michigan",
+    "slug": "michigan"
   }
 }

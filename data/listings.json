@@ -3817,5 +3817,173 @@
       }
     ],
     "last_checked": "2026-12-27"
+  },
+  {
+    "id": "mi-novi-dme-loan-closet",
+    "name": "City of Novi Older Adult Services — Durable Medical Equipment Loan Closet",
+    "state": "MI",
+    "region": "local",
+    "city": "Novi",
+    "county": "Oakland",
+    "address": "Novi Civic Center, 45175 Ten Mile Rd., Novi, MI 48375 (pickup)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Transport chairs",
+      "Walkers (junior, adult, bariatric)",
+      "Rollators",
+      "Canes",
+      "Crutches",
+      "Knee scooters",
+      "Shower chairs",
+      "Tub transfer benches",
+      "Commodes",
+      "Raised toilet seats",
+      "Bed rails"
+    ],
+    "serves": "The page doesn't say who can borrow. Call to ask.",
+    "cost": "Free (no charge)",
+    "loan_terms": "Call ahead to check what's in stock (it changes a lot) and set up a contactless pickup at the Civic Center.",
+    "accepts_donations": "yes",
+    "phone": "248-347-0414",
+    "email": "",
+    "website": "https://www.cityofnovi.org/oas/dme-loan-closet/",
+    "hours": "Mon–Fri 9 a.m.–4:30 p.m.",
+    "notes": "Donations are taken based on need and condition: items must be new or very gently used, clean and ready to lend. Damaged, soiled or incomplete items are refused. Most wanted: transport chairs, rollators, knee scooters, shower chairs and tub transfer benches.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "City of Novi: Durable Medical Equipment Loan Closet (read Dec 28, 2026)",
+        "url": "https://www.cityofnovi.org/oas/dme-loan-closet/"
+      }
+    ],
+    "last_checked": "2026-12-28"
+  },
+  {
+    "id": "mi-northfield-township-medical-loan-closet",
+    "name": "Northfield Township Community Center — Medical Loan Closet",
+    "state": "MI",
+    "region": "local",
+    "city": "Whitmore Lake",
+    "county": "Washtenaw",
+    "address": "9101 Main St., Whitmore Lake, MI",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Transport chairs",
+      "Walkers",
+      "Crutches",
+      "Canes",
+      "Shower chairs",
+      "Shower benches",
+      "Bedside commodes",
+      "Raised toilet seats"
+    ],
+    "serves": "Residents, for short-term use. Call to ask who counts as a resident.",
+    "cost": "Free",
+    "loan_terms": "Short-term loans. Call first to check that the item is in. Return it in good condition so someone else can use it.",
+    "accepts_donations": "ask",
+    "phone": "734-449-2295",
+    "email": "",
+    "website": "https://northfieldmi.gov/community_visitors/senior_center/loan_closet.php",
+    "hours": "Community Center office: Mon–Fri 9 a.m.–5:30 p.m.",
+    "notes": "The page doesn't mention donations, so call before bringing equipment.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Northfield Township: Medical Loan Closet (read Dec 28, 2026)",
+        "url": "https://northfieldmi.gov/community_visitors/senior_center/loan_closet.php"
+      }
+    ],
+    "last_checked": "2026-12-28"
+  },
+  {
+    "id": "mi-berkley-loan-closet",
+    "name": "City of Berkley Parks & Recreation — Loan Closet",
+    "state": "MI",
+    "region": "local",
+    "city": "Berkley",
+    "county": "Oakland",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Crutches",
+      "Raised toilet seats",
+      "Braces",
+      "Tub handrails (suction cup)"
+    ],
+    "serves": "The page doesn't say who can borrow. Call to ask.",
+    "cost": "Free",
+    "loan_terms": "Call Parks & Recreation to ask what's available and how long you can keep it.",
+    "accepts_donations": "ask",
+    "phone": "248-658-3470",
+    "email": "",
+    "website": "https://berkleymi.gov/resources/loan-closet",
+    "hours": "",
+    "notes": "The city's page gives no hours, address or donation rules. Call first.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "City of Berkley: Loan Closet (read Dec 28, 2026)",
+        "url": "https://berkleymi.gov/resources/loan-closet"
+      }
+    ],
+    "last_checked": "2026-12-28"
+  },
+  {
+    "id": "mi-faith-in-action-chelsea-loan-closet",
+    "name": "Faith in Action — Medical Equipment Loan Closet",
+    "state": "MI",
+    "region": "local",
+    "city": "Chelsea",
+    "county": "Washtenaw",
+    "address": "603 S. Main St., Chelsea, MI 48118",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Walkers",
+      "Wheelchairs",
+      "Scooters",
+      "Crutches",
+      "Bath and shower benches",
+      "Bedside commodes"
+    ],
+    "serves": "Anyone who stops by (2019 story).",
+    "cost": "Free",
+    "loan_terms": "A volunteer helps you find the item and you fill out a short form. No set return date, but please bring it back when you're done so others can use it.",
+    "accepts_donations": "ask",
+    "phone": "734-475-3305",
+    "email": "",
+    "website": "",
+    "hours": "Loan closet and free clothing store: Mon, Tue, Thu, Fri 9 a.m.–4 p.m.; Wed 9 a.m.–7 p.m. (Ann Arbor Observer guide, updated Dec 2025)",
+    "notes": "Call before donating to ask if they'll take the item. They don't take orthotic boots or other orthopedic appliances, oxygen supplies, CPAP machines or advanced medical supplies. Faith in Action also has a Dexter office (734-426-7002).",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "Ann Arbor Observer: Faith in Action guide listing (updated Dec 30, 2025)",
+        "url": "https://annarborobserver.com/guide/faith-in-action/"
+      },
+      {
+        "title": "Chelsea Update: Did you know that Faith in Action loans out durable medical equipment? (Jun 27, 2019)",
+        "url": "https://chelseaupdate.com/did-you-know-that-faith-in-action-loans-out-durable-medical-equipment/"
+      },
+      {
+        "title": "The Sun Times News: Equality Chelsea fundraiser for Faith in Action (Nov 16, 2025)",
+        "url": "https://thesuntimesnews.com/?p=310878"
+      }
+    ],
+    "last_checked": "2026-12-28"
   }
 ]

@@ -16,7 +16,7 @@
   "seo": {
     "/": {
       "title": "Free Medical Equipment Loan Closets | Closet Compass",
-      "description": "Borrow a wheelchair, walker or hospital bed free in Tennessee and 16 more states, from California to Illinois, or donate yours. Every listing sourced."
+      "description": "Borrow a wheelchair, walker or hospital bed free in Tennessee and 17 more states, from California to Michigan, or donate yours. Every listing sourced."
     },
     "/tennessee/": {
       "title": "Medical Equipment Loan Closets in Tennessee | Closet Compass",
@@ -121,6 +121,10 @@
     "/illinois/": {
       "title": "Illinois Medical Equipment Loan Closets | Closet Compass",
       "description": "Borrow a wheelchair, walker or shower chair in Illinois: free statewide device loans and reuse, plus township closets in Wheaton, Lisle and more."
+    },
+    "/michigan/": {
+      "title": "Michigan Medical Equipment Loan Closets | Closet Compass",
+      "description": "Borrow a wheelchair, walker or shower chair in Michigan: free loan closets in Novi, Berkley, Chelsea and Whitmore Lake. Each listing sourced. Call first."
     }
   },
   "more_help": {
