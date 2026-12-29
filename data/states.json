@@ -97,5 +97,9 @@
   "MI": {
     "name": "Michigan",
     "slug": "michigan"
+  },
+  "NJ": {
+    "name": "New Jersey",
+    "slug": "new-jersey"
   }
 }

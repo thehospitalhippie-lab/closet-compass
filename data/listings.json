@@ -3985,5 +3985,178 @@
       }
     ],
     "last_checked": "2026-12-28"
+  },
+  {
+    "id": "nj-gloucester-county-medical-equipment-reuse",
+    "name": "Gloucester County Division of Senior Services — Medical Equipment Reuse Program",
+    "state": "NJ",
+    "region": "local",
+    "city": "West Deptford",
+    "county": "Gloucester",
+    "address": "Division of Senior Services, 115 Budd Blvd., West Deptford, NJ 08096",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes and quad canes",
+      "Crutches",
+      "Shower chairs and bath seats",
+      "Commodes",
+      "Bed rails",
+      "Blood pressure monitors",
+      "Unopened incontinence supplies and nutrition drinks"
+    ],
+    "serves": "Gloucester County seniors in need. A 2018 news story says residents 60 and older (or their caregivers) qualify, with proof of age and address.",
+    "cost": "Free",
+    "loan_terms": "Call to request an item. The county's flyer doesn't say whether items must be returned, so ask when you call.",
+    "accepts_donations": "yes",
+    "phone": "856-686-8330",
+    "email": "seniors@co.gloucester.nj.us",
+    "website": "https://www.gloucestercountynj.gov/DocumentCenter/View/1225/Medical-Re-Use-Program-PDF",
+    "hours": "Senior Services office: Mon–Fri 8:30 a.m.–4 p.m. (appointments recommended)",
+    "notes": "Takes new or gently used equipment, plus unopened supplements and incontinence supplies. Call 856-686-8330 to set up a donation or request an item (main Senior Services line: 856-384-6900). Donated items are checked, cleaned and sanitized; ones that don't work go to groups that can repair them.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Gloucester County Division of Senior Services: Medical Equipment Reuse Program flyer (undated, read Dec 29, 2026)",
+        "url": "https://www.gloucestercountynj.gov/DocumentCenter/View/1225/Medical-Re-Use-Program-PDF"
+      },
+      {
+        "title": "Gloucester County: Senior Services (address and hours, read Dec 29, 2026)",
+        "url": "https://www.gloucestercountynj.gov/303/Seniors"
+      },
+      {
+        "title": "Newtown Press: County to begin a medical equipment re-use program (Apr 5, 2018)",
+        "url": "https://newtownpress.com/?p=14697"
+      }
+    ],
+    "last_checked": "2026-12-29"
+  },
+  {
+    "id": "nj-hamilton-township-senior-center-equipment",
+    "name": "Hamilton Township Senior Center — Medical Equipment Lending",
+    "state": "NJ",
+    "region": "local",
+    "city": "Hamilton",
+    "county": "Mercer",
+    "address": "409 Cypress Ln., Hamilton, NJ 08619",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Crutches",
+      "Commodes",
+      "Shower chairs"
+    ],
+    "serves": "The township's pages don't say who can borrow. Call to ask.",
+    "cost": "Not stated; call to ask.",
+    "loan_terms": "Short-term loans of lightly used, donated equipment.",
+    "accepts_donations": "ask",
+    "phone": "609-890-3686",
+    "email": "",
+    "website": "https://hamiltonnj.com/331/Senior-Information-Assistance",
+    "hours": "Mon–Fri 8:30 a.m.–4 p.m., Thursdays until 7 p.m.",
+    "notes": "All the equipment comes from donations, so stock changes. Call first. The Senior Center's main number appears as both 609-890-3686 and 609-896-3686 on township pages; if one doesn't work, try the other.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Hamilton Township, NJ: Senior Information & Assistance (read Dec 29, 2026)",
+        "url": "https://hamiltonnj.com/331/Senior-Information-Assistance"
+      },
+      {
+        "title": "Hamilton Township, NJ: Senior Center services document (undated, read Dec 29, 2026)",
+        "url": "https://www.hamiltonnj.com/DocumentCenter/View/1389"
+      }
+    ],
+    "last_checked": "2026-12-29"
+  },
+  {
+    "id": "nj-mendham-township-first-aid-squad-loaners",
+    "name": "Mendham Township First Aid Squad — Loaner Wheelchairs, Crutches and Walkers",
+    "state": "NJ",
+    "region": "local",
+    "city": "Brookside (Mendham Township)",
+    "county": "Morris",
+    "address": "2 West Main St., Brookside, NJ 07926 (mail: PO Box 122)",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Crutches",
+      "Walkers"
+    ],
+    "serves": "The page doesn't say who can borrow. Email to ask.",
+    "cost": "Free. The all-volunteer squad says it never sends a bill.",
+    "loan_terms": "Email the squad and a volunteer will arrange to drop the item off.",
+    "accepts_donations": "ask",
+    "phone": "",
+    "email": "info@mtfas.org",
+    "website": "https://www.mendhamtownship.org/first-aid-squad/links/first-aid-squad-website",
+    "hours": "",
+    "notes": "No phone number is listed for loans; email is the way to ask.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Mendham Township: First Aid Squad (read Dec 29, 2026)",
+        "url": "https://www.mendhamtownship.org/node/716"
+      },
+      {
+        "title": "Mendham Township: First Aid Squad website page (read Dec 29, 2026)",
+        "url": "https://www.mendhamtownship.org/first-aid-squad/links/first-aid-squad-website"
+      }
+    ],
+    "last_checked": "2026-12-29"
+  },
+  {
+    "id": "nj-goodwill-home-medical-equipment",
+    "name": "Goodwill Home Medical Equipment — Donations and Low-Cost Refurbished Equipment",
+    "state": "NJ",
+    "region": "local",
+    "city": "Bellmawr",
+    "county": "Camden",
+    "address": "300 Benigno Blvd., Bellmawr, NJ 08031 (warehouse); second store on Mantua Pike, Woodbury Heights (opened July 2026)",
+    "offers": [
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs (manual and power)",
+      "Power scooters",
+      "Walkers",
+      "Canes",
+      "Crutches",
+      "Hospital beds",
+      "Lift chairs",
+      "Bath and shower items",
+      "Pediatric equipment",
+      "Unopened supplies"
+    ],
+    "serves": "Anyone. Donations of equipment and unopened supplies are taken at any Goodwill location in New Jersey and Pennsylvania.",
+    "cost": "Donating is free. Items are resold, not lent: refurbished equipment costs about one-third of retail, with no prescription needed.",
+    "loan_terms": "",
+    "accepts_donations": "yes",
+    "phone": "609-812-2210",
+    "email": "",
+    "website": "https://www.goodwillhomemedical.org/",
+    "hours": "Bellmawr hours differ between sources (nj.gov: Mon–Fri 9–3, Sat 9–1). Woodbury Heights: Mon–Sat 9–6, Sun 10–6 (July 2026). Call first.",
+    "notes": "Staff will pick up donated equipment too big for a car. Equipment is sanitized and refurbished before resale. This is a low-cost store, not a free loan closet, so it's listed here for donating.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "The Philadelphia Inquirer: Goodwill medical equipment stores in South Jersey (Jul 2, 2026)",
+        "url": "https://www.inquirer.com/health/goodwill-medical-equipment-south-jersey-20260702.html"
+      },
+      {
+        "title": "NJ.gov Basic Needs: Medical equipment (read Dec 29, 2026)",
+        "url": "https://www.nj.gov/basicneeds/health/medical-equipment.shtml"
+      }
+    ],
+    "last_checked": "2026-12-29"
   }
 ]

@@ -4,6 +4,10 @@ Check Gmail before contacting anyone: `label:Yeha/DNC` (never contact) and `to:<
 
 ## A. Listing checks (non-commercial; send once the site is live)
 
+Added 2026-12-29: Gloucester County Division of Senior Services (West Deptford, NJ; Medical Equipment Reuse Program): seniors@co.gloucester.nj.us, published on the county's own flyer https://www.gloucestercountynj.gov/DocumentCenter/View/1225/Medical-Re-Use-Program-PDF (listing nj-gloucester-county-medical-equipment-reuse). Ask whether items are loaned or kept, and whether there are hours for donation drop-off.
+
+Added 2026-12-29: Mendham Township First Aid Squad (Brookside, NJ; loaner wheelchairs, crutches, walkers): info@mtfas.org, published on the township's own page https://www.mendhamtownship.org/first-aid-squad/links/first-aid-squad-website (listing nj-mendham-township-first-aid-squad-loaners). Ask who can borrow and whether they take donated equipment.
+
 Added 2026-12-27: Illinois Assistive Technology Program (IATP, Springfield; Illinois AT Act program): iatp@iltech.org, published in IATP's own brochure https://iltech.org/wp-content/uploads/2024/03/IATP-Brochure-March-2024-KB-A11Y.pdf (listing il-iatp-device-loan-reuse). Ela Township, Schaumburg, Milton and Lisle Township pages list phones only.
 
 Added 2026-12-25: TechOWL (Pennsylvania AT Act program, Temple University Institute on Disabilities): TechOWL@temple.edu, published on its own page https://disabilities.temple.edu/node/55161 (listing pa-techowl-statewide). UPMC Horizon MERP, Trinity CARES and Bally Lions list no email.
