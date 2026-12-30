@@ -101,5 +101,9 @@
   "NJ": {
     "name": "New Jersey",
     "slug": "new-jersey"
+  },
+  "WA": {
+    "name": "Washington",
+    "slug": "washington"
   }
 }

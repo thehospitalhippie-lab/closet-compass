@@ -4158,5 +4158,216 @@
       }
     ],
     "last_checked": "2026-12-29"
+  },
+  {
+    "id": "wa-island-senior-resources-lending-library",
+    "name": "Island Senior Resources — Medical Equipment Lending Library",
+    "state": "WA",
+    "region": "local",
+    "city": "Langley and Oak Harbor",
+    "county": "Island",
+    "address": "Bayview Center, 14594 SR 525, Langley, WA 98260 (Evergreen Room door); Oak Harbor office, 275 Pioneer Way SE, Suite 204, Oak Harbor, WA 98277",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Crutches",
+      "Shower chairs",
+      "Commodes",
+      "Personal care and incontinence supplies"
+    ],
+    "serves": "People on Whidbey and Camano Islands (Island County). Island Senior Resources is the nonprofit senior services agency for the county.",
+    "cost": "Free",
+    "loan_terms": "What's on the shelf changes daily, so call to ask about the item you need and how long you can keep it.",
+    "accepts_donations": "yes",
+    "phone": "360-321-1600",
+    "email": "reception@senior-resources.org",
+    "website": "https://senior-resources.org/medical-lending-library/",
+    "hours": "Bayview (Langley): Mon, Wed, Fri 1–4 p.m. Oak Harbor: Mon, Tue, Thu noon–3 p.m. (pick-up and donation hours)",
+    "notes": "Gently used equipment can be dropped off during the same hours. If they can't take an item, their page links to a list of other places to donate. Call first.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Island Senior Resources: Medical Equipment Lending Library (read Dec 30, 2026)",
+        "url": "https://senior-resources.org/medical-lending-library/"
+      }
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "id": "wa-sequim-soroptimist-medical-loan-closet",
+    "name": "Soroptimist International of Sequim — Medical Loan Closet",
+    "state": "WA",
+    "region": "local",
+    "city": "Sequim",
+    "county": "Clallam",
+    "address": "425 E. Washington St., Sequim, WA 98382 (by appointment)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Walkers",
+      "Wheelchairs",
+      "Shower chairs",
+      "Ice therapy machines"
+    ],
+    "serves": "People who live inside the Sequim School District boundaries.",
+    "cost": "Free (no fees)",
+    "loan_terms": "Loans last up to 90 days. Loans, returns and donations are all by appointment.",
+    "accepts_donations": "yes",
+    "phone": "360-504-0231",
+    "email": "",
+    "website": "",
+    "hours": "By appointment. Call and a volunteer will call you back.",
+    "notes": "Run by volunteers since the 1970s. It moved in March 2026 from an old storage unit to downtown Sequim. To donate clean, gently used equipment, call the same number to set a time.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "Peninsula Daily News: Medical loan closet moves to new location (Mar 16, 2026)",
+        "url": "https://www.peninsuladailynews.com/?p=262815"
+      },
+      {
+        "title": "Sequim Gazette: Community news (May 20, 2026)",
+        "url": "https://www.sequimgazette.com/2026/05/20/community-news-may-20-2026/"
+      }
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "id": "wa-a-caring-closet-vancouver",
+    "name": "A Caring Closet — free used medical equipment",
+    "state": "WA",
+    "region": "local",
+    "city": "Vancouver",
+    "county": "Clark",
+    "address": "7500 NE 16th Ave., Suite 1C, Vancouver, WA 98665 (Hazel Dell area)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Hospital beds",
+      "Wheelchairs",
+      "Walkers",
+      "Bath benches and shower chairs",
+      "Toilet risers",
+      "Bedside commodes",
+      "Adult briefs"
+    ],
+    "serves": "Anyone in the Clark County area, any age. No eligibility rules are listed.",
+    "cost": "Free",
+    "loan_terms": "Walk in during open hours; items are first come, first served. Ask whether to bring items back when you're done.",
+    "accepts_donations": "yes",
+    "phone": "360-258-0039",
+    "email": "",
+    "website": "https://acaringcloset.org/",
+    "hours": "Tue, Thu, Fri and the first Saturday of the month, 10 a.m.–1 p.m. (per Washington 211; call to confirm)",
+    "notes": "A volunteer-run nonprofit started by two people who work in senior care. Used equipment donations are welcome. A Sept 2026 KATU story says it runs out of a Vancouver warehouse and aims to stay free and easy.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "KATU: Free equipment at A Caring Closet eases costs for Clark County caregivers, patients (Sep 4, 2026)",
+        "url": "https://katu.com/features/everyday-heroes/everyday-heroes-a-caring-closet-free-equipment-healthcare-clark-county-washington-vancouver-caregivers-patients-volunteer-donations"
+      },
+      {
+        "title": "Washington 211: A Caring Closet, Durable Medical Equipment Program (read Dec 30, 2026)",
+        "url": "https://search.wa211.org/search/76452b02-101d-577a-bb67-b07e81a0e6e8"
+      }
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "id": "wa-kc-help-poulsbo",
+    "name": "KC HELP (Knights Community Hospital Equipment Lend Program) — Knights of Columbus",
+    "state": "WA",
+    "region": "local",
+    "city": "Poulsbo",
+    "county": "Kitsap",
+    "address": "P.O. Box 1951, Poulsbo, WA 98370 (warehouse near the Agate Pass Bridge; call for pickup)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Walkers",
+      "Wheelchairs",
+      "Bath benches",
+      "Commodes",
+      "Bed rails",
+      "Hospital beds",
+      "Lifts",
+      "Scooters",
+      "Lift chairs"
+    ],
+    "serves": "Kitsap County, based on need, especially people with little or no insurance (Kitsap County list, 2024).",
+    "cost": "Free (donations welcome)",
+    "loan_terms": "Keep items as long as you need them. A doctor's prescription is needed only for electric wheelchairs, lift chairs and hospital beds. They can deliver and help set up.",
+    "accepts_donations": "yes",
+    "phone": "360-329-2461",
+    "email": "kchelp.kofc@gmail.com",
+    "website": "",
+    "hours": "Call to arrange pickup or delivery.",
+    "notes": "Run by Knights of Columbus volunteers. They ask people to use their insurance first, and fill the gaps. Manual wheelchairs are an especially welcome donation. Kitsap County notes Knights of Columbus loan programs also run in Chehalis, Wenatchee and Pasco.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "Bainbridge Island Review: Knights slay high medical equipment prices (Sep 25, 2021)",
+        "url": "https://www.bainbridgereview.com/?p=98881"
+      },
+      {
+        "title": "Kitsap County Human Services: Durable Medical Equipment Loan Programs (updated 2024)",
+        "url": "https://kitsap.gov/hs/Documents/Durable Medical Equipment Loan Programs UPDATED 2024.pdf"
+      }
+    ],
+    "last_checked": "2026-12-30"
+  },
+  {
+    "id": "wa-thurston-county-medical-equipment-bank",
+    "name": "Thurston County Medical Equipment Bank",
+    "state": "WA",
+    "region": "local",
+    "city": "Olympia",
+    "county": "Thurston",
+    "address": "",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Hospital beds and accessories",
+      "Crutches and canes",
+      "Bath and transfer benches",
+      "Shower chairs",
+      "Raised toilet seats",
+      "Patient lifts"
+    ],
+    "serves": "People who need medical equipment or supplies. Washington 211 lists Thurston, Pierce, Mason, Lewis, Kitsap, Grays Harbor and Cowlitz counties.",
+    "cost": "Free (donations encouraged)",
+    "loan_terms": "Borrow for as long as you need, then bring it back. You arrange your own pickup. An electric wheelchair needs a note from your doctor.",
+    "accepts_donations": "yes",
+    "phone": "360-456-8810",
+    "email": "medequipbank@gmail.com",
+    "website": "",
+    "hours": "Drop-in Tue, Thu and Sat, 11 a.m.–2 p.m. (per Washington 211; call to confirm)",
+    "notes": "Call before you go: our sources give two addresses. A 2024 ThurstonTalk story places it at 3537 Martin Way E (Sunshine Plaza); Washington 211 lists 2704 Pacific Ave SE. A 501(c)(3) nonprofit overseen by the Thurston County Council on Aging; it also welcomes volunteers.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "ThurstonTalk: People in Public Service, Medical Equipment Bank manager (Jan 26, 2024)",
+        "url": "https://www.thurstontalk.com/2024/01/26/people-in-public-service-antonette-benham-medical-equipment-bank-manager/"
+      },
+      {
+        "title": "Washington 211: Medical Equipment Loan at Medical Equipment Bank (read Dec 30, 2026)",
+        "url": "https://search.wa211.org/search/e1386af6-9e1c-5571-8869-ea83ca47094f"
+      }
+    ],
+    "last_checked": "2026-12-30"
   }
 ]
