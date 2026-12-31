@@ -2547,15 +2547,19 @@
     ],
     "serves": "Anyone in need, for a short-term loan. No fee to borrow.",
     "cost": "Free",
-    "loan_terms": "Borrow for as long as you need it, then bring it back.",
+    "loan_terms": "Loans are for 90 days. If you need it longer, call and they will extend it.",
     "accepts_donations": "yes",
     "phone": "720-624-6486",
     "email": "daveslocker@fafpd.org",
     "website": "https://arvadafireco.gov/160/Daves-Locker",
     "hours": "Mon–Fri 10 a.m.–2 p.m.",
-    "notes": "Started in 2017 by a retired Arvada Fire lieutenant, who gave his own equipment after hip surgery. Run by Arvada Fire Protection District, mostly with volunteers. It has had more donations than it can store, so call or email before you drop off a large item.",
+    "notes": "Started in 2017 by a retired Arvada Fire lieutenant, who gave his own equipment after hip surgery. Run by Arvada Fire Protection District, mostly with volunteers. Before donating, check daveslocker.org for the items they can and cannot accept.",
     "confidence": "official",
     "sources": [
+      {
+        "title": "Confirmed by email with the organization (Dec 2026)",
+        "url": "https://arvadafireco.gov/160/Daves-Locker"
+      },
       {
         "title": "Arvada Fire Protection District: Dave's Locker (address, phone, email, hours; checked Dec 20, 2026)",
         "url": "https://arvadafireco.gov/160/Daves-Locker"
@@ -2565,7 +2569,7 @@
         "url": "https://insidearvada.buzzsprout.com/2320363/episodes/17755793-inside-arvada-fire-with-steven-parker"
       }
     ],
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-31"
   },
   {
     "id": "fl-faast-at-reutilization",
