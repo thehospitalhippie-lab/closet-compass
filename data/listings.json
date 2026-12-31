@@ -4369,5 +4369,182 @@
       }
     ],
     "last_checked": "2026-12-30"
+  },
+  {
+    "id": "az-scottsdale-medical-equipment-loan-out",
+    "name": "City of Scottsdale — Medical Equipment Loan Out",
+    "state": "AZ",
+    "region": "local",
+    "city": "Scottsdale",
+    "county": "Maricopa",
+    "address": "Granite Reef Senior Center or Via Linda Senior Center (call the center first)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Walkers",
+      "Wheelchairs",
+      "Knee scooters",
+      "Adult continence supplies"
+    ],
+    "serves": "Scottsdale residents.",
+    "cost": "Free",
+    "loan_terms": "Short-term or ongoing use. What's on hand depends on donations and demand.",
+    "accepts_donations": "yes",
+    "phone": "480-312-1700 (Granite Reef) or 480-312-5810 (Via Linda)",
+    "email": "",
+    "website": "https://scottsdaleaz.gov/seniors/services/medical-equipment-loan-out",
+    "hours": "Call the senior center before you go.",
+    "notes": "Run by the city at two senior centers. Residents can also donate clean, gently used equipment there.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "City of Scottsdale: Medical Equipment Loan Out (checked Dec 2026)",
+        "url": "https://scottsdaleaz.gov/seniors/services/medical-equipment-loan-out"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "az-avondale-southwest-lending-closet",
+    "name": "Southwest Lending Closet",
+    "state": "AZ",
+    "region": "local",
+    "city": "Avondale",
+    "county": "Maricopa",
+    "address": "218 N. Central Ave., Avondale, AZ 85323",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Crutches",
+      "Knee scooters",
+      "Bedside commodes",
+      "Shower benches",
+      "Canes",
+      "Bathtub rails"
+    ],
+    "serves": "Anyone who needs equipment. There are no area limits, and no doctor's note is needed.",
+    "cost": "Free (no fees)",
+    "loan_terms": "Loans last up to 90 days, longer case by case. You can swap an item that doesn't work for you.",
+    "accepts_donations": "yes",
+    "phone": "623-932-1016",
+    "email": "hello@southwestlendingcloset.org",
+    "website": "https://swlendingcloset.org",
+    "hours": "Mon, Wed, Fri and Sat 9 a.m.–noon; Tue and Thu noon–3 p.m. (per the Southwest Valley Chamber listing; call first).",
+    "notes": "A volunteer-run nonprofit serving the West Valley (Avondale, Goodyear, Buckeye, Litchfield Park, Tolleson). It takes gently used equipment and money for repair parts.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "K-LOVE: Local Closer Look: Southwest Lending Closet (Sep 28, 2025)",
+        "url": "https://www.klove.com/news/closer-look/hot-topx/local-closer-look-southwest-lending-closet-avondale-az-11437"
+      },
+      {
+        "title": "Litchfield Park/Goodyear Independent: Avondale medical equipment closet sees growing demand (Oct 19, 2021)",
+        "url": "https://www.yourvalley.net/litchfield-park-independent/stories/avondale-medical-equipment-closet-growing-demand,265071"
+      },
+      {
+        "title": "Arizona State Employees Charitable Campaign: Southwest Lending Closet",
+        "url": "https://secc.az.gov/participating-charity/southwest-lending-closet"
+      },
+      {
+        "title": "Southwest Valley Chamber: Southwest Lending Closet member listing",
+        "url": "https://mms.southwestvalleychamber.org/southwestvalleychamber/mem_swlendingcloset"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "az-tucson-we-care-tucson",
+    "name": "We Care Tucson — Medical equipment loans",
+    "state": "AZ",
+    "region": "local",
+    "city": "Tucson",
+    "county": "Pima",
+    "address": "3029 N. Stone Ave., Tucson, AZ 85705",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Crutches",
+      "Shower benches"
+    ],
+    "serves": "Pima County's 2024 resource page says low-income City of Tucson residents age 18 and up. Call to confirm.",
+    "cost": "Equipment is free; a small administrative fee is charged at pickup (KGUN said up to $20 in 2022, sometimes waived).",
+    "loan_terms": "Keep it as long as you need it, then bring it back.",
+    "accepts_donations": "yes",
+    "phone": "520-514-1588",
+    "email": "",
+    "website": "https://www.wecaretucson.org/programs-and-services",
+    "hours": "Phones: Mon, Tue, Thu, Fri 10 a.m.–3:30 p.m.; Wed noon–6 p.m. (per Pima County, 2024; call first).",
+    "notes": "A nonprofit store on Stone Avenue just north of Glenn. It also gives free medical supplies and sells low-cost computers. It takes donated medical equipment, supplies (adult incontinence products are especially needed) and computers. English and Spanish.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "KGUN 9: Free medical supplies and low-cost equipment available at local nonprofit (Sep 13, 2022)",
+        "url": "https://www.kgun9.com/news/local-news/free-medical-supplies-and-low-cost-equipment-available-at-local-nonprofit"
+      },
+      {
+        "title": "KGUN 9 Giving Project: We Care Tucson supports people in need (Jun 6, 2023)",
+        "url": "https://www.kgun9.com/givingproject/from-low-cost-tech-to-free-medical-supplies-we-care-tucson-supports-people-in-need"
+      },
+      {
+        "title": "Pima County Attorney's Office RJ Resource Dashboard: We Care Tucson (Mar 8, 2024)",
+        "url": "https://restorativejustice.pcao.pima.gov/knowledgebase/we-care-tucson/"
+      }
+    ],
+    "last_checked": "2026-12-31"
+  },
+  {
+    "id": "az-green-valley-friends-in-deed",
+    "name": "Friends In Deed — Medical equipment loans",
+    "state": "AZ",
+    "region": "local",
+    "city": "Green Valley",
+    "county": "Pima",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Shower commodes",
+      "Bedside commodes",
+      "Shower chairs"
+    ],
+    "serves": "Green Valley residents (KGUN in 2024 said age 55 and up); a chamber listing says most of Sahuarita too. Call to confirm.",
+    "cost": "Free",
+    "loan_terms": "Loans last 60 days, with one 30-day extension (per KGUN, 2024).",
+    "accepts_donations": "ask",
+    "phone": "520-625-1150",
+    "email": "",
+    "website": "",
+    "hours": "Equipment loans Mon–Fri 9 a.m.–3 p.m. (per the Quail Creek HOA page; call first).",
+    "notes": "A Green Valley nonprofit that also offers rides to medical appointments and blood pressure clinics. All its equipment is donated by the community; call to ask about giving yours. Sources give two different addresses, so call for directions.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "KGUN 9: Friends In Deed builds community and health in Green Valley (Aug 12, 2024)",
+        "url": "https://www.kgun9.com/news/community-inspired-journalism/sahuarita-and-green-valley-news/friends-in-deed-builds-community-and-health-in-green-valley"
+      },
+      {
+        "title": "Quail Creek HOA: Friends In Deed",
+        "url": "https://quailcreekhoa.org/web/quail-creek-hoa/friends-in-deed"
+      },
+      {
+        "title": "Green Valley Sahuarita Chamber: Friends In Deed member listing",
+        "url": "https://mms.greenvalleysahuarita.com/gvscc/mp_fid"
+      }
+    ],
+    "last_checked": "2026-12-31"
   }
 ]

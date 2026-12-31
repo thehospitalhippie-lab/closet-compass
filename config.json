@@ -16,7 +16,7 @@
   "seo": {
     "/": {
       "title": "Free Medical Equipment Loan Closets | Closet Compass",
-      "description": "Borrow a wheelchair, walker or hospital bed free in Tennessee and 19 more states, from California to Washington, or donate yours. Every listing sourced."
+      "description": "Borrow a wheelchair, walker or hospital bed free in Tennessee and 20 more states, from Arizona to Washington, or donate yours. Every listing sourced."
     },
     "/tennessee/": {
       "title": "Medical Equipment Loan Closets in Tennessee | Closet Compass",
@@ -133,6 +133,10 @@
     "/washington/": {
       "title": "Washington Medical Equipment Loan Closets | Closet Compass",
       "description": "Borrow a wheelchair, walker or hospital bed in Washington: Vancouver, Olympia, Sequim, Kitsap and Whidbey Island, plus where to donate. All sourced."
+    },
+    "/arizona/": {
+      "title": "Arizona Medical Equipment Loan Closets | Closet Compass",
+      "description": "Borrow a wheelchair, walker or shower bench in Arizona: Scottsdale, Avondale, Tucson and Green Valley, plus where to donate. Every listing sourced."
     }
   },
   "more_help": {

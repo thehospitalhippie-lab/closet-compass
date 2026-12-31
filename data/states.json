@@ -105,5 +105,9 @@
   "WA": {
     "name": "Washington",
     "slug": "washington"
+  },
+  "AZ": {
+    "name": "Arizona",
+    "slug": "arizona"
   }
 }
