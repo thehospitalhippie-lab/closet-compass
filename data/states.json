@@ -109,5 +109,9 @@
   "AZ": {
     "name": "Arizona",
     "slug": "arizona"
+  },
+  "MA": {
+    "name": "Massachusetts",
+    "slug": "massachusetts"
   }
 }

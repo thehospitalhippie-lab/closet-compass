@@ -4550,5 +4550,204 @@
       }
     ],
     "last_checked": "2026-12-31"
+  },
+  {
+    "id": "ma-requipment-statewide",
+    "name": "REquipment — Durable Medical Equipment Reuse (MassMATCH)",
+    "state": "MA",
+    "region": "statewide",
+    "city": "Statewide (drop-off sites around Massachusetts)",
+    "county": "",
+    "address": "Donation drop-off by appointment in Wakefield, Salem, Worcester, West Springfield, East Bridgewater, New Bedford, Amherst and Pittsfield",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Manual wheelchairs",
+      "Power wheelchairs",
+      "Power scooters",
+      "Rollators",
+      "Shower and bath equipment",
+      "Sling lifts",
+      "Pediatric equipment"
+    ],
+    "serves": "People in Massachusetts: older adults and people with disabilities, including children and veterans, people with little or no insurance for equipment, and people with a short-term need after an illness or accident.",
+    "cost": "Free",
+    "loan_terms": "Donated equipment is cleaned, repaired and passed on at no cost. Search what's on hand on REquipment's website, or call for help finding an item.",
+    "accepts_donations": "yes",
+    "phone": "508-713-9690",
+    "email": "info@requipmentma.org",
+    "website": "https://requipmentma.org",
+    "hours": "Call or email; drop-offs are by appointment.",
+    "notes": "Massachusetts's statewide reuse program, part of MassMATCH (the state's assistive technology program). In late 2026 it paused most donations, but still took manual wheelchairs, rollators, shower and bath gear, power scooters, basic power wheelchairs, sling lifts and children's equipment. Fill out its online donation form or email first. It can send a driver, but pickup may take two weeks or more.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "REquipment: Durable Home Medical Equipment & Assistive Technology Reuse (checked Jan 2027)",
+        "url": "https://requipmentma.org"
+      },
+      {
+        "title": "REquipment: About REquipment (checked Jan 2027)",
+        "url": "https://www.requipmentma.org/about"
+      },
+      {
+        "title": "REquipment: Donate Your Gently Used Equipment (checked Jan 2027)",
+        "url": "https://requipmentma.org/donate-equipment"
+      },
+      {
+        "title": "Mass.gov (MassAbility): Device Loan and Reuse Programs (checked Jan 2027)",
+        "url": "https://www.mass.gov/info-details/device-loans"
+      }
+    ],
+    "last_checked": "2027-01-01"
+  },
+  {
+    "id": "ma-concord-coa-medical-equipment-loan",
+    "name": "Town of Concord Council on Aging — Medical Equipment Loan",
+    "state": "MA",
+    "region": "local",
+    "city": "Concord",
+    "county": "Middlesex",
+    "address": "",
+    "offers": [
+      "borrow"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers and rollators",
+      "Canes",
+      "Shower chairs",
+      "Tub transfer benches",
+      "Commodes",
+      "Raised toilet seats",
+      "Reachers and sock aids"
+    ],
+    "serves": "Call to ask who can borrow.",
+    "cost": "Free",
+    "loan_terms": "Short- and long-term loans, first come, first served.",
+    "accepts_donations": "ask",
+    "phone": "978-318-3020",
+    "email": "",
+    "website": "https://concordma.gov/936/Medical-Equipment-Loan",
+    "hours": "Call to check what's available before you go.",
+    "notes": "Run by the town's Council on Aging. Call the number above to see what's on hand.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Town of Concord: Medical Equipment Loan (checked Jan 2027)",
+        "url": "https://concordma.gov/936/Medical-Equipment-Loan"
+      }
+    ],
+    "last_checked": "2027-01-01"
+  },
+  {
+    "id": "ma-fitchburg-senior-center-equipment-loan",
+    "name": "Fitchburg Senior Center — Medical Equipment Loan Program",
+    "state": "MA",
+    "region": "local",
+    "city": "Fitchburg",
+    "county": "Worcester",
+    "address": "14 Wallace Ave, Fitchburg, MA",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers and rollators",
+      "Bath benches and chairs",
+      "Commodes",
+      "Crutches and canes"
+    ],
+    "serves": "Call to ask who can borrow.",
+    "cost": "Call to ask",
+    "loan_terms": "Call or stop by; you fill out a loan form when you pick up an item.",
+    "accepts_donations": "yes",
+    "phone": "978-829-1790",
+    "email": "",
+    "website": "https://fitchburgma.gov/1055/Medical-Equipment-Loan-Program",
+    "hours": "Call before you go.",
+    "notes": "Takes donated wheelchairs, walkers and rollators, bath benches, commodes, crutches, canes, slide boards, rails and unopened incontinence supplies. It does not take hospital beds, lift chairs, sling lifts, ramps, cushions or braces; for large items it points donors to REquipment. The city page also names two other local lenders: Our Lady of the Lake church (978-537-1907) and Ginny Helping Hand (978-537-1387).",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "City of Fitchburg: Medical Equipment Loan Program (checked Jan 2027)",
+        "url": "https://fitchburgma.gov/1055/Medical-Equipment-Loan-Program"
+      }
+    ],
+    "last_checked": "2027-01-01"
+  },
+  {
+    "id": "ma-mattapoisett-coa-dme",
+    "name": "Mattapoisett Council on Aging — Durable Medical Equipment",
+    "state": "MA",
+    "region": "local",
+    "city": "Mattapoisett",
+    "county": "Plymouth",
+    "address": "",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Transport chairs",
+      "Walkers and rollators",
+      "Shower chairs",
+      "Tub transfer benches"
+    ],
+    "serves": "Call to ask who can borrow.",
+    "cost": "Call to ask",
+    "loan_terms": "What's on hand changes often; call first.",
+    "accepts_donations": "yes",
+    "phone": "508-758-4110",
+    "email": "coadirector@mattapoisett.net",
+    "website": "https://www.mattapoisett.net/council-aging/pages/durable-medical-equipment",
+    "hours": "Call before you go.",
+    "notes": "Takes donated equipment, unopened adult continence supplies, bed pads and grab bars when it has room; call first. If it doesn't have what you need, the Council on Aging may help you find it through REquipment.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Town of Mattapoisett Council on Aging: Durable Medical Equipment (checked Jan 2027)",
+        "url": "https://www.mattapoisett.net/council-aging/pages/durable-medical-equipment"
+      }
+    ],
+    "last_checked": "2027-01-01"
+  },
+  {
+    "id": "ma-sterling-lenders-closet",
+    "name": "Sterling Senior Center — Lender's Closet",
+    "state": "MA",
+    "region": "local",
+    "city": "Sterling",
+    "county": "Worcester",
+    "address": "",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Walkers",
+      "Canes",
+      "Bath chairs"
+    ],
+    "serves": "Seniors. Call to ask about the rules.",
+    "cost": "Call to ask",
+    "loan_terms": "",
+    "accepts_donations": "yes",
+    "phone": "978-422-3032",
+    "email": "",
+    "website": "https://www.sterling-ma.gov/node/5556",
+    "hours": "Call before you go.",
+    "notes": "Run by the senior center. Takes donated equipment in good, usable condition. The town page is undated, so call to confirm it's still running.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Town of Sterling: Lender's Closet (checked Jan 2027)",
+        "url": "https://www.sterling-ma.gov/node/5556"
+      }
+    ],
+    "last_checked": "2027-01-01"
   }
 ]
