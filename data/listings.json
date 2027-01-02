@@ -4749,5 +4749,133 @@
       }
     ],
     "last_checked": "2027-01-01"
+  },
+  {
+    "id": "in-turnstone-equipment-loans-fort-wayne",
+    "name": "Turnstone — Equipment Loan Program",
+    "state": "IN",
+    "region": "local",
+    "city": "Fort Wayne",
+    "county": "Allen",
+    "address": "3320 N. Clinton St., Fort Wayne, IN 46805",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Shower chairs",
+      "Commodes",
+      "Crutches",
+      "Canes",
+      "Grab bars"
+    ],
+    "serves": "People with disabilities. Loans are first come, first served.",
+    "cost": "Free (gifts of money are welcome but not required)",
+    "loan_terms": "Loans are meant to be short-term, but some items can be kept longer. Ask at least 48 hours before you want to pick up. Bring the item back when you no longer need it. Turnstone does not deliver.",
+    "accepts_donations": "yes",
+    "phone": "260-483-2100 (Equipment Loan Coordinator: ext. 200)",
+    "email": "",
+    "website": "https://turnstone.org/services/equipment-loans",
+    "hours": "Pick-up and donation drop-off at Door 5 (as of Feb 2026): Mon 1:30–5:30 pm; Tue–Thu 8:30 am–5:30 pm; Fri 8:30 am–12:30 pm. Call first.",
+    "notes": "The loan program closes each year from Dec 24 to Jan 3 for the holidays. Call to donate gently used equipment; Turnstone does not pick up donations. The street address comes from an older directory, not Turnstone's loan page, so confirm it when you call.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Turnstone: Equipment Loans (checked Jan 2027)",
+        "url": "https://turnstone.org/services/equipment-loans?contrast=1"
+      },
+      {
+        "title": "Great Lakes Loan Closets: Allen County Loan Programs (address; page last modified 2018)",
+        "url": "https://loanclosets.org/northernindiana/allen"
+      }
+    ],
+    "last_checked": "2027-01-02"
+  },
+  {
+    "id": "in-porter-county-aging-medical-loan-closet",
+    "name": "Porter County Aging & Community Services — Medical Loan Closet",
+    "state": "IN",
+    "region": "local",
+    "city": "Valparaiso",
+    "county": "Porter",
+    "address": "1005 Campbell St., Valparaiso, IN 46385",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Canes",
+      "Crutches",
+      "Shower benches",
+      "Raised toilet seats",
+      "Grab bars",
+      "Bed rails",
+      "Knee scooters"
+    ],
+    "serves": "Community members who need a medical device. Call to ask about any limits.",
+    "cost": "Free",
+    "loan_terms": "Call to set up a time to pick up or return an item. Please don't drop in without an appointment.",
+    "accepts_donations": "yes",
+    "phone": "219-464-9736",
+    "email": "",
+    "website": "https://www.portercountyacs.org",
+    "hours": "By appointment. Call first.",
+    "notes": "Wheelchairs are non-motorized. The closet also has reachers, gait belts, blood pressure monitors, pulse oximeters and unopened adult incontinence products. To donate, call to set a drop-off time; don't leave items outside. The agency's home page gives 1005 Campbell St., but one flyer on it says 1105 Campbell St., so confirm when you call.",
+    "confidence": "official",
+    "sources": [
+      {
+        "title": "Porter County Aging & Community Services: Medical Loan Closet (checked Jan 2027)",
+        "url": "https://pcacs-peracki-n68m.squarespace.com/medical-loan-closet"
+      },
+      {
+        "title": "Porter County Aging & Community Services: home page (address, phone; checked Jan 2027)",
+        "url": "https://pcacs-peracki-n68m.squarespace.com"
+      }
+    ],
+    "last_checked": "2027-01-02"
+  },
+  {
+    "id": "in-mall-mobility-aids-lending-library-bloomington",
+    "name": "Mobility Aids Lending Library (MALL)",
+    "state": "IN",
+    "region": "local",
+    "city": "Bloomington",
+    "county": "Monroe",
+    "address": "303 E. Kirkwood Ave., Bloomington, IN 47408 (Monroe County Public Library)",
+    "offers": [
+      "borrow",
+      "donate"
+    ],
+    "equipment": [
+      "Wheelchairs",
+      "Walkers",
+      "Crutches",
+      "Power wheelchairs"
+    ],
+    "serves": "Anyone who needs it. No library card is needed.",
+    "cost": "Free",
+    "loan_terms": "Short-term or long-term use. Ask through the online request form, by email or by phone.",
+    "accepts_donations": "yes",
+    "phone": "317-759-1278",
+    "email": "mallbloomington@gmail.com",
+    "website": "https://tinyurl.com/MALLbloomingtonneed",
+    "hours": "Call or email to set up a time.",
+    "notes": "A volunteer group hosted at the Monroe County Public Library. In 2022, smaller items like crutches and walkers were kept at the library and larger power items, like motorized wheelchairs, at Anderson's Medical. A 2022 news story calls it the Medical Aids Lending Library; the city's 2026 senior guide calls it the Mobility Aids Lending Library. To donate, email or use the form.",
+    "confidence": "news",
+    "sources": [
+      {
+        "title": "Indiana Public Media: Medical Aids Lending Library provides free mobility equipment for the community (Nov 18, 2022)",
+        "url": "https://www.ipm.org/2022-11-18/medical-aids-lending-library-provides-free-mobility-equipment-for-the-community"
+      },
+      {
+        "title": "City of Bloomington: 2026 Senior Resource Guide (Feb 2026)",
+        "url": "https://bloomington.in.gov/sites/default/files/2026-02/2026%20Senior%20RESOURCE%20Guide%202.11.26.pdf"
+      }
+    ],
+    "last_checked": "2027-01-02"
   }
 ]

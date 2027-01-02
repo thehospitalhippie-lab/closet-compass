@@ -113,5 +113,9 @@
   "MA": {
     "name": "Massachusetts",
     "slug": "massachusetts"
+  },
+  "IN": {
+    "name": "Indiana",
+    "slug": "indiana"
   }
 }
